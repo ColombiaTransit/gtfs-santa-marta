@@ -1,0 +1,23 @@
+# gtfs-santa-marta
+
+GTFS-feed (in opbouw) voor het **SETP Santa Marta** (Sistema Estratégico de Transporte Público), het stadsbusnet van Santa Marta, Colombia.
+
+## Status
+
+Verkenningsfase. Er bestaat geen officiële GTFS of open data. Beschikbaar is:
+
+- routelijst SM101–SM122 met trajectbeschrijving per straat en routekaart (afbeelding) op
+  [setpsantamarta.gov.co – Operaciones](https://setpsantamarta.gov.co/infraestructura-y-operaciones/operaciones/);
+- tarief 2026 (Decreto Distrital 237/2026): 2.950 COP zonder airco, 3.050 COP met airco.
+
+Niet beschikbaar: haltes met coördinaten, dienstregeling, frequenties.
+
+Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_setp.csv`](data/routes_setp.csv) voor de routelijst.
+
+## Plan
+
+1. Routekaarten en trajectteksten van de SETP-site ophalen (`raw/web/`).
+2. OSM controleren op routerelaties en haltes (Overpass-export, ODbL).
+3. Shapes: OSM-relaties waar aanwezig, anders GraphHopper langs de trajectbeschrijving.
+4. Haltes: OSM / kaarten / Photon; anders interpolatie langs de shape.
+5. `frequencies.txt` op basis van (geschatte) frequenties; fares v2.
