@@ -16,7 +16,8 @@ Via file syntax, one point per line (# starts a comment):
     todo <text>                    not resolved yet (e.g. internal loop in a barrio
                                    with no point in OSM): reported, not routed
 
-Writes data/shapes.geojson (one closed LineString per route) and
+Writes data/shapes.geojson (one closed LineString per route),
+data/shape_nodes.json (the OSM node ids along each shape) and
 data/shapes_report.csv (length, points, todo's, unresolved points).
 
 Usage: python scripts/build_shapes.py [SM101 ...]
@@ -138,10 +139,11 @@ def main() -> int:
     pts = load_points()
     names = json.load(open(ROOT / "raw" / "web" / "itinerarios.json", encoding="utf-8"))
     routes = sys.argv[1:] or sorted(p.stem for p in VIAS.glob("SM*.txt"))
-    feats, report = [], []
+    feats, report, node_paths = [], [], {}
     for r in routes:
         path, legs, todos, problems = build(R, pts, r)
         length = sum(l[2] for l in legs)
+        node_paths[r] = path
         # a leg much longer than the straight line usually means a wrong via point
         detours = [f"{a} -> {b}: {l / 1000:.1f} km for {s / 1000:.1f} km"
                    for a, b, l, s in legs if s > 300 and l > 2.5 * s]
@@ -160,6 +162,8 @@ def main() -> int:
     if len(sys.argv) == 1:
         (out / "shapes.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats},
                                                        ensure_ascii=False) + "\n", encoding="utf-8")
+        # OSM node ids along each shape, for scripts/build_stops.py
+        (out / "shape_nodes.json").write_text(json.dumps(node_paths) + "\n", encoding="utf-8")
         with open(out / "shapes_report.csv", "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=list(report[0]))
             w.writeheader()

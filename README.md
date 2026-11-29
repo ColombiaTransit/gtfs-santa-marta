@@ -23,6 +23,10 @@ Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_
 
 `python scripts/build_shapes.py` → `data/shapes.geojson` (22 routes). Via-punten per route in `data/vias/`, uitleg en open punten in [`docs/shapes.md`](docs/shapes.md).
 
+## Haltes
+
+`python scripts/build_stops.py` → `data/stops.csv` en `data/route_stops.csv` (OSM-haltes + geschatte haltes elke ~400 m). Zie [`docs/haltes.md`](docs/haltes.md).
+
 ## Plan
 
 1. Routekaarten en trajectteksten van de SETP-site ophalen (`raw/web/`).
