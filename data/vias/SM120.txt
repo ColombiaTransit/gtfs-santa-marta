@@ -5,10 +5,10 @@ lm rot_lucha
 on Calle 6 @gaira
 x Calle 6 | Carrera 4 @rodadero
 lm arrecife
-todo Av. Tamaca hacia Rodadero Sur
+lm rodadero_sur    # Av. Tamaca (Carrera 2)
 x Calle 6 | Carrera 4 @rodadero
 on Calle 6 @gaira
-todo retorno Villas del Palmar
+lm villas_palmar   # retorno
 lm rot_lucha
 x Calle 30 | Carrera 19 @ciudadela   # calle 30 hasta puente Bavaria (Minuto)
 x Calle 22 | Avenida del Ferrocarril @centro

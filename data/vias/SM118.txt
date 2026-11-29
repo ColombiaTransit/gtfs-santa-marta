@@ -2,7 +2,7 @@
 # via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
 lm term_gaira
 lm irotama
-lm don_jaca       # retorno Zazué; routekaart: zuidpunt bij Don Jaca
+lm zazue          # retorno Zazué (La Paz)
 todo El Manantial (recorrido interno)
 lm bomba_zuca
 on Carrera 4 @rodadero

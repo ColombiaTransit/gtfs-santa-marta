@@ -3,10 +3,10 @@
 # kaart en tekst: rondrit begint en eindigt in Bastidas (carrera 35), niet bij de terminal Mamatoco
 lm bastidas
 todo Diagonal 9 / Carrera 35 / Calle 9C / Carrera 34 (Bastidas)
-todo Carrera 25A / Calle 9 / Carrera 22A / Calle 9A / Carrera 17C (Alfonso López)
+lm alfonso_lopez  # Carrera 25A / Calle 9 / Carrera 22A / Calle 9A / Carrera 17C
 x Calle 8 | Carrera 11 @centro
 x Calle 10 | Carrera 15 @centro
-todo Calle 10A hasta Sociedad Portuaria
+lm sociedad_portuaria   # via Calle 10A
 x Carrera 1 | Calle 22 @centro
 x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro

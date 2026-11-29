@@ -19,9 +19,18 @@ OSM heeft in Santa Marta **geen enkele busroute-relatie**. De shapes worden daar
   SM108 (geen retorno bij het nieuwe stadion), SM117 (niet via El Yucal), SM118 (zuidpunt Don Jaca), SM119 (eindigt in Mamatoco, niet Gaira).
 - Kruispunten uit de tekst die in OSM niet bestaan (andere nummering) zijn vervangen door een punt op de genoemde straat.
 
+## Photon (29 nov 2026)
+`scripts/geocode_places.py` (Action *Geocode places with Photon*, `PHOTON_URL`) zoekt de plekken uit `data/geocode_queries.csv`
+op → `raw/geocode/photon.json`. Overgenomen in `data/landmarks.csv` (bron `photon:`): Zazué (retorno SM118, La Paz),
+Villas del Palmar (retorno SM114/SM120), Bavaria, Villas de Santa Cruz, Parque de Santa Cruz, El Parque, Los Nogales,
+Sociedad Portuaria, Alfonso López, Av. Tamaca = Carrera 2 (Rodadero). La Bolivariana bevestigt de geschatte positie van de terminal Mamatoco.
+Niet gevonden: Timayui, La Rosalía, Andrea Carolina, Las Malvinas, Pamplonita, 8 de Febrero, Villa del Carmen, Nacho Vives,
+Punta Arrecha, Altos de Bahía Concha, Santa Fe, Tayrona, Los Fundadores, El Manantial, Terminal Mamatoco zelf.
+
 ## Nog te doen (`todo` in de via-bestanden)
-Recorridos internos in wijken zonder punt in OSM: Timayui, Taganga (Santropel), Andrea Carolina, Altos de Bahía Concha,
-Gaira (SM107), Líbano 2000/Santa Cruz-circuit, Nacho Vives, Santa Fe/Tayrona, Los Nogales, Villas del Palmar (retorno),
-Av. Tamaca/Rodadero Sur, El Manantial, La Rosalía, 8 de Febrero/Las Malvinas/Pamplonita, Bavaria/Mamatoco,
-Ciudad Equidad manzana 10, Av. de los Estudiantes, Alfonso López/Bastidas (SM105), glorieta vía alterna (SM116).
-Op te lossen met Photon (eigen server) of handmatige punten.
+Recorridos internos zonder punt in OSM of Photon: Timayui (SM102, SM109), Santropel/Taganga (SM102), Andrea Carolina (SM106, SM108),
+Altos de Bahía Concha (SM107), Gaira intern (SM107), Av. de los Estudiantes (SM107, SM117), Nacho Vives (SM111),
+Santa Fe/Tayrona (SM112, SM113), Calle 38/Carrera 14/Calle 33/Carrera 18 (SM112), Bastidas Diagonal 9/Carrera 35 (SM105),
+El Manantial (SM118), La Rosalía (SM121), 8 de Febrero/Las Malvinas/Pamplonita (SM122), Ciudad Equidad manzana 10 (SM104, SM119),
+glorieta vía alterna (SM116), Carrera 24F (SM115), retorno nuevo estadio (SM108, weggelaten).
+Hiervoor zijn handmatige punten nodig (lokale kennis of de routekaarten).

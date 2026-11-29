@@ -7,7 +7,7 @@ x Calle 6 | Carrera 4 @rodadero
 lm arrecife
 x Calle 6 | Carrera 4 @rodadero
 on Calle 6 @gaira
-todo retorno Villas del Palmar
+lm villas_palmar   # retorno
 lm rot_lucha
 x Avenida del Ferrocarril | Calle 22 @centro
 x Calle 22 | Carrera 5 @centro

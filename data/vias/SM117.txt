@@ -8,7 +8,7 @@ lm once_noviembre
 lm nueva_colombia
 lm rot_mamatoco
 pt 11.22343,-74.16052   # vía alterna
-todo Bavaria (parte trasera) / Mamatoco recorrido interno
+lm bavaria        # parte trasera; recorrido interno Mamatoco
 lm mamatoco
 lm rot_quinta
 x Avenida del Libertador | Carrera 24

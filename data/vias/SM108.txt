@@ -21,8 +21,10 @@ lm rot_quinta
 lm rot_mamatoco
 lm rot_piragua
 lm uan
-todo circuito interno Líbano 2000, Altos de Santa Cruz, Santa Lucía, Villas de Santa Cruz, Parque
-lm libano
+lm libano         # circuito interno: Líbano 2000, Altos de Santa Cruz, Santa Lucía, Villas de Santa Cruz, Parque, Curinca
+lm santa_cruz_parque
+lm santa_cruz_villas
+lm el_parque
 lm curinca
 lm rot_lucha
 lm term_lucha
