@@ -174,7 +174,12 @@ def main() -> int:
         n = len(data.get("elements", []))
         if name in ("stops", "routes", "stations"):
             if name == "routes" and not any(e["type"] == "relation" for e in data["elements"]):
-                sys.exit("routes: no relations returned, keeping the old file")
+                # Santa Marta has (had) no bus route relations in OSM at all:
+                # an empty result is normal, but never overwrite a non-empty file
+                if (OUT / "overpass_routes.json").exists():
+                    print("routes: no relations returned, keeping the old file", file=sys.stderr)
+                    continue
+                print("routes: no relations in OSM", file=sys.stderr)
             data.pop("osm3s", None)                  # timestamps would change the file on every run
             write_json(OUT / f"overpass_{name}.json", data)
         elif name == "roads":
