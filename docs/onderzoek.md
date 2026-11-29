@@ -80,3 +80,19 @@ SM103 (Gaira – luchthaven – Bonda) dekt grotendeels 03 (Bonda – luchthaven
   10 jun 2026: gerente noemt het systeem "disfuncional, incompleto e inoperante" (Opinión Caribe 24 jun 2026).
 - SETP-persberichten feb 2025 gebruiken nummers 04/11/15/16/19/22/25; elektrische proefbus okt 2025–feb 2026 op "Aeropuerto – Bonda" (geen nummer).
 - Alleen reisblogs/luchthavensites noemen "SM101" (vermoedelijk overgenomen van de SETP-site; één site zegt "SM101 printed on the front", niet bevestigd).
+
+## Vervoerders en andere databronnen (29 nov 2026)
+- **Consorcio Ziruma** (Cootransmag, Rodamar, Rodaturs; ~20 routes): geen website gevonden; communiceert via sociale media
+  (feb 2024 verlenging R012 Líbano – Don Jaca en R018 Av. del Río directo Bastidas; mei 2026 retorno van Av. del Fundador naar Carrera 6;
+  2024 heractivering Ruta 10 naar het zuiden/María Eugenia; 24 sep 2026 herstart na paro armado met ~100 busetas vanaf Mamatoco).
+- **Cootransmag**: www.cootransmag.com (Troncal del Caribe frente Urb. El Parque = despacho Cootransmag); niet bereikbaar voor Claude.
+- **Transportes Bastidas S.C.A.** (~4 routes, o.a. 16): geen website gevonden; schortte 22 sep 2026 alle routes op (2 bussen in brand gestoken).
+- **Moovit** (agency "STU", 15 lijnen, 164 haltes; vermoedelijk ~2020–2021, crowdsourced): 03 Bonda – Aeropuerto (54 haltes, 05–22 u, elke 10 min),
+  03A Bastidas – Cristo Rey, 03B Timayui – Kra19 – Don Jaca, 03C Yucal – Cristo Rey, 03D Bonda – Ocean – Don Jaca, 03F-LA30 Timayui – Don Jaca (67 haltes),
+  03G Líbano – Don Jaca, TAG-CDT Taganga – Central de Transporte. Volledige haltevolgordes (namen grotendeels adressen/"Unnamed Road").
+  Moovit-data is niet vrij herbruikbaar → alleen ter controle. Vermoedelijk: 03C ≈ 16, 03G ≈ 12, 03B/03F ≈ 15.
+- **Rome2rio**: "Ruta 03 – Parada 50 → Parada 60", "Ruta 04 – Parada 34", "lijn 16 Parada 1636 → 1639", operator SETP, elke 15 min. Bron niet vermeld
+  (mogelijk een feed van het SETP aan Google/Rome2rio). Contact volgens Rome2rio: solicitudpqr@setpsantamarta.gov.co, +57 605 431 7777.
+- **ColombiaInfo/ColombiaGTFS** map "Santa Marta SETP": alleen een readme (links SETP-site en STU-Facebook), geen GTFS.
+- Idee: derecho de petición aan het SETP (solicitudpqr@ / operaciones@) om de actuele routes (recorridos, frecuencias, paraderos), het Anexo Técnico
+  de Rutas van Decreto 232/2021 en een eventuele GTFS op te vragen; het SETP heeft een vlootvolgsysteem en 1.140 genummerde paraderos.
