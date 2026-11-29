@@ -26,3 +26,43 @@ Bron: https://setpsantamarta.gov.co/infraestructura-y-operaciones/operaciones/ �
 ## Overige bronnen
 - Scriptie Valentina Peralta González (UCC), hfst. 6.4 met SETP-routekaarten.
 - Noordelijke zone (Minca, Bonda, Tayrona, Palomino): intermunicipale/rurale diensten, niet in SETP.
+
+## Regelgeving en twee routenetten (onderzoek 29 nov 2026)
+
+**Belangrijk: de SM101–SM122 rijden (nog) niet.** In de praktijk rijden de genummerde TPC-routes 01–25 (met hulproutes zoals 04A).
+- Okt 2024 (boletín 0607): het SETP neemt eerst de **24 bestaande TPC-routes** over (20 Consorcio Ziruma, 4 Transportes Bastidas) en
+  voegt daarna **22 nieuwe routes** toe zodra het centrale recaudo 100% werkt. Die 22 = vrijwel zeker SM101–SM122 (pagina *Operaciones*).
+- Decreto 232/2021 (decreto transicional), art. 9 (gewijzigd door Decreto 055/2022, gaceta 023 van 12 apr 2022): herstructurering naar
+  een esquema operativo por rutas volgens een **Anexo Técnico de Rutas**, gefaseerd; integratie met intermunicipaal in de terminals;
+  verplicht gebruik van paraderos. Het anexo zelf is niet gevonden. Decreto 055 noemt geen frequenties of routenummers.
+- Decreto 232/2021 wijzigt ook Decreto 090/2018 en Decreto 459/2019 (inhoud 459 niet gevonden) en Decreto 342/2021.
+- Resolución 0699/2018 (Secretaría de Movilidad): route naar Taganga (proefroute SETP).
+- Paraderos: sinds dec 2019 installeert het SETP 1.140 paraderos, waarvan 67 met meubilair (M10).
+
+**Huidige routes (nieuws 2019–2025)**, operators Consorcio Ziruma (Cootransmag, Rodamar, Rodaturs) en Transportes Bastidas:
+| Ruta | Naam / traject | Despacho | Bron |
+|---|---|---|---|
+| 01 | La Rosalía – Rodadero – Gaira (via Ciudad Equidad, Mamatoco, Libertador, Ferrocarril, Calle 22, Cra 4, Ziruma) | Rosalía | alcaldía 2020 |
+| 02 | Bonda – 20 de Octubre – 11 de Nov – Libertador – Ferrocarril – Cra 1 – Calle 22 – Cra 8 – Minuto de Dios – Calle 30 – La Lucha – Troncal – Gaira – Rodadero – Calle 12 – Av. Tamacá | El Curval | Fiestas del Mar 2024 |
+| 03 | Bonda – 11 de Nov – Ferrocarril – Cra 1 – Calle 22 – Ziruma – Rodadero – Carretera Turística – Aeropuerto; terug via La Paz | El Curval | Fiestas del Mar 2024 |
+| 03F | "LA30", start Don Jaca (Moovit) | Don Jaca | Moovit |
+| 04 | Cootransmag – Troncal – La Lucha – UCC – Rot. Mamatoco – Libertador – Cra 24 – Calle 22 – Cra 5 – Ferrocarril – Calle 11/Cra 11 – Taganga – San Tropel | Cootransmag | alcaldía feb 2019 |
+| 04A | Cootransmag – El Parque – Santa Cruz – Calle 48 – Curinca – rot. de la U – Ciudadela – Calle 30 – Minuto de Dios – Av. del Río – Cra 5 – Ferrocarril – Mercado – Calle 11 – Cra 16 – Vía Alterna – Cra 11 – Taganga | Cootransmag | alcaldía feb 2019 |
+| 06 | Minuto – Bastidas (Cootransmag – La Lucha – Concepción – Santa Cruz – Curinca – Minuto de Dios – centro – Libertador – Bastidas/Chimila) | Cootransmag | alcaldía jun 2020 |
+| 11 | Bonda – La Paz (El Curval – Bonda – 11 de Nov – Troncal – UCC – Terminal – Villa del Mar – Unimag – Ferrocarril – Cra 1 – Calle 22 – Cra 4 – Batallón – Ziruma – Rodadero – La Paz) | El Curval | alcaldía 2020, 2024 |
+| 12 | Líbano – Don Jaca (Parque – Concepción – Andrea Carolina – Terranova – Líbano – UCC – Bolivariana – Buenavista – Libertador – Ferrocarril – Calle 22 – Cra 4 – Ziruma – Rodadero – Carretera Turística – Don Jaca) | Don Jaca | Ziruma feb 2024, Fiestas del Mar |
+| 15 | Don Jaca – La 30 – Timayui (Timayui – Garagoa – 11 de Nov – Buenavista – Troncal – Libertador – Ferrocarril – Cra 1 …; verlengd naar Unimag–Gaira) – **elke ~8 min, 05:00–22:30** | Timayui | SETP/Seguimiento 2024–2025 |
+| 16 | Cristo Rey – El Yucal (Ciudad Equidad – Yucal – Buenavista – Libertador – Ferrocarril – Cra 1 – Calle 22 – Cra 4 – Ziruma – Rodadero – Carretera Turística – Cristo Rey); Transportes Bastidas, 28 voertuigen | La Rosalía | Fiestas del Mar 2024 |
+| 18 | Av. del Río directo Bastidas (verlengd feb 2024: 17 de Dic, Juan 23, Alfonso López, Pescaito, Cra 1, Playa Prado, Av. del Río, Bavaria, Las Malvinas …) | ? | Ziruma feb 2024 |
+| 19 | Troncal – Almendro (El Líbano – Parque – Concepción – Terminal – Villa del Mar – Unimag – Ciudadela – centro – Ferrocarril – Juan XXIII – 17 de Dic – Chimila) | El Líbano | alcaldía jun 2020 |
+| 22 | Santa Rita – Los Almendros | ? | SETP 2025 |
+| 23 | La U – Minuto – Almendro (Cootransmag – La Lucha – Rot. Mamatoco – UCC – Terminal – Unimag – Ciudadela – Minuto de Dios – centro – Chimila) | Cootransmag | alcaldía jun 2020 |
+| 25 | Bastidas – Avenida del Río | ? | SETP 2025 |
+Overige namen (2022, 23 routes): Rodadero – Gaira; Gaira – Rodadero – Curval; Aeropuerto; Cra 24 – Taganga – UCC; Minuto – Bastidas;
+Gaira – Rodadero – Equidad; Rodadero – Gaira – Calle 2; Pantano; La 39 – 11 Noviembre; La U – La Paz; Líbano – Don Jaca; Avenida del …
+
+**Dienstregeling (nieuws):** normaal 04:00–20:30 (laatste vertrek, Semana Santa 2024); Ruta 15 elke ~8 min 05:00–22:30; nachtroutes
+naar Unimag 19:00–22:00 elke 12–15 min met 25–29 voertuigen per route; 2022: 559 vertrekken/dag, meestal elke 5–7 min.
+
+**Andere databronnen:** Rome2rio toont "Ruta 04 - Parada 34" e.d. (operator SETP, elke 15 min) → er bestaat ergens een feed met
+genummerde paradas (herkomst onbekend). Moovit: "STU" 15 lijnen, 164 haltes (vermoedelijk 2020).
