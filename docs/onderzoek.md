@@ -66,3 +66,17 @@ naar Unimag 19:00–22:00 elke 12–15 min met 25–29 voertuigen per route; 202
 
 **Andere databronnen:** Rome2rio toont "Ruta 04 - Parada 34" e.d. (operator SETP, elke 15 min) → er bestaat ergens een feed met
 genummerde paradas (herkomst onbekend). Moovit: "STU" 15 lijnen, 164 haltes (vermoedelijk 2020).
+
+## Rijden de SM-routes? (gericht gezocht, 29 nov 2026)
+**Vergelijking SM ↔ genummerde routes:** geen 1-op-1-nummering (SM101 ≠ 01: 01 = La Rosalía – Gaira, SM101 = Gaira – luchthaven – Santa Rita).
+Wel herindeling van bestaande trajecten: SM102 ≈ 04 (Taganga, vanaf Mamatoco identiek); SM115 ≈ 19 (Concepción – Unimag – Ciudadela – 17 de Dic – Chimila/Bastidas);
+16 (Ciudad Equidad – Cristo Rey) = SM119 + SM116 geknipt bij Gaira/centro; 11 (Curval – La Paz) = SM110 + SM118; SM109 ≈ begin van 15 (Timayui).
+SM103 (Gaira – luchthaven – Bonda) dekt grotendeels 03 (Bonda – luchthaven), maar via de Troncal i.p.v. het centrum.
+
+**Bewijs dat ze (nog) niet rijden:**
+- SM-routes = strategie *Rutas por el cambio* (scriptie Peralta: "6.4 Rutas … SM101 …"; alcaldía 10 feb 2021: de routes gaan rijden "con la fase final de la implementación del sistema").
+- Okt 2024: 22 nieuwe routes pas als het centrale recaudo 100% werkt.
+- Recaudo: contract 2023, $19.840 mln betaald, per 30 jun 2025 niet geleverd/in bedrijf (Contraloría; Opinión Caribe 15 jan 2026: SETP "proyecto inconcluso", start verwacht 1e helft 2026).
+  10 jun 2026: gerente noemt het systeem "disfuncional, incompleto e inoperante" (Opinión Caribe 24 jun 2026).
+- SETP-persberichten feb 2025 gebruiken nummers 04/11/15/16/19/22/25; elektrische proefbus okt 2025–feb 2026 op "Aeropuerto – Bonda" (geen nummer).
+- Alleen reisblogs/luchthavensites noemen "SM101" (vermoedelijk overgenomen van de SETP-site; één site zegt "SM101 printed on the front", niet bevestigd).
