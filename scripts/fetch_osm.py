@@ -3,8 +3,9 @@
 Export the OpenStreetMap data the feed needs from our own Overpass server
 into raw/osm/. Data © OpenStreetMap contributors, ODbL.
 
-The Overpass URL comes from the OVERPASS_URL environment variable (the
-interpreter endpoint, e.g. https://example.org/api/interpreter). It is kept
+The Overpass URL comes from the OVERPASS_URL environment variable: either
+the API base (https://example.org/api/overpass/) or the interpreter endpoint
+itself; "interpreter" is appended when missing. It is kept
 out of the log and of error messages.
 
 Writes:
@@ -94,6 +95,10 @@ def server() -> tuple[str, callable]:
     url = os.environ.get("OVERPASS_URL", "").strip()
     if not url:
         sys.exit("OVERPASS_URL is not set")
+    # the organization variable holds the API base (".../api/overpass/");
+    # queries go to its interpreter endpoint
+    if not url.rstrip("/").endswith("/interpreter"):
+        url = url.rstrip("/") + "/interpreter"
     host = urlparse(url).netloc or url
     return url, lambda text: str(text).replace(url, "<OVERPASS_URL>").replace(host, "<overpass-host>")
 
