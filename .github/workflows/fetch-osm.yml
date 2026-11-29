@@ -1,8 +1,8 @@
 name: Fetch OSM data from Overpass
 
-# Uses the OVERPASS_URL secret (the interpreter endpoint of our own Overpass
-# server). It must be a secret, not a variable: GitHub masks secrets in the
-# log, but prints variables in plain text.
+# Uses OVERPASS_URL (the interpreter endpoint of our own Overpass server):
+# the repo/org secret if there is one, otherwise the organization variable.
+# Note: a variable is not masked, so its value can appear in the log.
 
 on:
   workflow_dispatch:
@@ -30,7 +30,7 @@ jobs:
 
       - name: Export OSM data
         env:
-          OVERPASS_URL: ${{ secrets.OVERPASS_URL }}
+          OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
           PARTS: ${{ github.event.inputs.parts }}
         run: python scripts/fetch_osm.py $PARTS
 

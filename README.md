@@ -17,7 +17,7 @@ Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_
 ## Actions
 
 - **Fetch SETP route maps and itineraries** – `scripts/fetch_setp_routes.py` haalt de pagina *Operaciones*, de routekaarten en de trajectteksten naar `raw/web/` (`itinerarios.json`).
-- **Fetch OSM data from Overpass** – `scripts/fetch_osm.py` exporteert haltes, busroute-relaties, stations, wegennet en POI's naar `raw/osm/` (© OpenStreetMap-bijdragers, ODbL). Vereist secret `OVERPASS_URL` (geen variable: die verschijnt in het log).
+- **Fetch OSM data from Overpass** – `scripts/fetch_osm.py` exporteert haltes, busroute-relaties, stations, wegennet en POI's naar `raw/osm/` (© OpenStreetMap-bijdragers, ODbL). Gebruikt `OVERPASS_URL`: secret als dat er is, anders de organisatievariabele.
 
 ## Plan
 
