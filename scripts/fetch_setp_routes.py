@@ -84,12 +84,28 @@ def parse(html: str) -> dict[str, dict]:
             current = None                          # next section of the page
         else:
             current["itinerary"].append(text)
-    for r in routes.values():
+    for code, r in routes.items():
         r["itinerary"] = " ".join(r["itinerary"])
+        # "RUTA SM106 – RUTA DEL FERROCARRIL (...)" -> "RUTA DEL FERROCARRIL (...)"
+        r["name"] = re.sub(rf"^(RUTA\s+)?{code}\s*[-–:]\s*", "", r["name"], flags=re.I)
     return routes
 
 
+def reparse() -> int:
+    """--offline: parse raw/web/operaciones.html again, keep the image list."""
+    routes = parse((OUT / "operaciones.html").read_text(encoding="utf-8"))
+    files = json.loads((OUT / "index.json").read_text(encoding="utf-8"))
+    for code, r in routes.items():
+        r["image"] = (files.get(code) or [None])[0]
+    (OUT / "itinerarios.json").write_text(
+        json.dumps(dict(sorted(routes.items())), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(routes)} routes parsed")
+    return 0
+
+
 def main() -> int:
+    if "--offline" in sys.argv:
+        return reparse()
     OUT.mkdir(parents=True, exist_ok=True)
     r = SESSION.get(PAGE, timeout=60)
     r.raise_for_status()
