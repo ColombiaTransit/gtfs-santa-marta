@@ -1,0 +1,28 @@
+# SM108 RUTA EL PARQUE (La Lucha–Camellón de la Bahía)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+todo retorno entrada nuevo estadio (tekst); routekaart toont dit niet -> weggelaten
+lm rot_curinca
+lm curinca        # Curinca, Santa Cruz
+x Carrera 22 | Calle 46 @lucha
+todo Carrera 24 / El Parque / Santa Lucía / bodegas Donado / Andrea Carolina
+lm libano         # Líbano 2000
+lm uan
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm rot_piragua
+lm uan
+todo circuito interno Líbano 2000, Altos de Santa Cruz, Santa Lucía, Villas de Santa Cruz, Parque
+lm libano
+lm curinca
+lm rot_lucha
+lm term_lucha

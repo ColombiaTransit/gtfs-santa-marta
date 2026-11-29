@@ -1,0 +1,19 @@
+# SM113 CHIMILA (Mamatoco – Av del Río)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Rio
+x Calle 28 | Carrera 2 @centro
+x Calle 27 | Carrera 4 @centro
+x Carrera 4 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Rio @centro
+x Avenida del Rio | Avenida del Libertador
+todo Los Nogales, Santa Fe
+lm pantano        # Pantano, Los Fundadores
+lm chimila
+lm pantano
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm term_mamatoco

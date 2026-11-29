@@ -1,0 +1,22 @@
+# SM109 SAN PABLO (Timayui – San Pablo)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm cantilito
+todo Timayui 1 y 2 (recorrido interno)
+lm rot_mamatoco
+lm rot_piragua
+lm cootransmag
+lm unimagdalena
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+x Carrera 19 | Calle 30 @ciudadela
+x Calle 30 | Carrera 5 @centro
+on Calle 40 @san_pablo
+x Carrera 5 | Calle 30 @centro
+x Calle 30 | Carrera 19 @ciudadela
+x Carrera 19 | Avenida del Ferrocarril @ciudadela
+lm unimagdalena
+lm cootransmag
+lm rot_lucha
+lm rot_piragua
+lm term_mamatoco

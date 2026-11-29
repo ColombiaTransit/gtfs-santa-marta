@@ -1,0 +1,17 @@
+# SM104 VIA A MINCA (La Lucha – Ciudad Equidad)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+lm rot_piragua
+lm rot_mamatoco
+lm villa_toledo   # vía a Minca
+lm ciudad_equidad
+todo Ciudad Equidad recorrido interno hasta manzana 10
+lm villa_toledo
+lm rot_mamatoco
+lm rot_piragua
+lm rot_lucha
+x Avenida del Ferrocarril | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+lm term_lucha

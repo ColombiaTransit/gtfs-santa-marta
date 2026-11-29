@@ -1,0 +1,24 @@
+# SM115 RODRIGO GALVÁN DE BASTIDAS (Urb. El Parque – La U – Chimila)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+on Carrera 27 @lucha    # torre / remates Marilyn (calle 48)
+x Carrera 26 | Calle 39 @lucha
+x Calle 39 | Carrera 22 @lucha
+pt 11.21958,-74.18717             # glorieta entrada al Parque
+lm cootransmag
+lm unimagdalena
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+x Carrera 19 | Calle 7 @centro
+x Calle 7 | Carrera 19 @veinte_julio
+x Carrera 20 | Calle 11 @veinte_julio
+todo Carrera 24F (niet in OSM)
+lm diciembre17
+lm bastidas
+lm diciembre17
+x Calle 10A | Carrera 20 @veinte_julio
+x Calle 7 | Carrera 19 @veinte_julio
+x Carrera 19 | Avenida del Ferrocarril @ciudadela
+lm unimagdalena
+lm cootransmag
+lm term_lucha

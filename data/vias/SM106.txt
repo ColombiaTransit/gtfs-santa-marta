@@ -1,0 +1,16 @@
+# SM106 RUTA DEL FERROCARRIL (La Lucha – Av del Ferrocarril)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+on Calle 53 @rot_curinca    # via Carrera 29 (antiguo Royer); kruising niet in OSM
+todo Andrea Carolina (carrera 30, recorrido interno)
+on Carrera 24 @lucha
+x Carrera 21F | Calle 46 @lucha
+lm rot_lucha
+x Avenida del Ferrocarril | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Avenida del Ferrocarril @centro
+lm term_lucha

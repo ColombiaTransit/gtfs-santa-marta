@@ -1,0 +1,24 @@
+# SM102 TAGANGA (Mamatoco – Taganga)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm cantilito      # Garagoa, Cantilito
+todo Timayui 1 y 2 (recorrido interno)
+lm rot_mamatoco
+lm rot_quinta     # Buenavista
+x Avenida del Libertador | Carrera 24
+x Carrera 24 | Calle 22
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+lm mercado        # calle 11
+x Calle 11 | Carrera 11 @centro
+lm taganga
+todo Taganga recorrido interno hasta Santropel / IED
+x Carrera 11 | Calle 10 @centro
+x Calle 10 | Carrera 5 @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 24
+x Carrera 24 | Avenida del Libertador
+lm rot_quinta
+lm term_mamatoco

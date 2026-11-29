@@ -1,0 +1,15 @@
+# SM114 GAIRA (Av. Ferrocarril – Arrecife)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+on Calle 6 @gaira
+x Calle 6 | Carrera 4 @rodadero
+lm arrecife
+x Calle 6 | Carrera 4 @rodadero
+on Calle 6 @gaira
+todo retorno Villas del Palmar
+lm rot_lucha
+x Avenida del Ferrocarril | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+lm term_lucha

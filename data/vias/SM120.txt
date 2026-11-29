@@ -1,0 +1,22 @@
+# SM120 RODADERO (Centro – Rodadero Sur)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha
+on Calle 6 @gaira
+x Calle 6 | Carrera 4 @rodadero
+lm arrecife
+todo Av. Tamaca hacia Rodadero Sur
+x Calle 6 | Carrera 4 @rodadero
+on Calle 6 @gaira
+todo retorno Villas del Palmar
+lm rot_lucha
+x Calle 30 | Carrera 19 @ciudadela   # calle 30 hasta puente Bavaria (Minuto)
+x Calle 22 | Avenida del Ferrocarril @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 8 @centro
+on Carrera 8 @san_pablo
+x Calle 30 | Carrera 19 @ciudadela
+lm term_lucha

@@ -1,0 +1,22 @@
+# SM117 ESTUDIANTES (11 de Noviembre – Santa Rita)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm villa_toledo
+# El Yucal weggelaten: routekaart gaat direct naar 11 de Noviembre
+lm once_noviembre
+lm nueva_colombia
+lm rot_mamatoco
+pt 11.22343,-74.16052   # vía alterna
+todo Bavaria (parte trasera) / Mamatoco recorrido interno
+lm mamatoco
+lm rot_quinta
+x Avenida del Libertador | Carrera 24
+x Carrera 24 | Calle 22
+x Calle 22 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+todo Av. de los Estudiantes -> Calle 22
+x Calle 22 | Carrera 24
+x Carrera 24 | Avenida del Libertador
+lm rot_quinta
+lm term_mamatoco

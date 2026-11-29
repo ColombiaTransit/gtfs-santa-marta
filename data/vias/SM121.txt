@@ -1,0 +1,17 @@
+# SM121 RUTA DEL RÍO (Rosalia – Av. Del Rio)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm villa_toledo
+todo La Rosalía (entrada + recorrido interno)
+lm villa_toledo
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Rio
+x Avenida del Rio | Carrera 4 @centro
+x Carrera 4 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Rio @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm term_mamatoco

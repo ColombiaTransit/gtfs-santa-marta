@@ -1,0 +1,23 @@
+# SM107 BAHÍA CONCHA (Gaira – Bahia Concha)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_gaira
+lm bomba_zuca
+on Carrera 4 @rodadero
+on Calle 13 @gaira
+x Calle 13 | Carrera 14 @gaira
+x Carrera 10 | Calle 2 @gaira
+on Carrera 9 @gaira
+on Calle 2 @rodadero
+lm ziruma
+x Carrera 4 | Calle 22 @centro
+todo Av. de los Estudiantes (Calle 22 -> Av. del Libertador; naam niet in OSM)
+x Carrera 24 | Avenida del Libertador
+lm bastidas       # entrada barrio Bastidas, parque
+todo Altos de Bahía Concha (recorrido interno, retorno)
+lm bastidas
+x Carrera 24 | Avenida del Libertador
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+todo Gaira recorrido interno
+lm term_gaira

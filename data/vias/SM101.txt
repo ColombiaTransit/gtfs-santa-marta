@@ -1,0 +1,18 @@
+# SM101 SANTA RITA (Aeropuerto – Av.SantaRita)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_gaira
+lm irotama        # doble calzada, Bello Horizonte
+lm aeropuerto
+lm la_paz         # recorrido interno barrio La Paz
+lm bomba_zuca
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+lm term_gaira

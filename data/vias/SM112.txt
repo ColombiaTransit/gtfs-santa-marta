@@ -1,0 +1,22 @@
+# SM112 LA 30 (Pantano – María Eugenia)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco   # U en la rotonda
+lm rot_quinta
+x Avenida del Libertador | Carrera 24
+x Carrera 24 | Calle 22
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+x Calle 30 | Carrera 13 @centro
+x Carrera 13 | Calle 38 @centro
+todo Calle 38 / Carrera 14 / Calle 33 / Carrera 18 (kruisingen niet in OSM)
+x Calle 30 | Carrera 18 @ciudadela
+x Calle 30 | Carrera 5 @centro
+x Carrera 5 | Calle 22 @centro
+x Calle 22 | Carrera 24
+x Carrera 24 | Avenida del Libertador
+lm galicia
+on Vía Alterna al Puerto @galicia
+todo variante debajo del puente de Galicia; Santa Fe, Tayrona (recorrido interno)
+lm rot_quinta
+lm term_mamatoco

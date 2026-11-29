@@ -1,0 +1,8 @@
+# SM122 UNIVERSIDAD DEL MAGDALENA (Universidad del Magdalena – Las Malvinas)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+lm rot_lucha      # U bajo el puente
+lm unimagdalena
+todo 8 de Febrero, Las Malvinas, Pamplonita, Villa del Carmen (recorrido interno)
+lm unimagdalena
+lm term_lucha

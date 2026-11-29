@@ -1,0 +1,18 @@
+# SM103 UNIVERSITARIA (Gaira – Troncal del Caribe)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_gaira
+lm irotama
+lm aeropuerto
+lm la_paz
+lm bomba_zuca
+lm term_gaira     # pasa por el otro sentido frente a la terminal
+lm rot_lucha
+lm rot_piragua
+lm rot_quinta     # Buenavista
+lm rot_mamatoco
+lm bonda          # "YE", recorrido interno
+lm rot_mamatoco
+lm rot_quinta
+lm rot_piragua
+lm rot_lucha
+lm term_gaira

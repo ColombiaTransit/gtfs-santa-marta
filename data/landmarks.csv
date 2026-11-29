@@ -1,0 +1,44 @@
+key,lat,lon,street,source,note
+term_gaira,11.1764764,-74.2303046,,osm:Terminal Intermedia de Gaira,Terminal de Transferencia de Gaira
+term_mamatoco,11.2262,-74.1685,Avenida Calle 29,schatting,Terminal de Transferencia y Patio Taller Mamatoco (La Bolivariana; tussen Calle 29/Libertador en Troncal)
+term_lucha,11.2190,-74.1912,Avenida del Ferrocarril,schatting,Terminal de Transferencia de La Lucha (bij Rotonda de La Lucha)
+rot_lucha,11.21861,-74.19014,@roundabout,osm:Rotonda de La Lucha,Glorieta de la Lucha / Sierra Nevada
+rot_piragua,11.22186,-74.17549,@roundabout,osm:Rotonda José Benito Barrios,Glorieta de la Piragua
+rot_mamatoco,11.22454,-74.16429,@roundabout,osm:Rotonda Mamatoco,Glorieta de Mamatoco
+rot_quinta,11.22872,-74.17463,@roundabout,osm:rotonde,Glorieta del Buenavista / Quinta de San Pedro Alejandrino
+rot_curinca,11.21400,-74.19068,@roundabout,osm:Rotonda Curinca,
+rot_aeropuerto,11.12730,-74.22610,@roundabout,osm:Rotonda Aeropuerto Simón Bolivar,
+aeropuerto,11.1215,-74.2300,,schatting,terminal luchthaven
+bomba_zuca,11.18656,-74.22546,@roundabout,osm:rotonde Rodadero - Cruce Alcatraces,Bomba Zuca (aansluiting Carrera 4 Rodadero)
+ziruma,11.2159221,-74.2144911,Carrera 4,osm:Ziruma viewpoint,Carrera 4 bij Ziruma
+mercado,11.2454117,-74.2057783,,osm:Mercado Publico,
+cootransmag,11.220289,-74.1878246,,osm:Cootransmag,
+unimagdalena,11.2241756,-74.1854211,,osm:Universidad del Magdalena,
+uan,11.2215882,-74.1730025,,osm:Universidad Antonio Nariño,sede Troncal
+estadio_nuevo,11.1905215,-74.1992169,,osm:Estadio Sierra Nevada,retorno entrada nuevo estadio
+arrecife,11.2003359,-74.225573,Carrera 4,osm:Centro Comercial Arrecife,
+irotama,11.1504278,-74.2255222,,osm:Irotama Resort,zona hotelera
+la_paz,11.14446,-74.21903,,osm:La Paz,barrio La Paz
+cristo_rey,11.1289699,-74.2243615,,osm:Iglesia de Cristo Rey,
+don_jaca,11.0995708,-74.2174399,,osm:Urbano Don Jaca,
+bonda,11.2350,-74.1235,,osm:Bonda (scholen/politie),
+curval,11.235153,-74.0880143,,osm:El Curval,
+cantilito,11.2278659,-74.1516081,,osm:Parque Cantilito,Garagoa / Cantilito
+villa_toledo,11.2214205,-74.1582872,,osm:Villa Toledo,
+ciudad_equidad,11.2045275,-74.1646518,,osm:Ciudad Equidad,
+yucal,11.2126091,-74.1529507,,osm:El Yucal,
+once_noviembre,11.2232771,-74.1529967,,osm:11 de Noviembre,
+nueva_colombia,11.2236817,-74.1570794,,osm:Nueva Colombia,
+taganga,11.26748,-74.19197,,osm:Camellón de Taganga,
+bahia_concha,11.2950522,-74.1508688,,osm:Bahia Concha parking,
+bastidas,11.2474053,-74.1746163,,osm:D1 Bastidas,barrio Bastidas
+diciembre17,11.24781,-74.18028,,osm:17 de Diciembre,
+galicia,11.2419218,-74.1778866,,osm:Campo de Fútbol de Galicia,
+pantano,11.240638,-74.1733503,,osm:IED El Pantano,
+chimila,11.2477082,-74.1682888,,osm:Escuela Chimila,
+el_pando,11.2162954,-74.197403,,osm:El Pando,
+san_pablo,11.2218712,-74.2136726,,osm:San Pablo,calle 40 de San Pablo
+veinte_julio,11.2498928,-74.1951767,,osm:IED 20 de Julio,
+curinca,11.2120999,-74.1886456,,osm:Campo de Fútbol de Curinca,
+libano,11.2124192,-74.1740924,,osm:IED El Libano,Líbano 2000 (bij benadering)
+ciudadela,11.22421,-74.19710,,osm:Ciudadela,

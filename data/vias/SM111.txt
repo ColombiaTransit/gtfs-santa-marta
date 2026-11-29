@@ -1,0 +1,22 @@
+# SM111 RUTA 20 DE JULIO (Lucha – Centro -Nacho Vives)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_lucha
+x Calle 30 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+lm mercado        # calle 10, pueblito
+x Calle 10 | Carrera 11 @centro
+x Carrera 11 | Calle 6 @centro
+x Calle 6 | Carrera 19 @centro
+lm veinte_julio
+todo Carrera 21 / Nacho Vives hasta Punta Arrecha
+on Vía Alterna al Puerto @veinte_julio
+x Carrera 16 | Calle 6 @centro
+x Calle 6 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+x Calle 30 | Carrera 19 @ciudadela
+lm el_pando
+lm term_lucha

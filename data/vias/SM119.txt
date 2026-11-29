@@ -1,0 +1,18 @@
+# SM119 CIUDAD EQUIDAD (Ciudad Equidad – Centro)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_mamatoco
+lm rot_mamatoco
+lm villa_toledo
+lm ciudad_equidad
+todo Ciudad Equidad recorrido interno hasta manzana 10
+lm villa_toledo
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm term_mamatoco   # tekst zegt "terminal de gaira": vermoedelijk fout

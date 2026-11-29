@@ -1,0 +1,8 @@
+# SM116 POZOS COLORADOS (Zona Hotelera, Don Jaca)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_gaira
+lm irotama        # cadena hotelera Pozos Colorados
+lm don_jaca
+todo retorno glorieta desvío vía alterna (sur de Don Jaca)
+lm cristo_rey
+lm term_gaira

@@ -1,0 +1,18 @@
+# SM118 CAMELLÓN DE LA BAHÍA (La Paz – Centro)
+# via-punten uit raw/web/itinerarios.json; syntax: zie scripts/build_shapes.py
+lm term_gaira
+lm irotama
+lm don_jaca       # retorno Zazué; routekaart: zuidpunt bij Don Jaca
+todo El Manantial (recorrido interno)
+lm bomba_zuca
+on Carrera 4 @rodadero
+lm ziruma
+x Carrera 4 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro   # camellón
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+lm term_gaira
