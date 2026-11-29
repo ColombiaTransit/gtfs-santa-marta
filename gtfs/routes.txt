@@ -1,0 +1,23 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+SM101,SETP,SM101,Santa Rita (Aeropuerto – Av. Santa Rita),3,0B4F8C,FFFFFF
+SM102,SETP,SM102,Taganga (Mamatoco – Taganga),3,0B4F8C,FFFFFF
+SM103,SETP,SM103,Universitaria (Gaira – Troncal del Caribe),3,0B4F8C,FFFFFF
+SM104,SETP,SM104,Vía a Minca (La Lucha – Ciudad Equidad),3,0B4F8C,FFFFFF
+SM105,SETP,SM105,Ruta Calle 19 (La Lucha – Av del Ferrocarril),3,0B4F8C,FFFFFF
+SM106,SETP,SM106,Ruta del Ferrocarril (La Lucha – Av del Ferrocarril),3,0B4F8C,FFFFFF
+SM107,SETP,SM107,Bahía Concha (Gaira – Bahia Concha),3,0B4F8C,FFFFFF
+SM108,SETP,SM108,Ruta El Parque (La Lucha – Camellón de La Bahía),3,0B4F8C,FFFFFF
+SM109,SETP,SM109,San Pablo (Timayui – San Pablo),3,0B4F8C,FFFFFF
+SM110,SETP,SM110,Libertador (Curval – Centro),3,0B4F8C,FFFFFF
+SM111,SETP,SM111,Ruta 20 de Julio (Lucha – Centro – Nacho Vives),3,0B4F8C,FFFFFF
+SM112,SETP,SM112,La 30 (Pantano – María Eugenia),3,0B4F8C,FFFFFF
+SM113,SETP,SM113,Chimila (Mamatoco – Av del Río),3,0B4F8C,FFFFFF
+SM114,SETP,SM114,Gaira (Av. Ferrocarril – Arrecife),3,0B4F8C,FFFFFF
+SM115,SETP,SM115,Rodrigo Galván de Bastidas (Urb. El Parque – La U – Chimila),3,0B4F8C,FFFFFF
+SM116,SETP,SM116,"Pozos Colorados (Zona Hotelera, Don Jaca)",3,0B4F8C,FFFFFF
+SM117,SETP,SM117,Estudiantes (11 de Noviembre – Santa Rita),3,0B4F8C,FFFFFF
+SM118,SETP,SM118,Camellón de La Bahía (La Paz – Centro),3,0B4F8C,FFFFFF
+SM119,SETP,SM119,Ciudad Equidad (Ciudad Equidad – Centro),3,0B4F8C,FFFFFF
+SM120,SETP,SM120,Rodadero (Centro – Rodadero Sur),3,0B4F8C,FFFFFF
+SM121,SETP,SM121,Ruta del Río (Rosalia – Av. del Rio),3,0B4F8C,FFFFFF
+SM122,SETP,SM122,Universidad del Magdalena (Universidad del Magdalena – Las Malvinas),3,0B4F8C,FFFFFF

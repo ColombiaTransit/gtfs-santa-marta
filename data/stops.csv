@@ -10,7 +10,6 @@ SM-n12114173710,Vía Santa Marta - Ciénaga - Iglesia Monte de Sanidad,11.123736
 SM-n12311709132,Carrera 22,11.22455,-74.187715,estimated,
 SM-n12319289516,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Par Te Alta,11.092773,-74.215768,estimated,
 SM-n12843355554,Troncal del Caribe con Vía Santa Marta - Ciénaga,11.108796,-74.222741,estimated,
-SM-n12865098970,Calle 22 - Super Almacenes Olimpica SAO,11.239423,-74.207591,osm,n12358167687
 SM-n12865099943,Rodadero Aeropuerto,11.24051,-74.212115,osm,n4860080621
 SM-n12865099945,Calle 22 - Olímpica,11.240557,-74.211968,osm,n12563440101
 SM-n13031398386,Calle 30 con Carrera 15,11.223619,-74.201131,estimated,
@@ -62,7 +61,6 @@ SM-n1665567959,Calle 25 con Carrera 4,11.237474,-74.212712,estimated,
 SM-n1665567970,Calle 22 con Carrera 4,11.240481,-74.212,osm,n12563440101
 SM-n1665714793,Carrera 12 con Avenida del Ferrocarril,11.237226,-74.204917,estimated,
 SM-n1665897980,Calle 22 con Carrera 11,11.238955,-74.205586,estimated,
-SM-n1669880923,Centro - Centro Comercial La 22 (2),11.239852,-74.209055,osm,n12358191834
 SM-n1752898067,Subestacion de Policia Taganga,11.266117,-74.189949,osm,n12358241056
 SM-n1753912357,Calle 5 con Carrera 24,11.235491,-74.119471,estimated,
 SM-n1815493349,Calle 22 con Carrera 15,11.237839,-74.20065,estimated,
@@ -126,7 +124,6 @@ SM-n2748620945,Calle 41 con Carrera 24,11.216601,-74.186594,estimated,
 SM-n2748620985,Calle 42B con Carrera 21F,11.215091,-74.188367,estimated,
 SM-n2750676453,Carrera 87 con Avenida Troncal del Caribe,11.229024,-74.147028,estimated,
 SM-n2757536756,Calle 10A con Carrera 35,11.243939,-74.174684,estimated,
-SM-n2762702051,Calle 18 con Carrera 2,11.266298,-74.189997,osm,n6643624311
 SM-n2768378151,Calle 13 con Carrera 2,11.198693,-74.22748,estimated,
 SM-n2780349941,Carrera 5B con Avenida del Río,11.233253,-74.208908,estimated,
 SM-n2793855288,Calle 6 con Carrera 12B,11.193051,-74.221809,estimated,
@@ -171,7 +168,7 @@ SM-n3304939252,Rodadero - Cruce Alcatraces con Vía Santa Marta - Ciénaga - Cen
 SM-n3304939681,Vía Santa Marta - Ciénaga (17),11.163273,-74.22712,estimated,
 SM-n3304939685,Vía Santa Marta - Ciénaga (15),11.160689,-74.224482,estimated,
 SM-n3304939692,Vía Santa Marta - Ciénaga (14),11.152871,-74.222482,estimated,
-SM-n3304939693,STU estasion,11.150055,-74.221822,osm,n4860069622
+SM-n3304939693,Vía Santa Marta - Ciénaga - Estacion de Policia la Paz,11.150055,-74.221822,osm,n4860069622
 SM-n3304939695,Vía Santa Marta - Ciénaga - Parroquia del barrio La Paz,11.148492,-74.221463,estimated,
 SM-n3304939699,Vía Santa Marta - Ciénaga - Centro Comercial Zazué,11.146339,-74.222026,estimated,
 SM-n3304939711,Vía Santa Marta - Ciénaga (12),11.13446,-74.225626,estimated,
@@ -182,7 +179,7 @@ SM-n3304939736,Vía Santa Marta - Ciénaga - Urbano Don Jaca (1),11.099703,-74.2
 SM-n3304939744,Calle 121A con Vía Santa Marta - Ciénaga - Centro Comercial Zazué (2),11.145299,-74.222673,estimated,
 SM-n3304939768,Rodadero -Cruce Alcatraces con Vía Santa Marta - Ciénaga,11.170839,-74.229932,estimated,
 SM-n332790258,Calle 22 con Carrera 24,11.23608,-74.187149,estimated,
-SM-n332790276,Centro - Centro Comercial La 22 (1),11.239776,-74.209066,osm,n12358191834
+SM-n332790276,Centro,11.239776,-74.209066,osm,n12358191834
 SM-n332791444,Calle 15 con Carrera 7,11.243761,-74.208628,estimated,
 SM-n332792085,Carrera 3 con Avenida del Ferrocarril,11.247798,-74.211812,estimated,
 SM-n332792086,Carrera 4 con Avenida del Ferrocarril,11.247524,-74.210924,estimated,
@@ -206,7 +203,6 @@ SM-n346455147,Calle 5,11.234478,-74.115875,estimated,
 SM-n346455251,Calle 5A,11.23347,-74.138414,estimated,
 SM-n346456507,Escuela Nueva El Curval (1),11.235262,-74.090186,estimated,
 SM-n346456521,Escuela Nueva El Curval (2),11.236946,-74.092853,estimated,
-SM-n3484929629,Vía Santa Marta - Ciénaga - Ara,11.149042,-74.221564,osm,n4953861123
 SM-n349356445,Calle 22 con Carrera 13,11.238602,-74.203894,estimated,
 SM-n349356449,Carrera 11 con Avenida del Libertador,11.243685,-74.204855,estimated,
 SM-n349356746,Calle 26B con Carrera 5,11.235725,-74.210145,estimated,
@@ -231,7 +227,6 @@ SM-n3699750912,Carrera 6B con Avenida del Río,11.232804,-74.20817,estimated,
 SM-n3699750945,Avenida del Río - Clínica Avidanti,11.234264,-74.211496,estimated,
 SM-n3699750954,Carrera 2A con Avenida del Río,11.235064,-74.215189,estimated,
 SM-n372625407,Calle 6 con Carrera 13,11.250635,-74.201747,estimated,
-SM-n372625408,Calle 6 con Carrera 11,11.250886,-74.203772,osm,n12358255818
 SM-n372625409,Calle 6 con Carrera 5,11.251527,-74.2096,estimated,
 SM-n372625827,Calle 8 con Carrera 11,11.248659,-74.204113,osm,n12358263420
 SM-n372626418,Calle 5 con Carrera 11,11.251663,-74.203717,osm,n12358233834
@@ -263,7 +258,6 @@ SM-n444777820,Calle 9 con Carrera 5,11.248289,-74.209978,estimated,
 SM-n444778112,Calle 18 con Carrera 5,11.24264,-74.210675,osm,n12358201726
 SM-n444778115,Calle 15 con Carrera 5,11.244047,-74.210456,osm,n12358216960
 SM-n444778210,Calle 21 con Carrera 5,11.240982,-74.210931,osm,n12358236807
-SM-n444778211,Calle 20 con Carrera 5,11.24149,-74.210855,osm,n12358186153
 SM-n444780857,Calle 7 con Calle 7B,11.249361,-74.198772,estimated,
 SM-n4467139106,Calle 11 con Carrera 9,11.245838,-74.20632,osm,n12358224330
 SM-n4638897037,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Parte Baja (1),11.096736,-74.216854,estimated,
@@ -453,7 +447,7 @@ SM-n9234444885,Avenida del Ferrocarril - Frigorrodeo,11.236276,-74.204296,estima
 SM-n9234516052,Vía Santa Marta - Ciénaga - Cristianos GNG (1),11.190647,-74.211739,estimated,
 SM-n9234642254,Vía Santa Marta - Ciénaga - Cristianos GNG (2),11.191718,-74.210109,estimated,
 SM-n9235358688,Calle 12 con Carrera 1,11.246165,-74.214032,estimated,
-SM-n9235358693,To Bus Terminal,11.244266,-74.214612,osm,n3752255177
+SM-n9235358693,Calle 16 con Carrera 1,11.244266,-74.214612,osm,n3752255177
 SM-n9235358695,Carrera 1 - Park Hotel,11.242041,-74.215449,osm,n12714843856
 SM-n925565266,Calle 121A con Vía Santa Marta - Ciénaga - Centro Comercial Zazué (1),11.145176,-74.222472,estimated,
 SM-n9256230642,Vía Santa Marta - Ciénaga (6),11.106198,-74.221488,estimated,

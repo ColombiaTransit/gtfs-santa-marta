@@ -26,6 +26,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -59,6 +60,8 @@ def osm_stops() -> list[dict]:
         name = t.get("name", "")
         if any(k in name.lower() for k in SKIP_NAMES):
             continue
+        if re.search(r"estasion|^to |^bus |parada", name, re.I) or (name.isupper() and len(name) > 4):
+            name = ""                    # descriptions, not stop names: name it like the others
         lat = e.get("lat", (e.get("center") or {}).get("lat"))
         lon = e.get("lon", (e.get("center") or {}).get("lon"))
         out.append({"osm_id": f"{e['type'][0]}{e['id']}", "name": name, "lonlat": (lon, lat)})
@@ -281,6 +284,9 @@ def main() -> int:
                 last = cum[i]
         route_stops[route] = result
 
+    # stops dropped while thinning (MIN_SEP) are not used by any route
+    used_ids = {sid for lst in route_stops.values() for _, sid in lst}
+    stops = {k: v for k, v in stops.items() if k in used_ids}
     disambiguate(R, stops, pois)
 
     # write

@@ -1,5 +1,7 @@
 # gtfs-santa-marta
 
+> **Let op:** deze feed beschrijft het *geplande* SETP-net SM101–SM122. In de praktijk rijden (nov 2026) nog de genummerde TPC-routes 01–25; zie `docs/onderzoek.md`. Dienstregeling, haltes en rijtijden zijn geschat (`docs/gtfs.md`).
+
 GTFS-feed (in opbouw) voor het **SETP Santa Marta** (Sistema Estratégico de Transporte Público), het stadsbusnet van Santa Marta, Colombia.
 
 ## Status
@@ -26,6 +28,10 @@ Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_
 ## Haltes
 
 `python scripts/build_stops.py` → `data/stops.csv` en `data/route_stops.csv` (OSM-haltes + geschatte haltes elke ~400 m). Zie [`docs/haltes.md`](docs/haltes.md).
+
+## GTFS
+
+`python scripts/build_gtfs.py` → `gtfs.zip` (22 routes, 508 haltes, frequenties). Aannames in [`docs/gtfs.md`](docs/gtfs.md). Action **Build feed** bouwt alles opnieuw en valideert.
 
 ## Plan
 
