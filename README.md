@@ -1,6 +1,13 @@
 # gtfs-santa-marta
 
-> **Let op:** deze feed beschrijft het *geplande* SETP-net SM101–SM122. In de praktijk rijden (nov 2026) nog de genummerde TPC-routes 01–25; zie `docs/onderzoek.md`. Dienstregeling, haltes en rijtijden zijn geschat (`docs/gtfs.md`).
+Deze repo bouwt **twee feeds naast elkaar**:
+
+| Feed | Wat | Map |
+|---|---|---|
+| `gtfs-tpc.zip` | **Huidig net**: de genummerde TPC-routes die nu rijden (Consorcio Ziruma, Transportes Bastidas), 16 routes | `tpc/` – zie [`docs/tpc.md`](docs/tpc.md) |
+| `gtfs.zip` | **Gepland net** SETP SM101–SM122 ("Rutas por el cambio"), rijdt nog niet | `data/`, `gtfs/` |
+
+Beide zijn geschat: geen vervoerder publiceert haltes of dienstregeling.
 
 GTFS-feed (in opbouw) voor het **SETP Santa Marta** (Sistema Estratégico de Transporte Público), het stadsbusnet van Santa Marta, Colombia.
 
@@ -32,6 +39,16 @@ Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_
 ## GTFS
 
 `python scripts/build_gtfs.py` → `gtfs.zip` (22 routes, 508 haltes, frequenties). Aannames in [`docs/gtfs.md`](docs/gtfs.md). Action **Build feed** bouwt alles opnieuw en valideert.
+
+## Huidig net (TPC)
+
+```
+python scripts/build_shapes.py --net tpc
+python scripts/build_stops.py --net tpc
+python scripts/build_gtfs_tpc.py          # -> gtfs-tpc.zip
+```
+
+Bronnen, aannames en ontbrekende routes in [`docs/tpc.md`](docs/tpc.md).
 
 ## Plan
 

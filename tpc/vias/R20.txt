@@ -1,0 +1,35 @@
+# 20 Ciudad Equidad – Av. del Río – Curinca. Bron: alcaldía 2020 (node/8296); lijst 2022: Avenida del Río – Curinca
+lm desp_rosalia
+lm ciudad_equidad        # recorrido interno
+lm cisne
+lm yucal
+lm rot_quinta            # Buenavista
+x Avenida del Libertador | Avenida del Rio
+x Avenida del Rio | Carrera 19 @centro
+x Carrera 19 | Calle 22 @centro
+todo Av. de los Estudiantes (niet in OSM)
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+lm rot_lucha
+lm curinca
+lm santa_cruz_parque
+lm concepcion
+>>> regreso: Concepción – Santa Cruz – Curinca – Lucha – La 30 – Cra 5 – centro – Ferrocarril – Av. Estudiantes – Calle 22 – Cra 19 – Av. del Río – Libertador – Buenavista – Yucal – Cisne – Ciudad Equidad – La Rosalía
+lm santa_cruz_parque
+lm curinca
+lm rot_lucha
+x Calle 30 | Carrera 19 @ciudadela
+x Carrera 5 | Calle 30 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+todo Av. de los Estudiantes
+x Calle 22 | Carrera 19 @centro
+x Avenida del Rio | Carrera 19 @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm yucal
+lm cisne
+lm ciudad_equidad
+lm desp_rosalia

@@ -1,7 +1,8 @@
 name: Build feed
 
 # Rebuilds shapes, stops and the GTFS from data/ and raw/, validates it with
-# the MobilityData validator and commits gtfs/ and gtfs.zip.
+# the MobilityData validator and commits both feeds: the planned network
+# (gtfs/, gtfs.zip) and the current TPC routes (tpc/gtfs/, gtfs-tpc.zip).
 
 on:
   workflow_dispatch:
@@ -11,8 +12,11 @@ on:
       - "data/vias/**"
       - "data/landmarks.csv"
       - "data/zones.csv"
+      - "tpc/vias/**"
+      - "tpc/*.csv"
       - "scripts/build_*.py"
       - "scripts/roadnet.py"
+      - "scripts/nets.py"
 
 permissions:
   contents: write
@@ -40,24 +44,32 @@ jobs:
           python scripts/build_shapes.py
           python scripts/build_stops.py
           python scripts/build_gtfs.py
+          python scripts/build_shapes.py --net tpc
+          python scripts/build_stops.py --net tpc
+          python scripts/build_gtfs_tpc.py
 
       - name: Validate
         run: |
           curl -sSL -o validator.jar https://github.com/MobilityData/gtfs-validator/releases/download/v7.1.0/gtfs-validator-7.1.0-cli.jar
-          java -jar validator.jar -i gtfs.zip -o validation -c co
-          python - <<'PY'
+          fail=0
+          for z in gtfs.zip gtfs-tpc.zip; do
+            java -jar validator.jar -i "$z" -o "validation-${z%.zip}" -c co
+            python - "validation-${z%.zip}/report.json" <<'PY' || fail=1
           import json, sys
-          r = json.load(open("validation/report.json"))
+          r = json.load(open(sys.argv[1]))
+          print(sys.argv[1])
           for n in r["notices"]:
-              print(n["severity"], n["code"], n["totalNotices"])
+              print(" ", n["severity"], n["code"], n["totalNotices"])
           sys.exit(1 if any(n["severity"] == "ERROR" for n in r["notices"]) else 0)
           PY
+          done
+          exit $fail
 
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add data/ gtfs/ gtfs.zip
+          git add data/ gtfs/ gtfs.zip tpc/ gtfs-tpc.zip
           if git diff --cached --quiet; then
             echo "No changes."
           else

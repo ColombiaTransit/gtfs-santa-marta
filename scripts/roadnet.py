@@ -147,3 +147,49 @@ class RoadNet:
         path.reverse()
         length = sum(haversine(self.coord[a], self.coord[b]) for a, b in zip(path, path[1:]))
         return path, length
+
+
+def bearing(a, b) -> float:
+    """Compass bearing (degrees) from lon/lat a to b."""
+    (lon1, lat1), (lon2, lat2) = a, b
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dl = math.radians(lon2 - lon1)
+    x = math.sin(dl) * math.cos(p2)
+    y = math.cos(p1) * math.sin(p2) - math.sin(p1) * math.cos(p2) * math.cos(dl)
+    return (math.degrees(math.atan2(x, y)) + 360) % 360
+
+
+# a traced line (Moovit) lies up to ~30 m beside the road: weigh the distance by
+# road class, so a point next to the Troncal does not snap to a side street
+SNAP_WEIGHT = {"motorway": 0.6, "trunk": 0.6, "primary": 0.7, "secondary": 0.8, "tertiary": 0.9,
+               "unclassified": 1.1, "residential": 1.2, "living_street": 1.6, "service": 2.0}
+
+
+def _nearest_directed(self, lonlat, brg: float, maxd: float = 60.0, maxangle: float = 60.0):
+    """Node of the nearest drivable edge whose direction is within maxangle of brg
+    (distance weighted by road class, SNAP_WEIGHT)."""
+    lon0, lat0 = lonlat
+    kx, ky = 111320 * math.cos(math.radians(lat0)), 110540
+    best, bd = None, maxd
+    for a, edges in self.adj.items():
+        xa, ya = self.coord[a]
+        if abs(xa - lon0) > 0.004 or abs(ya - lat0) > 0.004:
+            continue
+        for b, _, wid in edges:
+            xb, yb = self.coord[b]
+            hw = self.ways[wid].get("highway", "road").replace("_link", "")
+            wgt = SNAP_WEIGHT.get(hw, 1.3)
+            diff = abs((bearing((xa, ya), (xb, yb)) - brg + 180) % 360 - 180)
+            if diff > maxangle:
+                continue
+            ax, ay, bx, by = (xa - lon0) * kx, (ya - lat0) * ky, (xb - lon0) * kx, (yb - lat0) * ky
+            dx, dy = bx - ax, by - ay
+            L2 = dx * dx + dy * dy
+            t = 0.0 if L2 == 0 else max(0.0, min(1.0, -(ax * dx + ay * dy) / L2))
+            d = math.hypot(ax + t * dx, ay + t * dy) * wgt
+            if d < bd:
+                bd, best = d, (b if t > 0.5 else a)
+    return best
+
+
+RoadNet.nearest_directed = _nearest_directed

@@ -1,0 +1,32 @@
+# 12 Líbano – Don Jaca. Bron: Consorcio Ziruma feb 2024 (Resolución 1930 van 23 okt 2023), Fiestas del Mar 2024. Moovit 03G = oud traject
+lm desp_cootransmag
+lm rot_lucha
+lm concepcion            # Concepción, Camino Real, principal Terranova
+todo Terranova, Reservas de Curinca, Poblado
+lm libano
+todo Sierra Dentro (Cra 40 con Calle 35)
+lm ucc
+lm rot_mamatoco
+lm rot_quinta            # CC Buenavista, Av. Libertador
+lm mercado
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma                # Batallón, Ziruma
+on Carrera 4 @rodadero   # carretera turística del Rodadero
+lm desp_donjaca          # Troncal del Caribe, Don Jaca
+>>> regreso: Don Jaca – Troncal – Bomba Zuca – Rodadero – Ziruma – Batallón – Cra 4 – Calle 22 – Cra 5 – Ferrocarril – Libertador – Buenavista – Mamatoco – UCC – Rotonda Piragua – Sierra Dentro – Líbano – Poblado – Reservas Curinca – Terranova – Camino Real – Concepción – Cootransmag
+lm bomba_zuca
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm ucc
+lm rot_piragua
+lm libano
+lm concepcion
+lm desp_cootransmag

@@ -1,0 +1,17 @@
+network_id,route_id
+tpc,R01
+tpc,R02
+tpc,R03
+tpc,M03A
+tpc,M03B
+tpc,M03D
+tpc,R04
+tpc,R04A
+tpc,R11
+tpc,R12
+tpc,R15
+tpc,R16
+tpc,R18
+tpc,R19
+tpc,R20
+tpc,MTAG

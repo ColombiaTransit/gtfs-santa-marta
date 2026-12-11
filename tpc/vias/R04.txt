@@ -1,0 +1,26 @@
+# 04 Cootransmag – Taganga. Bron: alcaldía feb 2019 (Boletín 0096); SETP 2025: Ruta 04 Taganga
+lm desp_cootransmag
+lm rot_lucha             # Troncal – rotonda La Lucha – Troncal
+lm ucc
+lm rot_mamatoco
+lm rot_quinta            # Av. Libertador
+x Avenida del Libertador | Carrera 24
+x Carrera 24 | Calle 22
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Calle 11 | Carrera 11 @centro
+lm taganga
+todo San Tropel (recorrido interno Taganga)
+>>> regreso: Camellón – Cra 11 – Calle 10 – Cra 6 – Ferrocarril – Cra 1 – Calle 22 – Cra 24 – Buenavista – Bolivariana – UCC – Terminal – Cootransmag
+x Carrera 11 | Calle 10 @centro
+x Calle 10 | Carrera 6 @centro
+x Carrera 6 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 24
+x Carrera 24 | Avenida del Libertador
+lm rot_quinta
+lm bolivariana
+lm ucc
+lm terminal_transporte
+lm desp_cootransmag

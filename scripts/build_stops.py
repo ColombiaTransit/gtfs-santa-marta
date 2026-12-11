@@ -32,9 +32,11 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from nets import parse_args  # noqa: E402
 from roadnet import RoadNet, haversine, norm  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+NET, CFG, ARGS = parse_args(sys.argv[1:])
 MAX_OSM = 30          # m: OSM stop counts for a route when this close to its shape
 GAP = 400             # m: aim for a stop every ~GAP m
 WINDOW = (300, 550)   # m after the previous stop where an estimated stop may go
@@ -173,7 +175,8 @@ def disambiguate(R: RoadNet, stops: dict, pois: list[tuple]) -> None:
         for sid in sids:
             st = stops[sid]
             ll = (st["stop_lon"], st["stop_lat"])
-            p = nearest_poi(ll, pois, maxd=400) or nearest_poi(ll, PLACES, maxd=1500)
+            p = nearest_poi(ll, pois, maxd=400) or nearest_poi(ll, PLACES, maxd=1500) \
+                or nearest_poi(ll, PLACES, maxd=4000)
             if p and p not in name:
                 st["stop_name"] = p if name == "Parada" else f"{name} - {p}"
     # still equal: number them from south to north
@@ -186,16 +189,30 @@ def disambiguate(R: RoadNet, stops: dict, pois: list[tuple]) -> None:
                 stops[sid]["stop_name"] = f"{name} ({k})"
 
 
+def extra_stops() -> list[dict]:
+    """Stops of another source for this network (tpc: tpc/moovit_stops.csv), treated like OSM stops."""
+    f = CFG["extra_stops"]
+    if not f or not f.exists():
+        return []
+    return [{"osm_id": "", "name": "", "src": r["source"], "lonlat": (float(r["lon"]), float(r["lat"]))}
+            for r in csv.DictReader(open(f, encoding="utf-8"))]
+
+
 def main() -> int:
     R = RoadNet()
-    paths = json.load(open(ROOT / "data" / "shape_nodes.json"))
-    lm = {r["key"]: r for r in csv.DictReader(open(ROOT / "data" / "landmarks.csv", encoding="utf-8"))}
+    paths = json.load(open(CFG["out"] / "shape_nodes.json"))
+    lm = {}
+    for f in CFG["landmarks"]:
+        if f.exists():
+            lm.update({r["key"]: r for r in csv.DictReader(open(f, encoding="utf-8"))})
     pois = load_pois()
-    osm = osm_stops()
+    osm = osm_stops() + extra_stops()
+    terminals = dict(TERMINALS) if NET == "sm" else \
+        {k: r["note"] for k, r in lm.items() if k.startswith("desp_")} | {"term_gaira": TERMINALS["term_gaira"]}
 
     # terminal node per terminal landmark (same snapping as build_shapes)
     term_nodes = {}
-    for key, name in TERMINALS.items():
+    for key, name in terminals.items():
         r = lm[key]
         n = R.nearest((float(r["lon"]), float(r["lat"])), name=r["street"] or None)
         term_nodes[n] = (key, name)
@@ -206,7 +223,7 @@ def main() -> int:
 
     def add_stop(node: int, source: str, name: str | None = None, osm_id: str = "",
                  context: list[int] = ()) -> str:
-        sid = f"SM-n{node}"
+        sid = f"{CFG['stop_prefix']}-n{node}"
         if sid not in stops:
             lon, lat = R.coord[node]
             if node in term_nodes:
@@ -231,7 +248,7 @@ def main() -> int:
 
         def ctx(node: int) -> list[int]:
             i = pos[node]
-            return path[max(0, i - 15): i + 16]
+            return path[max(0, i - 40): i + 41]
         fixed: list[tuple[float, str]] = []
         # terminals: start and end of the loop
         fixed.append((0.0, add_stop(path[0], "terminal" if path[0] in term_nodes else "estimated")))
@@ -243,7 +260,8 @@ def main() -> int:
         # OSM stops on this route
         for s in osm:
             for along, idx, _ in project(R, path, cum, s["lonlat"]):
-                fixed.append((along, add_stop(path[idx], "osm", s["name"] or None, s["osm_id"], ctx(path[idx]))))
+                fixed.append((cum[idx], add_stop(path[idx], s.get("src", "osm"), s["name"] or None, s["osm_id"],
+                                              ctx(path[idx]))))
         fixed.sort()
         # drop fixed stops that crowd each other (keep terminals)
         kept: list[tuple[float, str]] = []
@@ -290,7 +308,7 @@ def main() -> int:
     disambiguate(R, stops, pois)
 
     # write
-    out = ROOT / "data"
+    out = CFG["out"]
     with open(out / "stops.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["stop_id", "stop_name", "stop_lat", "stop_lon", "source", "osm_id"])
         w.writeheader()

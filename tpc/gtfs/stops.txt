@@ -1,0 +1,515 @@
+stop_id,stop_name,stop_lat,stop_lon
+TPC-n10006917149,Vía Santa Marta - Ciénaga - Centro Educativo Dist Teyuna (2),11.178578,-74.229512
+TPC-n11173116947,Parada (12),11.260104,-74.19623
+TPC-n11186852307,Avenida del Libertador - Jardín Infantil Personitas del Futuro (1),11.243713,-74.205478
+TPC-n1134100412,Calle 1B - Centro Educativo Dist Carlos A Lacouture Daza,11.256419,-74.198515
+TPC-n11988928709,Avenida Troncal del Caribe - Centro Educativo Dist José Celedon Garcia,11.212408,-74.191353
+TPC-n12017261393,Carrera 3B,11.129081,-74.226374
+TPC-n12319289516,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Par Te Alta (1),11.092773,-74.215768
+TPC-n12865023693,Carrera 5 - Parque Los Angeles,11.23387,-74.210128
+TPC-n12865098970,Calle 22 - Super Almacenes Olimpica SAO,11.239423,-74.207591
+TPC-n12865099943,Rodadero Aeropuerto,11.24051,-74.212115
+TPC-n12865099945,Calle 22 - Olímpica,11.240557,-74.211968
+TPC-n12976543918,Carrera 35 - Colegio Bilingue Los Pinos,11.215081,-74.175304
+TPC-n13031398388,Calle 30 con Carrera 13E - Institución Samario del Sur (2),11.224443,-74.201841
+TPC-n13031922081,Calle 30 - Institución Cira Quiroz de Ayala (2),11.230118,-74.206748
+TPC-n13031922093,Calle 30 - Olímpica (2),11.232412,-74.209524
+TPC-n13366153107,Calle 30 - Institución Primero de Mayo (1),11.218311,-74.191817
+TPC-n1422663248,Vía Santa Marta - Gaira (4),11.212182,-74.218994
+TPC-n14235979079,Carrera 32 - Olímpica,11.239196,-74.180765
+TPC-n14236020587,Calle 29K con Avenida del Ferrocarril,11.222873,-74.193416
+TPC-n14236076401,Avenida del Libertador - Instituto Magdalena (1),11.241382,-74.195981
+TPC-n1423968334,Avenida Troncal del Caribe (1),11.195802,-74.204136
+TPC-n14309726250,Vía Santa Marta - Gaira - D1,11.203874,-74.224737
+TPC-n14309726255,Hotel San Francisco,11.203172,-74.225156
+TPC-n14361161910,Vía al Aeropuerto Internacional Simón Bolívar (5),11.122928,-74.231231
+TPC-n1464311667,Calle 29I con Carrera 19,11.226677,-74.19637
+TPC-n1464668444,Carrera 19 con Avenida del Río - Clínica Bahía (2),11.232152,-74.195124
+TPC-n1464686817,Calle 13 con Carrera 11,11.189879,-74.219363
+TPC-n1472135664,Calle 13 con Carrera 2 - Casa Holanda,11.267991,-74.190753
+TPC-n1474863546,Carrera 30B con Avenida del Río - Ara (2),11.233541,-74.178307
+TPC-n1474863579,Carrera 12 - Corporación técnica del Magdalena,11.241955,-74.204178
+TPC-n1474863597,Calle 9 con Carrera 33,11.246646,-74.177724
+TPC-n1475738277,Calle 9 con Carrera 4,11.203748,-74.225028
+TPC-n1579176170,Calle 26 con Carrera 5 - Colegio Para La Sensibilización Motivación Aprendizaje Respeto y Transformación,11.236767,-74.210435
+TPC-n1580646999,Vía Santa Marta - Gaira (9),11.219513,-74.215208
+TPC-n1580647077,Carrera 4 - Ejercito Nacional - Brigada No. 12,11.228889,-74.215191
+TPC-n1580689163,Calle 16 con Calle 5,11.233977,-74.128325
+TPC-n1580689214,Calle 5 con Carrera 19,11.234831,-74.125491
+TPC-n1599550776,Calle 1 - Casa Thalasea,11.262937,-74.191691
+TPC-n1661742189,Calle 23 con Carrera 5 - Centro Comercial Las Olas (1),11.239266,-74.210932
+TPC-n1662084137,Avenida del Libertador - Colegio La Villa (1),11.243363,-74.198128
+TPC-n1662104991,Calle 10B con Calle 10C,11.247323,-74.213809
+TPC-n1663060400,Carrera 21 con Avenida del Río,11.228744,-74.189743
+TPC-n1663060490,Avenida del Río - Institución Mix Luis Carlos Galán (2),11.232418,-74.180789
+TPC-n1663060496,Carrera 11 con Avenida del Río,11.231725,-74.204784
+TPC-n1663060502,Carrera 13 con Avenida del Río,11.231831,-74.204201
+TPC-n1663060548,Avenida del Río (1),11.231544,-74.183651
+TPC-n1663060572,Avenida del Ferrocarril con Avenida del Río,11.232445,-74.201046
+TPC-n1663060627,Avenida del Río - Colegio Mundo de Ilusiones (1),11.23121,-74.187407
+TPC-n1663117908,Carrera 24 con Avenida del Libertador,11.240994,-74.186994
+TPC-n1663117914,Calle 22 con Avenida del Ferrocarril,11.239139,-74.206112
+TPC-n1664032903,Calle 7 con Carrera 19,11.249874,-74.193336
+TPC-n1664050215,Carrera 19 con Avenida del Río - Clínica Bahía (1),11.232062,-74.195127
+TPC-n1664050229,Calle 29I - Las Palmas,11.226432,-74.196682
+TPC-n1665567970,Calle 22 con Carrera 4,11.240481,-74.212
+TPC-n1665707507,Calle 25 con Carrera 8,11.237932,-74.206941
+TPC-n1665714777,Calle 22 con Carrera 12 - Ara (1),11.238711,-74.204653
+TPC-n1665714789,Calle 22 con Carrera 12 - Ara (2),11.238784,-74.204643
+TPC-n1665714791,Carrera 12 con Avenida del Ferrocarril,11.237094,-74.204938
+TPC-n1669880923,Centro - Centro Comercial La 22 (2),11.239852,-74.209055
+TPC-n1669880928,Calle 17B con Avenida del Ferrocarril,11.242483,-74.206914
+TPC-n1752898067,Subestacion de Policia Taganga,11.266117,-74.189949
+TPC-n1815493349,Calle 22 con Carrera 15 - Alcázares Plaza (2),11.237839,-74.20065
+TPC-n1815493385,Carrera 13A con Avenida del Libertador,11.243737,-74.20149
+TPC-n1815493389,Avenida del Libertador - Centro Educativo Mi Bella Sonrisa,11.243817,-74.20145
+TPC-n1833851345,Vía Santa Marta - Ciénaga - Urbano Don Jaca (1),11.100401,-74.217838
+TPC-n1833851347,Vía Santa Marta - Ciénaga - Urbano Don Jaca (4),11.101345,-74.218202
+TPC-n1833851349,Vía Santa Marta - Ciénaga (7),11.107126,-74.221759
+TPC-n1833851352,Vía Santa Marta - Ciénaga (8),11.109684,-74.222825
+TPC-n1833851355,Vía Santa Marta - Ciénaga (12),11.117738,-74.224295
+TPC-n1884778598,Calle 11 - Escuela Mix Taganga,11.268278,-74.191863
+TPC-n1899037476,Carrera 3 con Vía al Aeropuerto Internacional Simón Bolívar,11.127707,-74.228561
+TPC-n1899038099,Carrera 89 con Avenida Troncal del Caribe,11.232133,-74.142863
+TPC-n2109231023,Calle 18 con Carrera 24,11.238077,-74.187064
+TPC-n2130328362,Carrera 22 con Avenida del Libertador,11.241046,-74.188687
+TPC-n2139349434,Calle 30 con Carrera 19 - Centro Educativo Salem (2),11.220511,-74.19628
+TPC-n2149088549,Vía Santa Marta - Ciénaga - Centro Educativo José Celestino Mutis,11.126765,-74.225897
+TPC-n2149088560,Vía Santa Marta - Ciénaga - Iglesia de Cristo Rey (1),11.129038,-74.226115
+TPC-n2149088578,Calle 137 con Vía Santa Marta - Ciénaga,11.136261,-74.225056
+TPC-n2149088579,Calle 135 con Vía Santa Marta - Ciénaga,11.137738,-74.224811
+TPC-n2434588389,Vía Santa Marta - Ciénaga (6),11.105465,-74.220779
+TPC-n2506243361,Parada (7),11.233706,-74.113078
+TPC-n2539985071,Calle 7 con Carrera 17A,11.249728,-74.19515
+TPC-n2540467239,Calle 11 con Carrera 16C,11.245812,-74.196675
+TPC-n2544259721,Calle 27 con Avenida del Ferrocarril - Escuela Mix Bavariaboston (1),11.234235,-74.202635
+TPC-n2546131834,Calle 1B con Carrera 31A,11.247168,-74.180033
+TPC-n2546271185,Calle 10C con Calle 9,11.244566,-74.180682
+TPC-n2555395082,Calle 1B,11.255332,-74.201157
+TPC-n2637756236,Vía Santa Marta - Ciénaga (14),11.151926,-74.222037
+TPC-n2637756240,Vía Santa Marta - Ciénaga - Sanha Plus (2),11.157414,-74.223172
+TPC-n2637756242,Vía Santa Marta - Ciénaga - Sanha Plus (3),11.159039,-74.223686
+TPC-n2637756249,Vía Santa Marta - Ciénaga (19),11.163077,-74.226711
+TPC-n2637756255,Vía Santa Marta - Ciénaga - Exito (1),11.166428,-74.228184
+TPC-n2715663341,Vía Santa Marta - Gaira (10),11.222231,-74.216891
+TPC-n2717283629,Calle 30 - Centro Educativo Salem,11.222216,-74.199189
+TPC-n2718023931,Calle 30 con Carrera 20D 1,11.216897,-74.19112
+TPC-n2725336511,Calle 28B con Carrera 11,11.233103,-74.205338
+TPC-n2725919666,Calle 29J con Carrera 18C,11.223547,-74.196592
+TPC-n2727064519,Calle 29I4 con Carrera 18D,11.224125,-74.195832
+TPC-n2727272842,Calle 30 con Carrera 20,11.2197,-74.194399
+TPC-n2729037488,Calle 29 con Carrera 56,11.226433,-74.16645
+TPC-n2729037508,Carrera 51 con Avenida Troncal del Caribe,11.2232,-74.170088
+TPC-n2732304340,Calle 50A con Carrera 66A,11.2103,-74.16261
+TPC-n2746565788,Carrera 31 - Hotel Shaloom Inn,11.215043,-74.18263
+TPC-n2747670743,Calle 41 con Carrera 31,11.216636,-74.182828
+TPC-n2747670753,Calle 39 con Carrera 28,11.217279,-74.184183
+TPC-n2747729641,Carrera 27 con Avenida Troncal del Caribe,11.219587,-74.184718
+TPC-n2747852794,Calle 45 con Carrera 26,11.210386,-74.186043
+TPC-n2748620941,Calle 41 con Carrera 26,11.216614,-74.186374
+TPC-n2748709810,Calle 46 con Carrera 22,11.212079,-74.187294
+TPC-n2750514326,Carrera 82 con Avenida Troncal del Caribe,11.229812,-74.145707
+TPC-n2750676453,Carrera 87 con Avenida Troncal del Caribe,11.229024,-74.147028
+TPC-n2750676490,Calle 28 con Carrera 78,11.229779,-74.149895
+TPC-n2757208514,Calle 13A con Calle 16 - Colegio Liceo San Lucas (2),11.241472,-74.17612
+TPC-n2762702051,Calle 18 con Carrera 2,11.266298,-74.189997
+TPC-n2768378121,Calle 19A con Carrera 3,11.19414,-74.227179
+TPC-n2768378132,Calle 16 con Carrera 17,11.196953,-74.226075
+TPC-n2768378151,Calle 13 con Carrera 2 - Brisas Marina Aparthotel,11.198693,-74.22748
+TPC-n2778522437,Vía Santa Marta - Gaira (1),11.207439,-74.222383
+TPC-n2780349951,Calle 27B con Carrera 11,11.233651,-74.205493
+TPC-n2781763432,Calle 30 - Olímpica (1),11.23235,-74.209586
+TPC-n2793855288,Calle 6 con Carrera 12B,11.193051,-74.221809
+TPC-n2795053492,Vía Santa Marta - Ciénaga (10),11.11351,-74.223607
+TPC-n2795053614,Vía Santa Marta - Ciénaga (3),11.08724,-74.214496
+TPC-n2795078409,Vía Santa Marta - Ciénaga - Centro Educativo Dist Teyuna (3),11.180938,-74.226861
+TPC-n2795078411,Rodadero - Cruce Alcatraces con Vía Santa Marta - Ciénaga,11.182916,-74.224703
+TPC-n2809180688,Calle 13,11.190131,-74.217628
+TPC-n2928650408,Calle 29 - Parque Lineal de Los Trupillos,11.228574,-74.172269
+TPC-n3053062562,Avenida del Ferrocarril - RokaDura Hostel (2),11.229261,-74.19859
+TPC-n309021877,Vía al Aeropuerto Internacional Simón Bolívar (3),11.120968,-74.231715
+TPC-n309022185,Vía Santa Marta - Ciénaga (21),11.17443,-74.23061
+TPC-n309022187,Terminal de Transferencia de Gaira,11.176523,-74.230101
+TPC-n309022476,Avenida Troncal del Caribe (6),11.20347,-74.197386
+TPC-n309022688,Calle 30 con Avenida Troncal del Caribe,11.216197,-74.190972
+TPC-n309023351,Avenida Troncal del Caribe con Rotonda José Benito Barrios - Parque del Agua (2),11.222237,-74.17527
+TPC-n309023355,Avenida Troncal del Caribe - Hotel Santander (3),11.224013,-74.161304
+TPC-n309023378,Carrera 87 con Avenida Troncal del Caribe - Institución Educativa Dist 20 de Octubre,11.23094,-74.14397
+TPC-n309023672,Calle 11A con Carrera 3,11.201588,-74.225809
+TPC-n309023798,Vía Santa Marta - Gaira (2),11.2089,-74.221085
+TPC-n309023799,Vía Santa Marta - Gaira (3),11.21018,-74.220271
+TPC-n309023805,Vía Santa Marta - Gaira (5),11.212776,-74.217983
+TPC-n309023847,Calle 32 con Carrera 4,11.231561,-74.213853
+TPC-n309023849,Carrera 4 con Avenida del Río,11.234549,-74.213192
+TPC-n309023876,Calle 11 - Hotel San Francisco,11.203014,-74.225106
+TPC-n3121271551,Calle 44B con Carrera 24,11.210698,-74.186441
+TPC-n3121271574,Centro Educativo Fenix (1),11.213283,-74.17834
+TPC-n3121271622,Calle 33 con Carrera 26,11.218513,-74.186319
+TPC-n3121272022,Calle 32 con Carrera 73,11.224766,-74.153084
+TPC-n3121272338,Avenida del Río - Ocean Mall (1),11.232566,-74.198431
+TPC-n3121272356,Calle 22 con Carrera 7A,11.239499,-74.207578
+TPC-n3121272365,Carrera 20 con Avenida del Libertador - My Forest School Sas (1),11.241142,-74.191859
+TPC-n3121272367,Calle 13A con Calle 16 - Colegio Liceo San Lucas (1),11.241433,-74.176067
+TPC-n326094330,Calle 21 con Carrera 24,11.23671,-74.187169
+TPC-n327317051,Avenida del Río - Iglesia de la Medalla Milagrosa (2),11.232141,-74.192958
+TPC-n327317093,Avenida del Río - Colegio Mundo de Ilusiones (2),11.231302,-74.187486
+TPC-n327441750,Carrera 12 con Carrera 8,11.234117,-74.205574
+TPC-n3304939250,Vía Alterna al Puerto de Santa Marta con Vía Santa Marta - Ciénaga,11.090213,-74.215327
+TPC-n3304939252,Rodadero - Cruce Alcatraces con Vía Santa Marta - Ciénaga - Centro Educativo Dist Teyuna,11.180864,-74.227187
+TPC-n3304939681,Vía Santa Marta - Ciénaga (20),11.163273,-74.22712
+TPC-n3304939692,Vía Santa Marta - Ciénaga (15),11.152871,-74.222482
+TPC-n3304939693,Vía Santa Marta - Ciénaga - Estacion de Policia la Paz,11.150055,-74.221822
+TPC-n3304939695,Vía Santa Marta - Ciénaga - Parroquia del barrio La Paz,11.148492,-74.221463
+TPC-n3304939702,Vía Santa Marta - Ciénaga - Olímpica,11.143677,-74.223688
+TPC-n3304939707,Vía Santa Marta - Ciénaga - Zuana Beach Resort,11.139992,-74.224666
+TPC-n3304939717,Calle 151A con Vía Santa Marta - Ciénaga,11.125022,-74.225796
+TPC-n3304939725,Vía Santa Marta - Ciénaga (9),11.110131,-74.223142
+TPC-n3304939728,Vía Santa Marta - Ciénaga - GHL Relax Hotel Costa Azul (1),11.107431,-74.222198
+TPC-n3304939734,Vía Santa Marta - Ciénaga - Urbano Don Jaca (3),11.101326,-74.218413
+TPC-n3304939735,Vía Santa Marta - Ciénaga - Urbano Don Jaca (2),11.100536,-74.218087
+TPC-n3304939736,Despacho Don Jaca,11.099703,-74.217842
+TPC-n3304939740,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Par Te Alta (2),11.093331,-74.216144
+TPC-n3304939768,Rodadero -Cruce Alcatraces con Vía Santa Marta - Ciénaga,11.170839,-74.229932
+TPC-n332790246,Calle 22 con Carrera 21,11.235921,-74.19042
+TPC-n332790276,Centro - Centro Comercial La 22 (1),11.239776,-74.209066
+TPC-n332790669,Calle 22,11.236781,-74.196113
+TPC-n332794385,Avenida del Ferrocarril - Institución Primero de Mayo (2),11.220431,-74.191499
+TPC-n334068638,Carrera 11 con Vía Alterna al Puerto,11.254,-74.203613
+TPC-n334290461,Carrera 54 con Avenida Troncal del Caribe,11.223742,-74.1681
+TPC-n334290463,Calle 29B con Carrera 54,11.22689,-74.16837
+TPC-n334291538,Calle 11 con Carrera 16,11.245395,-74.198757
+TPC-n334294136,Parada (11),11.257595,-74.196459
+TPC-n334294164,Suite house Taganga,11.261349,-74.193855
+TPC-n334294199,Calle 14 con Carrera 2,11.267637,-74.190555
+TPC-n334314858,Calle 14 con Carrera 3,11.268116,-74.189455
+TPC-n334408337,Carrera 66A - Centro Educativo Dist Antonio Escobar Camargo,11.203987,-74.161761
+TPC-n334408365,Calle 41 con Calle 66,11.218684,-74.158628
+TPC-n334408373,Vía Alterna al Puerto de Santa Marta,11.221144,-74.159741
+TPC-n346453557,Calle 5A con Vía a Masinga,11.233319,-74.135265
+TPC-n346454664,Escuela Nueva El Curval (2),11.237014,-74.093548
+TPC-n346454669,Parada (10),11.238146,-74.09815
+TPC-n346454670,Parada (9),11.23812,-74.09941
+TPC-n346454678,Calle 5 (5),11.236797,-74.104495
+TPC-n346454687,Calle 5 (3),11.235999,-74.107635
+TPC-n346455110,Calle 5 - Institución Educativa Dist de Bonda,11.235986,-74.120882
+TPC-n346455138,Calle 5 (4),11.236322,-74.111402
+TPC-n346455150,Calle 5 (2),11.23464,-74.1176
+TPC-n346456499,Despacho El Curval,11.234244,-74.088547
+TPC-n346456520,Escuela Nueva El Curval (1),11.236893,-74.09248
+TPC-n3470305614,Avenida del Río (2),11.231704,-74.183472
+TPC-n3484306271,Vía Santa Marta - Ciénaga (22),11.186799,-74.219242
+TPC-n349356155,Calle 26B con Carrera 8,11.23646,-74.20648
+TPC-n3533849186,Calle 148 con Carrera 12,11.127857,-74.216669
+TPC-n3533850202,Calle 147 con Carrera 10,11.128996,-74.217846
+TPC-n3534158627,Calle 158 con Vía Santa Marta - Ciénaga,11.123128,-74.225488
+TPC-n3534158732,Calle 149 con Rotonda Aeropuerto Simón Bolivar,11.127365,-74.225766
+TPC-n3534158785,Calle 147 con Carrera 8D,11.129016,-74.220885
+TPC-n3534315614,Calle 128 con Vía Santa Marta - Ciénaga,11.141914,-74.224127
+TPC-n3534315911,Carrera 9b - La Paz,11.144182,-74.219469
+TPC-n3534315917,Carrera 9,11.144372,-74.221155
+TPC-n3534315926,La Paz,11.144764,-74.21932
+TPC-n3534316001,Calle 116,11.146838,-74.214383
+TPC-n3534316040,Calle 116 con Carrera 11c,11.148083,-74.216312
+TPC-n3534316045,Calle 116 - Ied Posos Colorados,11.1482,-74.218634
+TPC-n3534316052,Calle 115 con Carrera 11c,11.148551,-74.21629
+TPC-n3534316073,Calle 115,11.149239,-74.218364
+TPC-n3534347690,Vía Santa Marta - Ciénaga - Exito (2),11.166726,-74.228466
+TPC-n3534509866,Vía Santa Marta - Ciénaga (17),11.159463,-74.224016
+TPC-n3546596936,Mamatoco - Escuela Normal Superior San Pedro Alejandrino,11.228581,-74.174454
+TPC-n3547300531,Avenida Troncal del Caribe - Nueva Colombia,11.224116,-74.157864
+TPC-n3605488566,Avenida Troncal del Caribe con Rotonda José Benito Barrios - Parque del Agua (1),11.221573,-74.175817
+TPC-n3610470006,Avenida del Ferrocarril - Jumbo,11.23076,-74.199677
+TPC-n3699750768,Calle 147,11.129357,-74.225988
+TPC-n3699750772,Vía Santa Marta - Ciénaga - Iglesia de Cristo Rey (2),11.129768,-74.226235
+TPC-n3699750793,Vía Santa Marta - Ciénaga - Institución Educativa Dist Jesus Espeleta Fajardo (1),11.146358,-74.221766
+TPC-n3699750859,Carrera 7 con Avenida del Río,11.231758,-74.207037
+TPC-n372625407,Calle 6 con Carrera 13,11.250635,-74.201747
+TPC-n372625408,Calle 6 con Carrera 11,11.250886,-74.203772
+TPC-n372625409,Calle 6 con Carrera 5,11.251527,-74.2096
+TPC-n372625827,Calle 8 con Carrera 11,11.248659,-74.204113
+TPC-n372626418,Calle 5 con Carrera 11,11.251663,-74.203717
+TPC-n372626825,Calle 3 con Carrera 11,11.253216,-74.203629
+TPC-n3838083807,Carrera 66A - Sede 06 Orlando de Las Aguas Ligual,11.207422,-74.162763
+TPC-n3838087276,Carrera 43,11.217833,-74.171852
+TPC-n3889469745,Calle 74A con Vía Santa Marta - Ciénaga,11.174886,-74.2309
+TPC-n4008461274,Calle 26 con Carrera 5 - Cruz Roja Colombiana Seccional Magdalena,11.236917,-74.210395
+TPC-n4204734789,Carrera 9 con Vía Santa Marta - Ciénaga,11.188256,-74.21692
+TPC-n4221813107,Carrera 43 con Avenida Troncal del Caribe,11.2222,-74.173531
+TPC-n4221813130,Avenida Troncal del Caribe (10),11.223353,-74.168585
+TPC-n4221813131,Avenida Troncal del Caribe - Hotel Santander (1),11.223409,-74.160478
+TPC-n4221813148,Avenida Troncal del Caribe - Hotel Santander (2),11.22379,-74.161033
+TPC-n4221813168,Mamatoco - Iglesia de Dios Ministerial de Jesucristo Internacional,11.224348,-74.162989
+TPC-n4221813179,Avenida Troncal del Caribe - Concentración Escuela Bolivariana,11.224516,-74.16626
+TPC-n4221814472,Vía Santa Marta - Ciénaga - Centro Educativo Dist Teyuna (1),11.178148,-74.22894
+TPC-n4221815111,Avenida Troncal del Caribe (2),11.197121,-74.203101
+TPC-n4221815138,Avenida Troncal del Caribe (5),11.203174,-74.19739
+TPC-n4221815164,Avenida Troncal del Caribe - rapimercar,11.220656,-74.180807
+TPC-n4243131390,Vía Alterna al Puerto,11.253256,-74.197747
+TPC-n430717080,Calle 6 con Carrera 9,11.25113,-74.205849
+TPC-n430717561,Calle 10 con Carrera 8,11.24688,-74.207501
+TPC-n4406177560,Calle 147 con Carrera 5A,11.128906,-74.224882
+TPC-n444484231,Carrera 19 - Colegio Cristiano Superior del Caribe,11.234713,-74.194977
+TPC-n444484421,Calle 22 con Carrera 18,11.236826,-74.196669
+TPC-n444487032,Calle 29 - Olímpica,11.228407,-74.170108
+TPC-n444494767,Calle 9 con Carrera58,11.249512,-74.167263
+TPC-n444496675,Calle 9 - D1 Bastidas,11.247416,-74.174314
+TPC-n444498926,Avenida del Libertador - Colegio La Villa (2),11.243418,-74.198073
+TPC-n444498931,Carrera 16 con Avenida del Libertador,11.243842,-74.198752
+TPC-n444777820,Calle 9 con Carrera 5,11.248289,-74.209978
+TPC-n444778112,Calle 18 con Carrera 5,11.24264,-74.210675
+TPC-n444778115,Calle 15 con Carrera 5,11.244047,-74.210456
+TPC-n444778117,Calle 11 con Carrera 5,11.24621,-74.210154
+TPC-n444778210,Calle 21 con Carrera 5,11.240982,-74.210931
+TPC-n444780857,Calle 7 con Calle 7B,11.249361,-74.198772
+TPC-n4467139106,Calle 11 con Carrera 9,11.245838,-74.20632
+TPC-n4638675877,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Parte Baja (2),11.097835,-74.217119
+TPC-n4638675883,Vía Santa Marta - Ciénaga - Centro Educativo Dist Don Jaca Parte Baja (1),11.097766,-74.217351
+TPC-n4638897085,Vía Santa Marta - Ciénaga (5),11.104372,-74.220315
+TPC-n476503273,Calle 11 con Carrera 12A,11.245588,-74.202833
+TPC-n476504039,Calle 17B con Carrera 12,11.241461,-74.204177
+TPC-n476505835,Avenida del Río - Ocean Mall (2),11.232668,-74.198636
+TPC-n477963616,Avenida Troncal del Caribe con Rotonda Mamatoco - Iglesia de Dios Ministerial de Jesucristo Internacional (1),11.224087,-74.163965
+TPC-n484578472,Calle 16 con Avenida del Libertador,11.239212,-74.180679
+TPC-n484578789,Calle 16 - Colegio Integ Sistematizado Arco Iris (1),11.239576,-74.177625
+TPC-n4935383073,Avenida Troncal del Caribe con Rotonda Mamatoco - Iglesia de Dios Ministerial de Jesucristo Internacional (2),11.224281,-74.164719
+TPC-n4935383346,Calle 39,11.221119,-74.159678
+TPC-n4951330563,Avenida del Ferrocarril - RokaDura Hostel (1),11.228359,-74.197726
+TPC-n496745137,Calle 19 con Carrera 2,11.195024,-74.227698
+TPC-n496745179,Calle 7A con Carrera 4,11.205384,-74.225093
+TPC-n498751662,Calle 30 con Carrera 19 - Centro Educativo Salem (1),11.220456,-74.196313
+TPC-n498751672,Calle 30 - Centro Educativo Rafael Nuñez,11.222788,-74.199803
+TPC-n5069888909,Vía Santa Marta - Ciénaga (2),11.086751,-74.214076
+TPC-n5069892424,Vía Santa Marta - Ciénaga (4),11.089924,-74.215049
+TPC-n5124622481,Avenida Troncal del Caribe (9),11.218965,-74.188847
+TPC-n5124636482,Calle 32 con Carrera 22 - Jardín Infantil José Marti (1),11.218635,-74.187612
+TPC-n5124636484,Calle 32 con Carrera 22 - Jardín Infantil José Marti (2),11.21864,-74.187702
+TPC-n5308416255,Calle 31 con Rotonda de La Lucha,11.218662,-74.18963
+TPC-n5308416264,Avenida del Ferrocarril - Institución Primero de Mayo (1),11.219897,-74.191162
+TPC-n5308416274,Avenida del Ferrocarril con Rotonda de La Lucha,11.218682,-74.19063
+TPC-n5308416313,Avenida Troncal del Caribe - Parque del Agua,11.222391,-74.17366
+TPC-n540210584,Calle 11 con Carrera 16A1,11.245738,-74.19786
+TPC-n540210976,Calle 11 con Carrera 17A,11.245724,-74.195088
+TPC-n540211388,Calle 6 con Carrera 17 - IED20 de julio,11.250619,-74.19548
+TPC-n540212049,Calle 11 con Carrera 20D,11.244504,-74.190688
+TPC-n5451301528,Carrera 26 con Carrera 26A,11.213295,-74.186203
+TPC-n5495054531,Ciudad Equidad,11.202678,-74.165003
+TPC-n5531092664,Vía Santa Marta - Gaira (6),11.213651,-74.216169
+TPC-n5536748705,Rodadero - Cruce Alcatraces,11.184034,-74.225515
+TPC-n5559193620,Calle 22 con Carrera 22,11.235896,-74.188758
+TPC-n5574554969,Despacho La Rosalía (geschat),11.201759,-74.164563
+TPC-n5574564248,Institución Educativa Ied Pedagogico del Caribe Sede Ciudad Equidad,11.200298,-74.16386
+TPC-n5580982437,Avenida Troncal del Caribe - Universidad Sergio Arboleda,11.221404,-74.177129
+TPC-n5592719030,Carrera 21C,11.219109,-74.188717
+TPC-n5613969750,Avenida Troncal del Caribe (4),11.200827,-74.200793
+TPC-n5617021711,Avenida Troncal del Caribe - Motel el Paraiso (1),11.208948,-74.192292
+TPC-n5653541089,Carrera 13 con Vía Alterna al Puerto,11.253941,-74.201701
+TPC-n5653541108,Carrera 11 - Cai,11.2544,-74.203584
+TPC-n580826053,Calle 11A con Carrera 24,11.243721,-74.186891
+TPC-n580827542,Calle 22 con Carrera 19D,11.23612,-74.192783
+TPC-n5827967422,Calle 48 con Carrera 67,11.212627,-74.160816
+TPC-n583532840,Calle 30 con Carrera 13E - Institución Samario del Sur (1),11.224407,-74.201887
+TPC-n583533732,Carrera 13C con Carrera 14,11.232283,-74.202384
+TPC-n583538366,Calle 29H3 con Calle 29K,11.222937,-74.193335
+TPC-n586625954,Carrera 31 con Avenida Troncal del Caribe,11.220007,-74.182791
+TPC-n586626958,Calle 40B con Carrera 33,11.21378,-74.181735
+TPC-n586629509,Calle 32 con Carrera 31,11.219677,-74.182885
+TPC-n586635728,Calle 43 con Carrera 27,11.21551,-74.184865
+TPC-n586636367,Calle 32 con Carrera 27,11.219257,-74.184727
+TPC-n586639096,Calle 43 con Carrera 21C,11.213784,-74.189283
+TPC-n5885475132,Despacho Timayui (geschat),11.235404,-74.144142
+TPC-n5930345215,Calle 115 - Ara,11.148969,-74.221285
+TPC-n5952444206,Vía Santa Marta - Ciénaga (18),11.160844,-74.224619
+TPC-n595922507,Calle 7A con Vía Santa Marta - Gaira,11.205415,-74.223917
+TPC-n5973404157,Calle 16 - Colegio Integ Sistematizado Arco Iris (2),11.239722,-74.177593
+TPC-n598923197,Carrera 17 - La Guajira (2),11.187743,-74.225493
+TPC-n599124910,Calle 7 con Carrera 10,11.192799,-74.218504
+TPC-n599127270,Calle 6 con Carrera 17 - Hotel Guara Mar (2),11.192671,-74.225712
+TPC-n6250396663,Vía Santa Marta - Ciénaga - Colegio Jesus Espeleta Fajardo,11.148224,-74.221242
+TPC-n6291866205,Vía Santa Marta - Ciénaga (13),11.132673,-74.22564
+TPC-n6291866220,Calle 144,11.132499,-74.223956
+TPC-n6311455273,Calle 30 con Carrera 12 - Institución Las Americas (2),11.227818,-74.204803
+TPC-n6320053969,Calle 27 con Avenida del Ferrocarril - Escuela Mix Bavariaboston (2),11.234293,-74.202566
+TPC-n6342063646,Calle 164 con Vía Santa Marta - Ciénaga,11.119284,-74.22477
+TPC-n6342063664,Calle 169 con Vía Santa Marta - Ciénaga,11.117618,-74.224462
+TPC-n6342086773,Calle 144 con Carrera 8C,11.130868,-74.221415
+TPC-n6342107760,Calle 147 con Carrera 9B,11.129152,-74.219297
+TPC-n6368161989,Vía Santa Marta - Ciénaga (24),11.193181,-74.206838
+TPC-n6368758675,Avenida Troncal del Caribe - Colegio,11.219445,-74.185348
+TPC-n6368758678,Calle 31 con Carrera 21F,11.218667,-74.188725
+TPC-n6368758680,Calle 53 con Avenida Troncal del Caribe,11.214929,-74.191232
+TPC-n6368758681,Calle 45 con Avenida Troncal del Caribe,11.211714,-74.191852
+TPC-n6368758807,Calle 31,11.215631,-74.190787
+TPC-n6433187967,Carrera 66A - Ara (2),11.21116,-74.162644
+TPC-n6457260599,Carrera 17 con Vía Santa Marta - Ciénaga,11.189666,-74.214139
+TPC-n6457260618,Vía Santa Marta - Ciénaga (25),11.194079,-74.205215
+TPC-n6457260620,Vía Santa Marta - Ciénaga (26),11.194363,-74.205193
+TPC-n655158719,Carrera 11 - Instituto Laura Vicuña,11.24728,-74.204387
+TPC-n655158772,Calle 9 con Carrera 16,11.24736,-74.198765
+TPC-n655158852,Calle 10 con Carrera 19,11.245917,-74.19357
+TPC-n6592092647,Vía Santa Marta - Ciénaga (16),11.153878,-74.22248
+TPC-n659728074,Carrera 34 con Carrera42,11.216121,-74.18045
+TPC-n659728075,Azul Bus Para Taganga,11.220469,-74.180691
+TPC-n659728109,Carrera 34 con Carrera 35,11.217871,-74.175679
+TPC-n660176609,Carrera 30B con Avenida del Río - Ara (1),11.233467,-74.178254
+TPC-n660542427,Carrera 26 con Avenida del Libertador,11.240916,-74.184638
+TPC-n660542437,Calle 14A con Carrera 24,11.240421,-74.187089
+TPC-n660558433,Calle 6 con Carrera 16A,11.250619,-74.198329
+TPC-n6624521337,Calle 30 con Carrera 34,11.216943,-74.17785
+TPC-n6882320677,Avenida del Ferrocarril - Colegio Crist Nueva Jerusalen (2),11.246566,-74.208733
+TPC-n6882320678,Avenida del Ferrocarril - Colegio Crist Nueva Jerusalen (1),11.246502,-74.2088
+TPC-n7047753194,Carrera 66A,11.203446,-74.158565
+TPC-n7167444338,Institución Primero de Mayo,11.219376,-74.193079
+TPC-n7317060080,Carrera 78C (2),11.221135,-74.144248
+TPC-n7487407234,Avenida del Ferrocarril - Hotel Zafiro,11.247537,-74.210962
+TPC-n7630216794,Carrera 5 con Avenida del Río,11.233805,-74.21004
+TPC-n7633238028,Avenida del Ferrocarril - Olímpica (2),11.245664,-74.207759
+TPC-n7633249706,Calle 19 con Avenida del Ferrocarril,11.241513,-74.206634
+TPC-n7633395593,Carrera 11 - Colegio Mix 20 de Julio,11.249544,-74.20386
+TPC-n7637024203,Curvalito,11.237692,-74.096351
+TPC-n7644252757,Avenida del Libertador - Institución Pedag Mi Casita,11.23582,-74.178709
+TPC-n7644736262,Escuela Preescolar para la primera infancia / Giancarlo Mazzant,11.235899,-74.1439
+TPC-n7644750143,Calle 40 con Carrera 78C,11.22383,-74.145536
+TPC-n7644891590,Parada (5),11.213749,-74.150164
+TPC-n7644891629,Carrera 78C (1),11.219321,-74.146907
+TPC-n7646698399,Parada (2),11.207782,-74.15357
+TPC-n7647043401,Carrera 66A - Ciudad Equidad (2),11.205273,-74.166397
+TPC-n7647073604,Carrera 35 - Universidad Sergio Arboleda,11.219455,-74.176368
+TPC-n7647113432,Calle 43 con Carrera 39,11.214699,-74.172496
+TPC-n7647168095,Colegio Bilingue Los Pinos,11.213002,-74.174921
+TPC-n7647168127,Calle 40B,11.213429,-74.175804
+TPC-n7647659194,Avenida Troncal del Caribe (7),11.206391,-74.194867
+TPC-n7650280978,Vía Santa Marta - Ciénaga - Cristianos GNG,11.190966,-74.211579
+TPC-n7650391436,Vía Santa Marta - Ciénaga - Centro de Salud de Gaira (1),11.188894,-74.215163
+TPC-n7650657875,Vía Santa Marta - Ciénaga (11),11.11383,-74.223786
+TPC-n7652810575,Carrera 2 - Salón del Reino de los Testigos de Jehová (1),11.191648,-74.22865
+TPC-n7652810576,Carrera 2 - Salón del Reino de los Testigos de Jehová (2),11.191686,-74.228728
+TPC-n7653760564,Vía Santa Marta - Ciénaga - Hotel Portal del Caribe,11.13757,-74.225038
+TPC-n8232325671,Carrera 17 - Sansiraka,11.196946,-74.225963
+TPC-n8506262263,Carrera 66A - Ciudad Equidad (3),11.205283,-74.166159
+TPC-n8648713687,Vía Santa Marta - Ciénaga (23),11.192574,-74.208433
+TPC-n8831564310,Avenida Troncal del Caribe - Universidad Cooperativa de Colombia,11.222836,-74.171545
+TPC-n894510739,Calle 9B con Carrera 19,11.246364,-74.193617
+TPC-n894511337,Calle 11 con Carrera 18B,11.245504,-74.194141
+TPC-n894628987,Carrera 23 con Avenida del Libertador,11.241096,-74.187818
+TPC-n894630821,Carrera 20 con Avenida del Libertador - My Forest School Sas (2),11.241226,-74.191873
+TPC-n894631037,Calle 9 con Carrera 25A,11.244465,-74.184176
+TPC-n901405951,Calle 22 con Carrera 15 - Alcázares Plaza (1),11.237763,-74.200664
+TPC-n901406532,Calle 25 con Carrera 19,11.234705,-74.194906
+TPC-n901879587,Carrera 19 con Vía Alterna al Puerto,11.250846,-74.193391
+TPC-n901881065,Avenida del Río - Colegio El Mundo del Saber,11.228824,-74.189729
+TPC-n901884965,Carrera 19A 3 con Avenida del Ferrocarril,11.225589,-74.195491
+TPC-n903655437,Carrera 23 con Carrera 26A,11.213729,-74.185849
+TPC-n903656269,Calle 29k4 con Avenida del Ferrocarril,11.220237,-74.191217
+TPC-n903656576,Calle 30 - Institución Primero de Mayo (2),11.219179,-74.193233
+TPC-n903656624,Calle 38 con Carrera 26B,11.217582,-74.185598
+TPC-n903656803,Calle 32 con Carrera 26B,11.219015,-74.185789
+TPC-n9053454340,Parada (4),11.21134,-74.148037
+TPC-n9053454349,Parada (3),11.209618,-74.150881
+TPC-n905922606,Calle 10 con Carrera 11,11.191446,-74.219524
+TPC-n913705673,Calle 30 - Institución Cira Quiroz de Ayala (1),11.230063,-74.206814
+TPC-n913706534,Carrera 7B con Avenida del Río,11.23187,-74.206175
+TPC-n913706884,Calle 31 con Carrera 13,11.226149,-74.204295
+TPC-n913706919,Calle 30 con Carrera 12 - Institución Las Americas (1),11.227689,-74.204791
+TPC-n913708806,Carrera 6 con Avenida del Río,11.232928,-74.208299
+TPC-n914552152,Calle 23 con Carrera 5 - Centro Comercial Las Olas (2),11.23928,-74.211041
+TPC-n915670799,Calle 27 con Carrera 4,11.235737,-74.213077
+TPC-n915670806,Calle 24 con Carrera 4,11.238612,-74.212394
+TPC-n920397818,Calle 14 con Carrera 10,11.189391,-74.218274
+TPC-n9207982352,Calle 11B con Carrera 4,11.200354,-74.226043
+TPC-n9207982365,Calle 6 - Hotel Guara Mar,11.192666,-74.225753
+TPC-n9207982366,Calle 6 con Carrera 17 - Hotel Guara Mar (1),11.192662,-74.225785
+TPC-n9207982376,Carrera 17 - La Guajira (1),11.18774,-74.225572
+TPC-n9207982380,Rodadero - Cruce Alcatraces - La Guajira,11.186176,-74.225353
+TPC-n9209199039,Vía Santa Marta - Gaira (7),11.214701,-74.215401
+TPC-n9209199041,Vía Santa Marta - Gaira (8),11.216651,-74.214216
+TPC-n9209199057,Vía Santa Marta - Gaira - Hotel Los Trupillos,11.225101,-74.215506
+TPC-n9220413584,Carrera 66 - Institución Mix Corazon de María,11.216823,-74.159135
+TPC-n9220613496,Carrera 27D,11.232449,-74.151203
+TPC-n9221128292,Parada (6),11.216511,-74.148496
+TPC-n9234444877,Avenida del Ferrocarril - Frigorrodeo,11.236734,-74.204522
+TPC-n9234516020,Vía Santa Marta - Ciénaga - Centro de Salud de Gaira (2),11.189697,-74.2136
+TPC-n9234726818,Carrera 4 - Best Western Plus Santa Marta,11.238484,-74.212506
+TPC-n9235358689,Calle 13 con Carrera 1,11.245714,-74.214132
+TPC-n9235358693,Calle 16 con Carrera 1,11.244266,-74.214612
+TPC-n9235358695,Carrera 1 - Park Hotel,11.242041,-74.215449
+TPC-n9237681637,Carrera 3B con Vía Santa Marta - Ciénaga,11.133175,-74.225791
+TPC-n9252419942,Calle 5A,11.23315,-74.132346
+TPC-n9252591443,Avenida Troncal del Caribe (11),11.233559,-74.139623
+TPC-n925565266,Calle 121A con Vía Santa Marta - Ciénaga,11.145176,-74.222472
+TPC-n925569798,Vía Santa Marta - Ciénaga - Puesto de policia Pozos Colorados,11.170912,-74.229833
+TPC-n9258924900,Calle 5 (1),11.233704,-74.112955
+TPC-n9273681508,Hotel Santander,11.223736,-74.161501
+TPC-n9273702423,Vía Santa Marta - Ciénaga - Iglesia Monte de Sanidad (2),11.123218,-74.225285
+TPC-n9274051128,Calle 32 con Carrera 33,11.219885,-74.181977
+TPC-n9274051136,Carrera 30 con Carrera 34,11.219129,-74.180644
+TPC-n9274051189,Calle 34 con Carrera 34,11.218472,-74.180599
+TPC-n9274292701,Avenida del Río - Iglesia de la Medalla Milagrosa (1),11.232053,-74.192948
+TPC-n9274421125,Calle 27E con Calle 27F,11.233378,-74.147395
+TPC-n9274424452,Avenida del Libertador - Instituto Magdalena (2),11.241465,-74.195964
+TPC-n9274461904,Vía Santa Marta - Ciénaga - GHL Relax Hotel Costa Azul (2),11.107599,-74.222269
+TPC-n9274469029,Vía al Aeropuerto Internacional Simón Bolívar (4),11.122374,-74.231444
+TPC-n9274501979,Carrera 72 con Avenida Troncal del Caribe,11.225544,-74.154038
+TPC-n9274501986,Carrera 77 con Avenida Troncal del Caribe,11.22693,-74.15053
+TPC-n9276717764,Avenida del Río - Institución Mix Luis Carlos Galán (1),11.232415,-74.18114
+TPC-n9276717775,Calle 26A con Avenida del Libertador,11.231611,-74.176087
+TPC-n9276774003,Avenida del Ferrocarril - Plaza Ocean Mall,11.23176,-74.200612
+TPC-n9276822451,Avenida del Libertador - Jardín Infantil Personitas del Futuro (2),11.243772,-74.20526
+TPC-n9276822472,Carrera 11 - Institución La Virgen de Fatima,11.246056,-74.204582
+TPC-n9276822477,Carrera 11 con Avenida del Libertador,11.24376,-74.204847
+TPC-n9276906714,Avenida del Ferrocarril - RokaDura Hostel (3),11.229617,-74.198748
+TPC-n9276978266,Carrera42 - Ciudadela Educativa Cooedumag,11.216506,-74.178394
+TPC-n9276986194,Parada (1),11.205528,-74.15615
+TPC-n9277036932,Jardín Infantil José Marti,11.21978,-74.187845
+TPC-n9277043858,Carrera 66A - Ciudad Equidad (1),11.205063,-74.166061
+TPC-n9277564040,Carrera 11 con Carrera 12,11.229909,-74.204889
+TPC-n9277572142,Avenida del Ferrocarril - Rapimercar,11.244569,-74.207318
+TPC-n9279635689,Calle 20 con Avenida del Ferrocarril,11.240801,-74.206564
+TPC-n9279635691,Avenida del Ferrocarril - Olímpica (1),11.24548,-74.207757
+TPC-n9279635695,Calle 22 con Carrera 2A,11.240957,-74.213973
+TPC-n9279723302,Avenida Troncal del Caribe (8),11.206573,-74.194441
+TPC-n9279782903,Vía Santa Marta - Ciénaga - Institución Educativa Dist Jesus Espeleta Fajardo (2),11.146753,-74.221806
+TPC-n9280054699,Carrera 5 con Avenida del Ferrocarril,11.247068,-74.2101
+TPC-n9280098784,Calle 40B con Carrera 34,11.213232,-74.18027
+TPC-n9280098786,Centro Educativo Fenix (2),11.213342,-74.178345
+TPC-n9280107803,Vía Santa Marta - Ciénaga - Sanha Plus (1),11.155464,-74.2231
+TPC-n9280146554,Calle 43 con Carrera 21G,11.214322,-74.187832
+TPC-n9280395633,Avenida del Libertador - Iglesia Cristiana Peniel,11.240969,-74.183782
+TPC-n9282039371,Avenida Troncal del Caribe (3),11.200767,-74.200528
+TPC-n9282039375,Avenida Troncal del Caribe - Motel el Paraiso (2),11.209155,-74.19248
+TPC-n9293003428,Carrera 19 - Clínica Bahía,11.232301,-74.195037
+TPC-n9314842085,Calle 40 con Carrera 28,11.216946,-74.184123
+TPC-n931736726,Vía Santa Marta - Ciénaga - Iglesia Monte de Sanidad (1),11.120976,-74.224877
+TPC-n9317781776,Avenida del Río - Plaza Ocean Mall,11.232504,-74.200681
+TPC-n931831788,Calle 9C - Escuela de Bas Primaria Chimila Numero 1,11.247981,-74.168661
+TPC-n931831961,Calle 11F con Calle 16,11.242008,-74.175702
+TPC-n931832024,Calle 10 con Carrera 35,11.244271,-74.174559
+TPC-n931832378,Calle 13A con Carrera 33,11.241176,-74.178458
+TPC-n931833101,Calle 9 con Carrera 51,11.2481,-74.170823
+TPC-n931842510,Calle 9B con Carrera 37,11.24688,-74.173033
+TPC-n935176653,Diagonal 34 con Transversal 6,11.229137,-74.165985
+TPC-n935183313,Calle 27 E1 con Carrera 78C,11.229566,-74.151428
+TPC-n935184777,Diagonal 38 con Transversal 6,11.227118,-74.165985
+TPC-n935186022,Carrera 66A - Ara (1),11.211117,-74.162683
+TPC-n935186258,Calle 36A con Carrera 79,11.225944,-74.1478
+TPC-n935187503,Diagonal 37 con Transversal 5,11.227863,-74.164751
+TPC-n935188513,Calle 28B con Carrera 78,11.229192,-74.149467
+TPC-n935188698,Carrera 78C con Avenida Troncal del Caribe,11.227511,-74.149549
+TPC-n935189551,Calle 29 con Diagonal 34,11.228453,-74.169912
+TPC-n935190423,Calle 33 con Carrera 72,11.224071,-74.153457
+TPC-n935191183,Diagonal 36 con Transversal 7,11.227987,-74.166588
+TPC-n935191730,Sierra mar,11.226317,-74.16604
+TPC-n935192023,Calle 47 con Carrera 66,11.213845,-74.161599
+TPC-n935194333,Calle 27E con Carrera 78C,11.229709,-74.15143
+TPC-n935194454,Rotonda Mamatoco con Vía Alterna al Puerto,11.225041,-74.164061
+TPC-n935194754,Calle 26 con Avenida del Libertador,11.23239,-74.176587
+TPC-n935196238,Calle 28B con Carrera 78C,11.2284,-74.150442
+TPC-n935197750,Carrera 74 con Avenida Troncal del Caribe,11.225996,-74.152824
+TPC-n935198566,Calle 22 con Avenida del Libertador,11.235704,-74.178525
+TPC-n935198699,Calle 29 con Transversal 13,11.228934,-74.173532
+TPC-n9445716347,Vía al Aeropuerto Internacional Simón Bolívar (1),11.11753,-74.232973
+TPC-n9445716396,Vía al Aeropuerto Internacional Simón Bolívar (2),11.117801,-74.23302
+TPC-n9445716415,Aeropuerto,11.118634,-74.232523
+TPC-n9445716441,Vía al Aeropuerto Internacional Simón Bolívar (6),11.126962,-74.231578
+TPC-n9445978812,Vía Santa Marta - Ciénaga (1),11.085261,-74.21379
+TPC-n9535804779,Calle 63 con Vía Santa Marta - Ciénaga,11.191474,-74.210139
+TPC-n9956413993,Parada (8),11.23783,-74.101734

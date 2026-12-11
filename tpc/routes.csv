@@ -1,0 +1,17 @@
+route_key,route_short_name,route_long_name,agency_id,source,note
+R03,03,Bonda – Aeropuerto,ZIRUMA,moovit,Moovit 03; SETP okt 2024: Ruta 03 Consorcio Ziruma
+R15,15,Timayui – La 30 – Don Jaca,ZIRUMA,moovit,Moovit 03F-LA30; SETP 2025: Ruta 15 Gaira – Don Jaca – La 30 – Timayui
+R16,16,Ciudad Equidad – Yucal – Cristo Rey,BASTIDAS,moovit,Moovit 03C; SETP okt 2024: Ruta 16 Transportes Bastidas
+M03A,03A,Bastidas – Cristo Rey,ZIRUMA,moovit,Moovit 03A; huidig nummer onbekend
+M03B,03B,Timayui – Av. del Río – Don Jaca,ZIRUMA,moovit,Moovit 03B (Kra 19); lijst 2022: Avenida del Río – Timayui – Don Jaca; huidig nummer onbekend
+M03D,03D,Bonda – Ocean Mall – Don Jaca,ZIRUMA,moovit,Moovit 03D; huidig nummer onbekend
+MTAG,TAG,Terminal de Transporte – Taganga,ZIRUMA,moovit,Moovit TAG-CDT (één richting); huidig nummer onbekend
+R01,01,La Rosalía – Rodadero – Gaira,ZIRUMA,nieuws,alcaldía 2020 (node/8296)
+R02,02,Bonda – Gaira – Rodadero,ZIRUMA,nieuws,alcaldía 2020; Fiestas del Mar 2024 (despacho El Curval)
+R04,04,Cootransmag – Taganga,ZIRUMA,nieuws,alcaldía feb 2019; SETP 2025
+R04A,04A,Cootransmag – El Parque – Ciudadela – Taganga,ZIRUMA,nieuws,alcaldía feb 2019 (ruta auxiliar)
+R11,11,Bonda – La U – La Paz,ZIRUMA,nieuws,alcaldía 2020; Fiestas del Mar 2024; SETP okt 2024
+R12,12,Líbano – Don Jaca,ZIRUMA,nieuws,Consorcio Ziruma feb 2024 (Resolución 1930/2023); Moovit 03G = traject vóór 2024
+R18,18,Av. del Río directo Bastidas,ZIRUMA,nieuws,Consorcio Ziruma feb 2024
+R19,19,Troncal – Almendro,ZIRUMA,nieuws,alcaldía jun 2020; SETP 2025
+R20,20,Ciudad Equidad – Av. del Río – Curinca,ZIRUMA,nieuws,alcaldía 2020; lijst 2022

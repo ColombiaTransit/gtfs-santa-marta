@@ -1,0 +1,16 @@
+key,lat,lon,street,source,note
+desp_cootransmag,11.220289,-74.1878246,,osm:Cootransmag,Despacho Cootransmag
+desp_curval,11.235153,-74.0880143,,osm:El Curval,Despacho El Curval
+desp_donjaca,11.0995708,-74.2174399,,osm:Urbano Don Jaca,Despacho Don Jaca
+desp_rosalia,11.201410,-74.164380,,moovit:eindpunt 03C,Despacho La Rosalía (geschat)
+desp_libano,11.2124192,-74.1740924,,osm:IED El Libano,Despacho El Líbano (geschat)
+desp_timayui,11.235640,-74.144010,,moovit:eindpunt 03F-LA30,Despacho Timayui (geschat)
+ucc,11.22446,-74.17066,Avenida Troncal del Caribe,osm:Universidad Cooperativa de Colombia,UCC
+terminal_transporte,11.2216,-74.1810,Avenida Troncal del Caribe,osm:Terminal de Transportes,Terminal de Transporte (CDT)
+concepcion,11.21706,-74.18388,,osm:Parque Concepcion II,barrio Concepción
+juan23,11.24417,-74.18665,,osm:Escuela Juan XXIII,barrio Juan XXIII
+almendros,11.24555,-74.19391,,osm:CAI Almendros,barrio Los Almendros
+veinte_octubre,11.22973,-74.14305,,osm:IED 20 de Octubre,barrio 20 de Octubre
+cisne,11.20950,-74.16134,,osm:IED Mega Colegio Cisne,barrio El Cisne
+bolivariana,11.22555,-74.16817,,osm:Escuela Bolivariana,barrio La Bolivariana
+unimag_troncal,11.2228,-74.1866,Avenida Troncal del Caribe,schatting,"Universidad del Magdalena, op de Troncal"

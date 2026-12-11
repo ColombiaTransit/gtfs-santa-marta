@@ -13,14 +13,19 @@ Via file syntax, one point per line (# starts a comment):
                                     to look (needed: Rodadero/Gaira repeat the numbering)
     on <street> @<z>               point on a street nearest to zone/landmark z
     pt <lat>,<lon>                 fixed coordinate
+    ptd <lat>,<lon>,<bearing>      fixed coordinate, snapped to a road that may be driven
+                                   in that compass direction (map-matching a traced line)
+    >>> <text>                     start of the return direction: the route gets two
+                                   shapes, <route>_0 (ida) and <route>_1 (regreso)
     todo <text>                    not resolved yet (e.g. internal loop in a barrio
                                    with no point in OSM): reported, not routed
 
-Writes data/shapes.geojson (one closed LineString per route),
-data/shape_nodes.json (the OSM node ids along each shape) and
-data/shapes_report.csv (length, points, todo's, unresolved points).
+Writes <out>/shapes.geojson (one LineString per route or direction),
+<out>/shape_nodes.json (the OSM node ids along each shape) and
+<out>/shapes_report.csv (length, points, todo's, unresolved points);
+<out> is data/ for the SM network and tpc/ for the current one (scripts/nets.py).
 
-Usage: python scripts/build_shapes.py [SM101 ...]
+Usage: python scripts/build_shapes.py [--net sm|tpc] [ROUTE ...]
 """
 
 from __future__ import annotations
@@ -32,16 +37,21 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from nets import parse_args  # noqa: E402
 from roadnet import RoadNet, haversine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-VIAS = ROOT / "data" / "vias"
+NET, CFG, ARGS = parse_args(sys.argv[1:])
+VIAS = CFG["vias"]
 
 
 def load_points() -> dict[str, dict]:
     pts = {}
-    for row in csv.DictReader(open(ROOT / "data" / "landmarks.csv", encoding="utf-8")):
-        pts[row["key"]] = {"lonlat": (float(row["lon"]), float(row["lat"])), "street": row["street"] or None}
+    for f in CFG["landmarks"]:
+        if not f.exists():
+            continue
+        for row in csv.DictReader(open(f, encoding="utf-8")):
+            pts[row["key"]] = {"lonlat": (float(row["lon"]), float(row["lat"])), "street": row["street"] or None}
     for row in csv.DictReader(open(ROOT / "data" / "zones.csv", encoding="utf-8")):
         pts.setdefault(row["zone"], {"lonlat": (float(row["lon"]), float(row["lat"])), "street": None})
     return pts
@@ -82,6 +92,10 @@ def resolve(R: RoadNet, pts: dict, line: str):
     if kind == "pt":
         lat, lon = (float(v) for v in rest.split(","))
         return R.nearest((lon, lat)), rest, None
+    if kind == "ptd":
+        lat, lon, brg = (float(v) for v in rest.split(","))
+        n = R.nearest_directed((lon, lat), brg)
+        return (n, rest, None) if n is not None else (None, line, "no road in that direction")
     return None, line, f"unknown kind {kind}"
 
 
@@ -105,10 +119,91 @@ def near_crossing(R: RoadNet, a: str, b: str, near, maxd: float = 80.0):
     return best
 
 
-def build(R: RoadNet, pts: dict, route: str):
+def parts(route: str) -> list[tuple[str, list[str]]]:
+    """Via file -> [(shape key, lines)]: one part, or ida/regreso split at '>>>'."""
     lines = [l.split("#", 1)[0].strip() for l in (VIAS / f"{route}.txt").read_text(encoding="utf-8").splitlines()]
     lines = [l for l in lines if l]
-    nodes, labels, todos, problems = [], [], [], []
+    cut = [i for i, l in enumerate(lines) if l.startswith(">>>")]
+    if not cut:
+        return [(route, lines)]
+    i = cut[0]
+    # the return starts where the outward direction ends
+    last = next(l for l in reversed(lines[:i]) if not l.startswith("todo"))
+    return [(f"{route}_0", lines[:i]), (f"{route}_1", [last] + lines[i + 1:])]
+
+
+def best_side(R: RoadNet, nodes, kinds, radius: float = 150.0, maxcand: int = 8):
+    """A landmark next to a divided road (the Troncal) snaps to one carriageway,
+    which may be the wrong one for the bus's direction: try the routable nodes
+    within radius and keep the one with the shortest route prev -> node -> next.
+    Only for 'lm' and 'pt' points (streets and traced points stay as they are)."""
+    def dist(a, b):
+        try:
+            return R.route(a, b)[1]
+        except ValueError:
+            return float("inf")
+    out = list(nodes)
+    for i in range(len(out)):
+        if kinds[i] not in ("lm", "pt") or len(out) < 2:
+            continue
+        c0 = R.coord[out[i]]
+        # stay on the street the point was snapped to (e.g. the Troncal)
+        names0 = {R.ways[w].get("name") for w in R.node_ways[out[i]]
+                  if R.ways[w].get("highway", "").replace("_link", "") in ("trunk", "primary")} - {None}
+        near = sorted((haversine(R.coord[n], c0), n) for n in R.adj
+                      if abs(R.coord[n][0] - c0[0]) < 0.001 and abs(R.coord[n][1] - c0[1]) < 0.001)
+        cands, seen_ways = [], set()
+        for d, n in near:
+            if d > radius:
+                break
+            ways = frozenset(R.node_ways[n])
+            if names0 and not names0 & {R.ways[w].get("name") for w in ways}:
+                continue
+            if ways in seen_ways:
+                continue
+            seen_ways.add(ways)
+            cands.append(n)
+            if len(cands) >= maxcand:
+                break
+        def cost(n):
+            return (dist(out[i - 1], n) if i > 0 else 0) + (dist(n, out[i + 1]) if i < len(out) - 1 else 0)
+        best = min(cands or [out[i]], key=cost)
+        out[i] = best
+    return out
+
+
+def drop_detours(R: RoadNet, nodes, labels, kinds, problems, factor=2.0, extra=400):
+    """Traced points ('ptd') can sit where OSM has no matching turn: if going from
+    the previous to the next point directly is much shorter than via this one,
+    leave the point out (reported in problems)."""
+    def dist(a, b):
+        try:
+            return R.route(a, b)[1]
+        except ValueError:
+            return float("inf")
+    i = 1
+    while i < len(nodes) - 1:
+        if kinds[i] == "ptd":
+            via = dist(nodes[i - 1], nodes[i]) + dist(nodes[i], nodes[i + 1])
+            direct = dist(nodes[i - 1], nodes[i + 1])
+            if via > factor * direct and via - direct > extra:
+                problems.append(f"skipped {labels[i]} ({via / 1000:.1f} km via, {direct / 1000:.1f} km without)")
+                del nodes[i], labels[i], kinds[i]
+                continue
+        i += 1
+    # last traced point: if it only adds a loop at the end, drop it too
+    while len(nodes) > 2 and kinds[-1] == "ptd":
+        last = dist(nodes[-2], nodes[-1])
+        if last > factor * haversine(R.coord[nodes[-2]], R.coord[nodes[-1]]) and last > extra:
+            problems.append(f"skipped end point {labels[-1]} ({last / 1000:.1f} km)")
+            del nodes[-1], labels[-1], kinds[-1]
+        else:
+            break
+    return nodes, labels
+
+
+def build(R: RoadNet, pts: dict, lines: list[str]):
+    nodes, labels, todos, problems, kinds = [], [], [], [], []
     for l in lines:
         if l.startswith("todo"):
             todos.append(l[4:].strip())
@@ -121,6 +216,10 @@ def build(R: RoadNet, pts: dict, route: str):
             continue
         nodes.append(n)
         labels.append(label)
+        kinds.append(l.split(" ", 1)[0])
+    if NET == "tpc":
+        nodes = best_side(R, nodes, kinds)
+    nodes, labels = drop_detours(R, nodes, labels, kinds, problems)
     path, legs = [], []
     for i, (a, b) in enumerate(zip(nodes, nodes[1:])):
         try:
@@ -137,18 +236,24 @@ def build(R: RoadNet, pts: dict, route: str):
 def main() -> int:
     R = RoadNet()
     pts = load_points()
-    names = json.load(open(ROOT / "raw" / "web" / "itinerarios.json", encoding="utf-8"))
-    routes = sys.argv[1:] or sorted(p.stem for p in VIAS.glob("SM*.txt"))
+    if NET == "sm":
+        names = {k: v["name"] for k, v in
+                 json.load(open(ROOT / "raw" / "web" / "itinerarios.json", encoding="utf-8")).items()}
+    else:
+        names = {r["route_key"]: r["route_long_name"] for r in
+                 csv.DictReader(open(CFG["out"] / "routes.csv", encoding="utf-8"))}
+    routes = ARGS or sorted(p.stem for p in VIAS.glob("*.txt"))
     feats, report, node_paths = [], [], {}
-    for r in routes:
-        path, legs, todos, problems = build(R, pts, r)
+    for route in routes:
+      for r, lines in parts(route):
+        path, legs, todos, problems = build(R, pts, lines)
         length = sum(l[2] for l in legs)
         node_paths[r] = path
         # a leg much longer than the straight line usually means a wrong via point
         detours = [f"{a} -> {b}: {l / 1000:.1f} km for {s / 1000:.1f} km"
                    for a, b, l, s in legs if s > 300 and l > 2.5 * s]
         feats.append({"type": "Feature",
-                      "properties": {"route": r, "name": names.get(r, {}).get("name", ""),
+                      "properties": {"route": r, "name": names.get(route, ""),
                                      "length_km": round(length / 1000, 2), "todo": len(todos)},
                       "geometry": {"type": "LineString",
                                    "coordinates": [[round(c, 6) for c in R.coord[n]] for n in path]}})
@@ -158,8 +263,8 @@ def main() -> int:
         print(f"{r} {length / 1000:6.1f} km  {len(legs) + 1:2} vias  {len(todos)} todo{flag}")
         for d in detours:
             print(f"      detour {d}")
-    out = ROOT / "data"
-    if len(sys.argv) == 1:
+    out = CFG["out"]
+    if not ARGS:
         (out / "shapes.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats},
                                                        ensure_ascii=False) + "\n", encoding="utf-8")
         # OSM node ids along each shape, for scripts/build_stops.py

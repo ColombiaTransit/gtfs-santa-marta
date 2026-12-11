@@ -1,0 +1,17 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+R01,ZIRUMA,01,La Rosalía – Rodadero – Gaira,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R02,ZIRUMA,02,Bonda – Gaira – Rodadero,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R03,ZIRUMA,03,Bonda – Aeropuerto,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF
+M03A,ZIRUMA,03A,Bastidas – Cristo Rey,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF
+M03B,ZIRUMA,03B,Timayui – Av. del Río – Don Jaca,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF
+M03D,ZIRUMA,03D,Bonda – Ocean Mall – Don Jaca,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF
+R04,ZIRUMA,04,Cootransmag – Taganga,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R04A,ZIRUMA,04A,Cootransmag – El Parque – Ciudadela – Taganga,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R11,ZIRUMA,11,Bonda – La U – La Paz,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R12,ZIRUMA,12,Líbano – Don Jaca,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R15,ZIRUMA,15,Timayui – La 30 – Don Jaca,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF
+R16,BASTIDAS,16,Ciudad Equidad – Yucal – Cristo Rey,Recorrido estimado (fuente: Moovit),3,B71C1C,FFFFFF
+R18,ZIRUMA,18,Av. del Río directo Bastidas,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R19,ZIRUMA,19,Troncal – Almendro,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+R20,ZIRUMA,20,Ciudad Equidad – Av. del Río – Curinca,Recorrido estimado (fuente: noticias / alcaldía),3,1B7F3B,FFFFFF
+MTAG,ZIRUMA,TAG,Terminal de Transporte – Taganga,Recorrido estimado (fuente: Moovit),3,1B7F3B,FFFFFF

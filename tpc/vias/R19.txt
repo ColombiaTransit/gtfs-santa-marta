@@ -1,0 +1,22 @@
+# 19 Troncal – Almendro. Bron: alcaldía jun 2020 (despacho El Líbano); SETP 2025: Ruta 19 Troncal y Los Almendros
+lm desp_libano
+lm el_parque
+lm concepcion
+lm terminal_transporte
+todo Villa del Mar
+lm unimag_troncal
+lm ciudadela
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+x Carrera 5 | Avenida del Ferrocarril @centro
+lm juan23                # Juan XXIII, María Cristina
+lm diciembre17
+lm chimila
+>>> regreso: Chimila – Bastidas – Av. Libertador – centro – Ciudadela – Unimag – Villa del Mar – Concepción – Parque – Líbano
+lm bastidas
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+lm ciudadela
+lm unimag_troncal
+lm concepcion
+lm el_parque
+lm desp_libano

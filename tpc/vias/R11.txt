@@ -1,0 +1,30 @@
+# 11 Bonda – La U – La Paz. Bron: alcaldía jun 2020; Fiestas del Mar 2024 (despacho El Curval); SETP okt 2024: Consorcio Ziruma
+lm desp_curval
+lm bonda
+lm once_noviembre
+lm rot_mamatoco
+lm ucc
+lm terminal_transporte
+todo Villa del Mar
+lm unimag_troncal
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma                # Batallón, Ziruma
+on Carrera 4 @rodadero
+lm la_paz                # Carretera Turística, La Paz (recorrido interno)
+>>> regreso: Carretera Turística – Rodadero – Ziruma – Batallón – centro – Ciudadela – Terminal – UCC – 11 de Nov – Bonda – El Curval
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 19 @ciudadela
+lm ciudadela
+lm terminal_transporte
+lm ucc
+lm rot_mamatoco
+lm once_noviembre
+lm bonda
+lm desp_curval

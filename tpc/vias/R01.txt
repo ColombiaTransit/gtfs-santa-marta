@@ -1,0 +1,25 @@
+# 01 La Rosalía – Rodadero – Gaira. Bron: alcaldía (node/8296), 2020
+lm desp_rosalia
+lm ciudad_equidad
+lm rot_mamatoco
+lm rot_quinta            # Buenavista / Av. Libertador
+x Avenida del Libertador | Avenida del Ferrocarril
+x Calle 22 | Avenida del Ferrocarril @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+on Calle 13 @gaira       # Gaira
+>>> regreso: Calle 13 – Carrera 10 – Rodadero – Ziruma – Cra 4 – Calle 22 – Cra 5 – Ferrocarril – Libertador – Buenavista – Mamatoco – Yucal – Cisne – Ciudad Equidad – Rosalía
+on Carrera 10 @gaira
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm yucal
+lm cisne
+lm ciudad_equidad
+lm desp_rosalia
