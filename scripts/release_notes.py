@@ -43,7 +43,7 @@ The SETP plans a new network with the numbers SM101 to SM122. In December 2026 n
 ## Assumptions
 
 - **Lines:** street lists from 2016 to 2024, joined over the roads of OpenStreetMap. Eleven lines come from the cards *Conoce nuestras rutas* that the STU published in December 2016. The STU was the organisation of the bus companies. The route numbers are the same today, but streets can have changed.
-- **Check:** the STU also gave the length of each route. 23 of the 24 lines are within 14% of it. Route 20 is 19% shorter, so detours inside neighbourhoods are probably missing there.
+- **Check:** the STU also gave the length of each route. 23 of the 24 lines are within 15% of it. Route 20 is 19% shorter, so detours inside neighbourhoods are probably missing there.
 - **Route 22:** a poster of 2016. In 2025 the SETP called it *Santa Rita - Los Almendros*, so it may have changed.
 - **Stops:** {source['moovit']} positions from Moovit, {source['osm']} from OpenStreetMap, {source['estimated'] + source['terminal']} estimated. Buses also stop on request. One stop is used for both directions.
 - **Headways:** routes 06, 07, 15, 20 and 23 have the headway that the SETP gave in February 2024 for the evening of a football match. The other routes have the headway on the cards of 2016, or a longer one where there were fewer buses in 2019. In 2022 the companies spoke of 5 to 7 minutes on most routes.
