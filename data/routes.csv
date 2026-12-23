@@ -1,0 +1,18 @@
+route_id,short_name,name,agency_id,ida_headsign,regreso_headsign,headway_min,headway_source,line_source
+R01,01,La Rosalía – Rodadero – Gaira,ZIRUMA,Gaira,La Rosalía,8,estimated,alcaldia-2020
+R02,02,Bonda – Gaira – Rodadero,ZIRUMA,Rodadero,Bonda,8,estimated,alcaldia-2020
+R03,03,Bonda – Rodadero – Aeropuerto,ZIRUMA,Aeropuerto,Bonda,8,estimated,fiestas-2024
+R04,04,Cootransmag – Carrera 24 – Taganga,ZIRUMA,Taganga,Cootransmag,8,estimated,alcaldia-2019
+R06,06,Cootransmag – Minuto – Bastidas,ZIRUMA,Bastidas,Cootransmag,12,setp-2024,alcaldia-2020
+R07,07,Ciudad Equidad – Minuto – Gaira – Rodadero,ZIRUMA,Rodadero,Ciudad Equidad,7,setp-2024,estimated
+R11,11,Bonda – La U – La Paz,ZIRUMA,La Paz,Bonda,8,estimated,alcaldia-2020
+R12,12,Líbano – Rodadero – Don Jaca,ZIRUMA,Don Jaca,Líbano,8,estimated,ziruma-2024
+R13,13,Líbano – La 30 – Ondas del Caribe,ZIRUMA,Ondas del Caribe,Líbano,8,estimated,stu-2019
+R14,14,Timayui – Avenida del Río – Don Jaca,ZIRUMA,Don Jaca,Timayui,8,estimated,moovit
+R15,15,Timayui – La 30 – Don Jaca,ZIRUMA,Don Jaca,Timayui,8,setp-2024,moovit
+R16,16,Ciudad Equidad – Yucal – Cristo Rey,BASTIDAS,Cristo Rey,Ciudad Equidad,8,estimated,fiestas-2024
+R17,17,Bastidas – Rodadero – Cristo Rey,ZIRUMA,Cristo Rey,Bastidas,8,estimated,moovit
+R18,18,Cootransmag – Avenida del Río – Bastidas,ZIRUMA,Bastidas,Cootransmag,8,estimated,ziruma-2024
+R19,19,Líbano – La U – Almendros,ZIRUMA,Almendros,Líbano,8,estimated,alcaldia-2020
+R20,20,Ciudad Equidad – Avenida del Río – Curinca,ZIRUMA,Curinca,Ciudad Equidad,8,setp-2024,alcaldia-2020
+R23,23,Cootransmag – La U – Minuto – Almendros,ZIRUMA,Almendros,Cootransmag,12,setp-2024,alcaldia-2020

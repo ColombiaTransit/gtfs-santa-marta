@@ -1,59 +1,37 @@
-# gtfs-santa-marta
+# GTFS Santa Marta city buses (TPC)
 
-Deze repo bouwt **twee feeds naast elkaar**:
+GTFS feed for the city buses (*transporte público colectivo*) of Santa Marta in Magdalena, Colombia: 17 of about 24 routes of Consorcio Ziruma and Transportes Bastidas.
 
-| Feed | Wat | Map |
-|---|---|---|
-| `gtfs-tpc.zip` | **Huidig net**: de genummerde TPC-routes die nu rijden (Consorcio Ziruma, Transportes Bastidas), 16 routes | `tpc/` – zie [`docs/tpc.md`](docs/tpc.md) |
-| `gtfs.zip` | **Gepland net** SETP SM101–SM122 ("Rutas por el cambio"), rijdt nog niet | `data/`, `gtfs/` |
+**Download:** https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest/download/gtfs-santa-marta.zip
 
-Beide zijn geschat: geen vervoerder publiceert haltes of dienstregeling.
+This feed is unofficial and largely estimated. The operators publish no stops or timetables. Lines follow street lists from the municipality, the SETP and the companies. The [release notes](https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest) list all routes and assumptions.
 
-GTFS-feed (in opbouw) voor het **SETP Santa Marta** (Sistema Estratégico de Transporte Público), het stadsbusnet van Santa Marta, Colombia.
+## Planned network
 
-## Status
+The SETP plans a new network, SM101 to SM122. **It does not run yet** (December 2026). It is a separate file in each release, `gtfs-santa-marta-planned.zip`, for research only. See [planned/](planned/README.md).
 
-Verkenningsfase. Er bestaat geen officiële GTFS of open data. Beschikbaar is:
+## Building and releasing
 
-- routelijst SM101–SM122 met trajectbeschrijving per straat en routekaart (afbeelding) op
-  [setpsantamarta.gov.co – Operaciones](https://setpsantamarta.gov.co/infraestructura-y-operaciones/operaciones/);
-- tarief 2026 (Decreto Distrital 237/2026): 2.950 COP zonder airco, 3.050 COP met airco.
-
-Niet beschikbaar: haltes met coördinaten, dienstregeling, frequenties.
-
-Zie [`docs/onderzoek.md`](docs/onderzoek.md) voor alle bronnen en [`data/routes_setp.csv`](data/routes_setp.csv) voor de routelijst.
-
-## Actions
-
-- **Fetch SETP route maps and itineraries** – `scripts/fetch_setp_routes.py` haalt de pagina *Operaciones*, de routekaarten en de trajectteksten naar `raw/web/` (`itinerarios.json`).
-- **Fetch OSM data from Overpass** – `scripts/fetch_osm.py` exporteert haltes, busroute-relaties, stations, wegennet en POI's naar `raw/osm/` (© OpenStreetMap-bijdragers, ODbL). Gebruikt `OVERPASS_URL`: secret als dat er is, anders de organisatievariabele.
-
-## Shapes
-
-`python scripts/build_shapes.py` → `data/shapes.geojson` (22 routes). Via-punten per route in `data/vias/`, uitleg en open punten in [`docs/shapes.md`](docs/shapes.md).
-
-## Haltes
-
-`python scripts/build_stops.py` → `data/stops.csv` en `data/route_stops.csv` (OSM-haltes + geschatte haltes elke ~400 m). Zie [`docs/haltes.md`](docs/haltes.md).
-
-## GTFS
-
-`python scripts/build_gtfs.py` → `gtfs.zip` (22 routes, 508 haltes, frequenties). Aannames in [`docs/gtfs.md`](docs/gtfs.md). Action **Build feed** bouwt alles opnieuw en valideert.
-
-## Huidig net (TPC)
-
-```
-python scripts/build_shapes.py --net tpc
-python scripts/build_stops.py --net tpc
-python scripts/build_gtfs_tpc.py          # -> gtfs-tpc.zip
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
 ```
 
-Bronnen, aannames en ontbrekende routes in [`docs/tpc.md`](docs/tpc.md).
+This writes `build/gtfs-santa-marta.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes the tables, their sources and the rights.
 
-## Plan
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-1. Routekaarten en trajectteksten van de SETP-site ophalen (`raw/web/`).
-2. OSM controleren op routerelaties en haltes (Overpass-export, ODbL).
-3. Shapes: OSM-relaties waar aanwezig, anders GraphHopper langs de trajectbeschrijving.
-4. Haltes: OSM / kaarten / Photon; anders interpolatie langs de shape.
-5. `frequencies.txt` op basis van (geschatte) frequenties; fares v2.
+*Fetch OSM data from Overpass* refreshes the roads and stops in `raw/osm/`. Start it by hand. It does not change the feed.
+
+## Research
+
+- [All route numbers, with names and number of vehicles](research/current_routes.csv)
+- [Research notes](research/onderzoek.md) (in Dutch)
+
+## Next steps
+
+- Find the streets of routes 08, 09, 10, 21, 22, 24 and 25.
+- Find a street list for routes 07, 14, 15 and 17.
+- Find out which other three routes Transportes Bastidas runs.
+- Replace the estimated headways and stops with real ones.
+- Check if the SETP has started the new network.

@@ -1,0 +1,26 @@
+key,lat,lon,street,source,note
+desp_cootransmag,11.220289,-74.1878246,,osm:Cootransmag,Despacho Cootransmag
+desp_curval,11.235153,-74.0880143,,osm:El Curval,Despacho El Curval
+desp_donjaca,11.0995708,-74.2174399,,osm:Urbano Don Jaca,Despacho Don Jaca
+desp_rosalia,11.201410,-74.164380,,moovit:eindpunt 03C,Despacho La Rosalía
+desp_libano,11.2124192,-74.1740924,,osm:IED El Libano,Despacho El Líbano
+desp_timayui,11.235640,-74.144010,,moovit:eindpunt 03F-LA30,Despacho Timayui
+ucc,11.22446,-74.17066,Avenida Troncal del Caribe,osm:Universidad Cooperativa de Colombia,UCC
+terminal_transporte,11.2216,-74.1810,Avenida Troncal del Caribe,osm:Terminal de Transportes,Terminal de Transporte (CDT)
+concepcion,11.21706,-74.18388,,osm:Parque Concepcion II,barrio Concepción
+juan23,11.24417,-74.18665,,osm:Escuela Juan XXIII,barrio Juan XXIII
+almendros,11.24555,-74.19391,,osm:CAI Almendros,barrio Los Almendros
+veinte_octubre,11.22973,-74.14305,,osm:IED 20 de Octubre,barrio 20 de Octubre
+cisne,11.20950,-74.16134,,osm:IED Mega Colegio Cisne,barrio El Cisne
+bolivariana,11.22555,-74.16817,,osm:Escuela Bolivariana,barrio La Bolivariana
+unimag_troncal,11.2228,-74.1866,Avenida Troncal del Caribe,schatting,"Universidad del Magdalena, op de Troncal"
+galan,11.2440926,-74.1672472,,osm:Escuela Urbano Mix Luis Carlos Galán,barrio Nuevo Galán
+ondas_caribe,11.2421639,-74.1688923,,osm:IED Ondas del Caribe,barrio Ondas del Caribe
+bureche,11.2052441,-74.1909597,Avenida Troncal del Caribe,osm:Colegio Bureche,retorno Bureche
+sierradentro,11.2195259,-74.1735346,,osm:Parque Sierradentro,barrio Sierra Adentro
+once_troncal,11.2262,-74.1522,Avenida Troncal del Caribe,osm:Avenida Troncal del Caribe,11 de Noviembre on the Troncal
+cristo_rey_barrio,11.127857,-74.216669,,moovit:eindpunt 03C,Cristo Rey
+end_aeropuerto,11.11863,-74.23257,,osm:bus_stop Aeropuerto,Aeropuerto Simón Bolívar
+end_taganga,11.26748,-74.19197,,osm:Camellón de Taganga,Taganga
+end_chimila,11.2477082,-74.1682888,,osm:Escuela Chimila,Chimila
+end_cristo_rey,11.1287,-74.2170,,moovit:eindpunt 03C,Cristo Rey

@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-Build one shape per SETP route from data/vias/<route>.txt: an ordered list of
-via points taken from the official itinerary text (raw/web/itinerarios.json),
-routed on the OSM road network (raw/osm/roads.geojson.gz, ODbL) with oneway
-streets respected. No external router needed.
+Build one line per route and direction from the via files (scripts/nets.py):
+ordered points taken from published street lists, routed on the OSM road
+network (raw/osm/roads.geojson.gz, ODbL) with oneway streets respected.
 
 Via file syntax, one point per line (# starts a comment):
 
-    lm <key>                       landmark from data/landmarks.csv (snapped to its
+    lm <key>                       landmark from sources/ (snapped to its
                                    street; street "@roundabout" = on the roundabout)
     x <street A> | <street B> @<z>  intersection; @<z> = zone or landmark near which
                                     to look (needed: Rodadero/Gaira repeat the numbering)
@@ -23,9 +22,9 @@ Via file syntax, one point per line (# starts a comment):
 Writes <out>/shapes.geojson (one LineString per route or direction),
 <out>/shape_nodes.json (the OSM node ids along each shape) and
 <out>/shapes_report.csv (length, points, todo's, unresolved points);
-<out> is data/ for the SM network and tpc/ for the current one (scripts/nets.py).
+<out> is set in scripts/nets.py.
 
-Usage: python scripts/build_shapes.py [--net sm|tpc] [ROUTE ...]
+Usage: python scripts/build_shapes.py [--net sm] [ROUTE ...]
 """
 
 from __future__ import annotations
@@ -52,7 +51,7 @@ def load_points() -> dict[str, dict]:
             continue
         for row in csv.DictReader(open(f, encoding="utf-8")):
             pts[row["key"]] = {"lonlat": (float(row["lon"]), float(row["lat"])), "street": row["street"] or None}
-    for row in csv.DictReader(open(ROOT / "data" / "zones.csv", encoding="utf-8")):
+    for row in csv.DictReader(open(ROOT / "sources" / "zones.csv", encoding="utf-8")):
         pts.setdefault(row["zone"], {"lonlat": (float(row["lon"]), float(row["lat"])), "street": None})
     return pts
 
@@ -238,10 +237,10 @@ def main() -> int:
     pts = load_points()
     if NET == "sm":
         names = {k: v["name"] for k, v in
-                 json.load(open(ROOT / "raw" / "web" / "itinerarios.json", encoding="utf-8")).items()}
+                 json.load(open(ROOT / "planned" / "itineraries.json", encoding="utf-8")).items()}
     else:
-        names = {r["route_key"]: r["route_long_name"] for r in
-                 csv.DictReader(open(CFG["out"] / "routes.csv", encoding="utf-8"))}
+        names = {r["route_id"]: r["name"] for r in
+                 csv.DictReader(open(ROOT / "data" / "routes.csv", encoding="utf-8"))}
     routes = ARGS or sorted(p.stem for p in VIAS.glob("*.txt"))
     feats, report, node_paths = [], [], {}
     for route in routes:
@@ -264,6 +263,7 @@ def main() -> int:
         for d in detours:
             print(f"      detour {d}")
     out = CFG["out"]
+    out.mkdir(parents=True, exist_ok=True)
     if not ARGS:
         (out / "shapes.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats},
                                                        ensure_ascii=False) + "\n", encoding="utf-8")

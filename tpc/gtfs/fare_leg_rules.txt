@@ -1,2 +1,0 @@
-leg_group_id,network_id,fare_product_id
-tpc,tpc,pasaje

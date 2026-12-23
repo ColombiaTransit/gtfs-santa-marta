@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Stops for every SETP route, along the shapes from scripts/build_shapes.py.
+Stops for every route, along the lines from scripts/build_shapes.py.
 
-The SETP publishes no stops. Busetas stop on demand, with a few marked
+No list of stops is published. Busetas stop on demand, with a few marked
 paraderos. The feed therefore gets:
 
 1. terminals     start/end of each route (Gaira, Mamatoco, La Lucha) from
-                 data/landmarks.csv;
+                 sources/landmarks.csv;
 2. osm           OSM bus stops (raw/osm/overpass_stops.json) within MAX_OSM m
                  of the shape; intercity company stations are left out;
 3. estimated     wherever the gap since the previous stop exceeds GAP m: a
@@ -18,7 +18,8 @@ Every stop sits on an OSM node of the road network, so its id is stable
 (SM-n<node>) and routes on the same street share stops. Side of the street is
 not known: a stop serves both directions.
 
-Writes data/stops.csv and data/route_stops.csv (route, seq, stop_id, dist_m).
+Writes stops.csv and route_stops.csv (route, seq, stop_id, dist_m) to the
+folder set in scripts/nets.py.
 """
 
 from __future__ import annotations
@@ -128,7 +129,7 @@ def load_pois():
         if p["kind"].startswith(keep):
             out.append((p["name"], ll))
     # landmarks from Photon/estimates name places too (Villas del Palmar, Zazué, ...)
-    for r in csv.DictReader(open(ROOT / "data" / "landmarks.csv", encoding="utf-8")):
+    for r in csv.DictReader(open(ROOT / "sources" / "landmarks.csv", encoding="utf-8")):
         if r["source"].startswith("photon:") and not r["key"].startswith(("rot_", "term_")):
             PLACES.append((r["source"].split(":", 1)[1].split(" (")[0], (float(r["lon"]), float(r["lat"]))))
     return out
@@ -190,7 +191,7 @@ def disambiguate(R: RoadNet, stops: dict, pois: list[tuple]) -> None:
 
 
 def extra_stops() -> list[dict]:
-    """Stops of another source for this network (tpc: tpc/moovit_stops.csv), treated like OSM stops."""
+    """Stops of another source for this network (sources/moovit_stops.csv), treated like OSM stops."""
     f = CFG["extra_stops"]
     if not f or not f.exists():
         return []
