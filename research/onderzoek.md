@@ -3,7 +3,7 @@
 ## Aanvulling 23 dec 2026
 - **Route 22:** straatlijst en kaart op een affiche van het STU (sep 2016): San Jorge – Cra 16 – Cra 19 – Ciudadela – Unimagdalena – Cootransmag – La Lucha – Troncal – Mamatoco – Cisne – Ciudad Equidad.
 - Een andere kaart met de titel "Ruta 22 (Carrera 19 – La U)" (wedstrijd Unión Magdalena – Tigres) toont een heel ander traject, via het centrum, Bastidas en de Retorno de Banasán. Dat past bij de beschrijving van route 06 in het persbericht. Waarschijnlijk een verkeerde titel; niet gebruikt voor 22.
-- Het STU zette in dec 2016 al zijn routes op Facebook (https://x.com/STU_SantaMarta/status/811256627449970693). Alle 25 kaartjes (straten per richting, frequentie, rondrit, voertuigen, km) zijn gelezen; cijfers in `stu_cards_2016.csv`. Het album "Mapa de Rutas STU" heeft ook 25 kaarten; daarvan zijn 08, 09, 10, 21, 24 en 25 bekeken.
+- Het STU zette in dec 2016 al zijn routes op Facebook (https://x.com/STU_SantaMarta/status/811256627449970693). Alle 25 kaartjes (straten per richting, frequentie, rondrit, voertuigen, km) zijn gelezen; cijfers in `stu_cards_2016.csv`. Het album "Mapa de Rutas STU" heeft ook 25 kaarten; daarvan zijn 01, 08, 09, 10, 20, 21, 24 en 25 bekeken.
 - Het nieuwe net SM101–SM122 rijdt nog niet. Geen bericht over een start gevonden; op 10 jun 2026 noemde de gerente het betaalsysteem nog "inoperante".
 - **Officiële nummering 01–27** met aantal voertuigen: Informe de Gestión 2019 van het SETP, p. 14 (`current_routes.csv`).
 - De lijst van 23 routes uit 2022 staat in dezelfde volgorde als die nummers, zonder 05 en 13. Route 13 staat in een later bericht. Samen 24: het aantal dat het SETP in 2024 noemt.

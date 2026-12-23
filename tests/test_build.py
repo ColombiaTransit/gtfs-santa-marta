@@ -51,7 +51,7 @@ class FeedTests(unittest.TestCase):
                     continue
                 ends = [self.patterns[f"R{r['number']}_{d}"][-1] for d in (0, 1)]
                 km = sum(float(e["shape_dist_traveled"]) for e in ends) / 1000
-                self.assertLess(abs(km / float(r["round_trip_km"]) - 1), 0.2, (r["number"], km))
+                self.assertLess(abs(km / float(r["round_trip_km"]) - 1), 0.15, (r["number"], km))
                 self.assertLess(abs(sum(int(e["run_seconds"]) for e in ends) / 60 - int(r["round_trip_min"])), 1, r["number"])
 
     def test_stops_lie_on_their_line(self):

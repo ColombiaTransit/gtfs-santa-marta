@@ -22,5 +22,5 @@ x Carrera 5 | Avenida del Ferrocarril @centro
 x Avenida del Ferrocarril | Avenida del Libertador
 lm rot_quinta
 lm rot_mamatoco
-lm ciudad_equidad
+lm equidad_sur
 lm desp_rosalia

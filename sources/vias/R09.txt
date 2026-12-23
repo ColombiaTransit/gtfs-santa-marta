@@ -24,6 +24,7 @@ x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Calle 30 @centro
 x Calle 30 | Carrera 19 @ciudadela
 lm rot_lucha
+lm bureche               # U-turn (retorno de Banasan), seen on the map of the STU
 lm rot_curinca
 lm curinca
 lm el_parque
