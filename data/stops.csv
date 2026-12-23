@@ -29,6 +29,8 @@ TPC-n1472135664,Taganga,11.267991,-74.190753,estimated
 TPC-n1474863505,Calle 39 con Carrera 13,11.221857,-74.209101,estimated
 TPC-n1474863546,Carrera 30B con Avenida del Río - Ara,11.233541,-74.178307,moovit
 TPC-n1474863579,Carrera 12 - Corporación técnica del Magdalena,11.241955,-74.204178,moovit
+TPC-n1474863583,Calle 11C con Carrera 19,11.243804,-74.193945,estimated
+TPC-n1474863596,Calle 9A con Carrera 16A,11.246602,-74.198267,estimated
 TPC-n1474863597,Calle 9 con Carrera 33,11.246646,-74.177724,estimated
 TPC-n1475738277,Calle 9 con Carrera 4,11.203748,-74.225028,osm
 TPC-n1579176170,Calle 26 con Carrera 5 - Colegio Para La Sensibilización Motivación Aprendizaje Respeto y Transformación,11.236767,-74.210435,moovit
@@ -43,6 +45,8 @@ TPC-n1661967889,Institución Nueva Enseñanza,11.2167,-74.190901,estimated
 TPC-n1661967895,Carrera 6 con Avenida del Ferrocarril,11.246643,-74.209084,estimated
 TPC-n1662084137,Avenida del Libertador - Colegio La Villa,11.243363,-74.198128,moovit
 TPC-n1662104991,Calle 10B con Calle 10C,11.247323,-74.213809,estimated
+TPC-n1662988831,Calle 29I1 con Carrera 22 - El piñón 1,11.225387,-74.188474,estimated
+TPC-n1662988881,Calle 29H3 con Carrera 22,11.226201,-74.1886,estimated
 TPC-n1663060400,Carrera 21 con Avenida del Río,11.228744,-74.189743,moovit
 TPC-n1663060490,Avenida del Río - Institución Mixta Luis Carlos Galán,11.232418,-74.180789,moovit
 TPC-n1663060496,Carrera 11 con Avenida del Río,11.231725,-74.204784,estimated
@@ -60,7 +64,6 @@ TPC-n1665714777,Calle 22 con Carrera 12 - Ara,11.238711,-74.204653,moovit
 TPC-n1665714789,Calle 22 con Carrera 12 - Ara,11.238784,-74.204643,moovit
 TPC-n1665714791,Carrera 12 con Avenida del Ferrocarril,11.237094,-74.204938,moovit
 TPC-n1669880923,Centro - Centro Comercial La 22,11.239852,-74.209055,osm
-TPC-n1675222450,Calle 7 con Carrera 5,11.250392,-74.209734,estimated
 TPC-n1752898067,Subestacion de Policia Taganga,11.266117,-74.189949,osm
 TPC-n1815493349,Calle 22 con Carrera 15 - Alcázares Plaza,11.237839,-74.20065,moovit
 TPC-n1815493385,Carrera 13A con Avenida del Libertador,11.243737,-74.20149,moovit
@@ -79,15 +82,9 @@ TPC-n2149088560,Troncal del Caribe - Iglesia de Cristo Rey,11.129038,-74.226115,
 TPC-n2149088578,Calle 137 con Troncal del Caribe,11.136261,-74.225056,estimated
 TPC-n2149088579,Calle 135 con Troncal del Caribe,11.137738,-74.224811,moovit
 TPC-n2434588389,Troncal del Caribe,11.105465,-74.220779,estimated
-TPC-n2540467239,Calle 11 con Carrera 16C,11.245812,-74.196675,estimated
 TPC-n2542451531,Calle 6 con Carrera 16,11.250332,-74.198776,estimated
 TPC-n2544259721,Calle 27 con Avenida del Ferrocarril - Escuela Mixta Bavaria Boston,11.234235,-74.202635,moovit
-TPC-n2545515312,Calle 11D con Carrera 24B,11.242574,-74.185973,estimated
-TPC-n2546131834,Calle 1B con Carrera 31A,11.247168,-74.180033,estimated
-TPC-n2546271185,Calle 10C con Calle 9,11.244566,-74.180682,estimated
-TPC-n2553163648,Calle 11 con Carrera 19A,11.245235,-74.193237,estimated
 TPC-n2555395082,Calle 1B,11.255332,-74.201157,osm
-TPC-n2557938698,Calle 9I con Carrera 55,11.245298,-74.168784,estimated
 TPC-n2637756236,Troncal del Caribe,11.151926,-74.222037,estimated
 TPC-n2637756240,Troncal del Caribe - Sanha Plus,11.157414,-74.223172,estimated
 TPC-n2637756242,Troncal del Caribe - Sanha Plus,11.159039,-74.223686,moovit
@@ -98,27 +95,26 @@ TPC-n2715965566,Calle 47 con Calle 48,11.218232,-74.210863,estimated
 TPC-n2717283629,Calle 30 - Centro Educativo Salem,11.222216,-74.199189,moovit
 TPC-n2717838707,Calle 37 con Carrera 19,11.218201,-74.19768,estimated
 TPC-n2725336511,Calle 28B con Carrera 11,11.233103,-74.205338,estimated
-TPC-n2726138990,Calle 29J1 con Carrera 18C,11.223189,-74.196591,estimated
-TPC-n2726139035,Calle 29J2 con Carrera 18B,11.222901,-74.197118,estimated
 TPC-n2727064505,Calle 29J2 con Carrera 19B,11.222881,-74.195178,estimated
+TPC-n2727064509,Calle 29J2 con Carrera 18D,11.222893,-74.196175,estimated
 TPC-n2727064519,Calle 29I4 con Carrera 18D,11.224125,-74.195832,estimated
-TPC-n2727223667,Calle 29J,11.223356,-74.194356,estimated
-TPC-n2727272826,Calle 29M1 con Carrera 18,11.221707,-74.198413,estimated
 TPC-n2727272842,Calle 30 con Carrera 20,11.2197,-74.194399,estimated
 TPC-n2729037488,Calle 29 con Carrera 56,11.226433,-74.16645,moovit
 TPC-n2729037508,Carrera 51 con Troncal del Caribe,11.2232,-74.170088,estimated
 TPC-n2742438553,Calle 29L con Calle 29L1,11.221153,-74.18833,estimated
 TPC-n2743483195,Calle 29D con Carrera 19,11.229541,-74.19523,estimated
 TPC-n2743736145,Calle 29F con Carrera 19,11.228345,-74.195418,estimated
+TPC-n2746565778,Carrera 31 con Carrera 33,11.216829,-74.181859,estimated
+TPC-n2746565780,Carrera 31 con Carrera 33,11.216543,-74.181848,estimated
+TPC-n2746565782,Carrera 29 con Carrera 31,11.215404,-74.182785,estimated
 TPC-n2746565788,Carrera 31 - Hotel Shaloom Inn,11.215043,-74.18263,estimated
 TPC-n2747670743,Calle 41 con Carrera 31,11.216636,-74.182828,estimated
 TPC-n2747670753,Calle 39 con Carrera 28,11.217279,-74.184183,estimated
-TPC-n2747670775,Calle 34 con Carrera 28,11.218493,-74.184115,estimated
 TPC-n2747729641,Carrera 27 con Troncal del Caribe,11.219587,-74.184718,estimated
 TPC-n2747852794,Calle 45 con Carrera 26 - Parque de Santa Cruz,11.210386,-74.186043,estimated
 TPC-n2748620927,Calle 41 con Carrera 26,11.216612,-74.186166,estimated
-TPC-n2748620933,Calle 41 con Carrera 26B,11.216516,-74.185419,estimated
-TPC-n2748709810,Calle 46 con Carrera 22,11.212079,-74.187294,estimated
+TPC-n2748620935,Calle 43 con Carrera 26B,11.215776,-74.185415,estimated
+TPC-n2748709835,Calle 41 con Carrera 26C,11.216529,-74.185186,estimated
 TPC-n2750514326,Carrera 82 con Troncal del Caribe,11.229812,-74.145707,moovit
 TPC-n2750676453,Carrera 87 con Troncal del Caribe,11.229024,-74.147028,estimated
 TPC-n2757208514,Calle 13A con Calle 16 - Colegio Liceo San Lucas,11.241472,-74.17612,moovit
@@ -137,6 +133,7 @@ TPC-n2795078409,Troncal del Caribe - Centro Educativo Distrital Teyuna,11.180938
 TPC-n2795078411,Cruce Alcatraces con Troncal del Caribe,11.182916,-74.224703,estimated
 TPC-n2809180688,Calle 13,11.190131,-74.217628,moovit
 TPC-n2928650408,Calle 29 - Parque Lineal de Los Trupillos,11.228574,-74.172269,osm
+TPC-n3048278146,Calle 40B - Colegio Bilingue Los Pinos,11.213373,-74.176541,estimated
 TPC-n3053062562,Avenida del Ferrocarril,11.229261,-74.19859,estimated
 TPC-n309021875,Aeropuerto Simón Bolívar,11.118794,-74.23242,osm
 TPC-n309022185,Troncal del Caribe,11.17443,-74.23061,estimated
@@ -153,7 +150,7 @@ TPC-n309023799,Vía a Gaira,11.21018,-74.220271,estimated
 TPC-n309023805,Vía a Gaira,11.212776,-74.217983,estimated
 TPC-n309023847,Calle 32 con Carrera 4,11.231561,-74.213853,estimated
 TPC-n309023849,Carrera 4 con Avenida del Río,11.234549,-74.213192,moovit
-TPC-n3121271551,Calle 44B con Carrera 24,11.210698,-74.186441,estimated
+TPC-n3121271547,Calle 46 con Carrera 24,11.209647,-74.186373,estimated
 TPC-n3121271565,Calle 45 con Carrera 26 - Jardín Infantil Reino del Saber,11.212532,-74.18617,estimated
 TPC-n3121271574,Centro Educativo Fenix,11.213283,-74.17834,estimated
 TPC-n3121271952,Calle 30 con Carrera 18B,11.221137,-74.197751,estimated
@@ -166,6 +163,7 @@ TPC-n3121272356,Calle 22 con Carrera 7A,11.239499,-74.207578,osm
 TPC-n3121272365,Carrera 20 con Avenida del Libertador - My Forest School,11.241142,-74.191859,moovit
 TPC-n3121272367,Calle 13A con Calle 16 - Colegio Liceo San Lucas,11.241433,-74.176067,moovit
 TPC-n3121272375,Calle 12 con Carrera 19,11.242169,-74.193976,estimated
+TPC-n3121272396,Calle 9 con Carrera 19,11.247099,-74.193572,estimated
 TPC-n3121276055,Calle 9 con Carrera 51 - Institución Educativa Distrital Nicolás Buenaventura,11.248066,-74.170917,moovit
 TPC-n3207179199,Calle 29H3 con Carrera 21 E,11.22604,-74.189387,estimated
 TPC-n3207179220,Calle 29H3 con Carrera 22A,11.226297,-74.188623,estimated
@@ -224,12 +222,12 @@ TPC-n3546596927,Mamatoco - Escuela Normal Superior San Pedro Alejandrino,11.2283
 TPC-n3546596936,Mamatoco - Escuela Normal Superior San Pedro Alejandrino,11.228581,-74.174454,osm
 TPC-n3547300531,Troncal del Caribe - Nueva Colombia,11.224116,-74.157864,moovit
 TPC-n3605488566,Troncal del Caribe con Rotonda José Benito Barrios - Parque del Agua,11.221573,-74.175817,estimated
-TPC-n3610470006,Avenida del Ferrocarril - Jumbo,11.23076,-74.199677,estimated
 TPC-n3699750768,Calle 147,11.129357,-74.225988,moovit
 TPC-n3699750772,Troncal del Caribe - Iglesia de Cristo Rey,11.129768,-74.226235,moovit
 TPC-n3699750793,Troncal del Caribe - Institución Educativa Distrital Jesus Espeleta Fajardo,11.146358,-74.221766,moovit
 TPC-n3699750859,Carrera 7 con Avenida del Río,11.231758,-74.207037,estimated
 TPC-n372625408,Calle 6 con Carrera 11,11.250886,-74.203772,osm
+TPC-n372625824,Calle 8 con Carrera 5,11.249368,-74.209861,estimated
 TPC-n372625827,Calle 8 con Carrera 11,11.248659,-74.204113,osm
 TPC-n372626418,Calle 5 con Carrera 11,11.251663,-74.203717,osm
 TPC-n372626419,Calle 5 con Carrera 16,11.251433,-74.19878,estimated
@@ -250,6 +248,7 @@ TPC-n4221814472,Troncal del Caribe - Centro Educativo Distrital Teyuna,11.178148
 TPC-n4221815111,Troncal del Caribe,11.197121,-74.203101,estimated
 TPC-n4221815138,Troncal del Caribe,11.203174,-74.19739,estimated
 TPC-n4221815164,Rapimercar,11.220656,-74.180807,osm
+TPC-n430717988,Calle 6 con Carrera 6,11.251391,-74.208241,estimated
 TPC-n444484231,Carrera 19 - Colegio Cristiano Superior del Caribe,11.234713,-74.194977,moovit
 TPC-n444484421,Calle 22 con Carrera 18,11.236826,-74.196669,moovit
 TPC-n444486922,Avenida del Libertador,11.225705,-74.174542,estimated
@@ -260,10 +259,11 @@ TPC-n444778112,Calle 18 con Carrera 5,11.24264,-74.210675,osm
 TPC-n444778115,Calle 15 con Carrera 5,11.244047,-74.210456,osm
 TPC-n444778117,Calle 11 con Carrera 5,11.24621,-74.210154,moovit
 TPC-n444778210,Calle 21 con Carrera 5,11.240982,-74.210931,osm
+TPC-n444780857,Calle 7 con Calle 7B,11.249361,-74.198772,estimated
 TPC-n444780977,Calle 7 con Carrera 19 - Liceo del Norte,11.249875,-74.193436,estimated
 TPC-n4467139106,Calle 11 con Carrera 9,11.245838,-74.20632,osm
 TPC-n4638897085,Troncal del Caribe,11.104372,-74.220315,estimated
-TPC-n468937067,Calle 6 con Carrera 15A,11.250394,-74.199384,estimated
+TPC-n468940424,Calle 6 con Carrera 14,11.250515,-74.200751,estimated
 TPC-n476503249,Calle 10 - Colegio Espiritu Santo,11.246327,-74.200992,estimated
 TPC-n476504039,Calle 17B con Carrera 12,11.241461,-74.204177,moovit
 TPC-n476505835,Avenida del Río - Ocean Mall,11.232668,-74.198636,moovit
@@ -274,7 +274,6 @@ TPC-n484581008,Calle 23 con Carrera 32B,11.235002,-74.177108,estimated
 TPC-n4935383073,Troncal del Caribe con Rotonda Mamatoco - Iglesia de Dios Ministerial de Jesucristo Internacional,11.224281,-74.164719,estimated
 TPC-n4935383336,Vía Alterna al Puerto de Santa Marta,11.223212,-74.160657,estimated
 TPC-n4935383346,Calle 39,11.221119,-74.159678,moovit
-TPC-n4951330563,Avenida del Ferrocarril,11.228359,-74.197726,estimated
 TPC-n496745137,Calle 19 con Carrera 2,11.195024,-74.227698,estimated
 TPC-n496745179,Calle 7A con Carrera 4,11.205384,-74.225093,estimated
 TPC-n497483658,Carrera 10 con Troncal del Caribe,11.187617,-74.217649,estimated
@@ -291,13 +290,15 @@ TPC-n5124636484,Calle 32 con Carrera 22 - Jardín Infantil José Marti,11.21864,
 TPC-n5308416255,Calle 31 con Rotonda de La Lucha - Institución Nueva Enseñanza,11.218662,-74.18963,estimated
 TPC-n5308416274,Avenida del Ferrocarril con Rotonda de La Lucha,11.218682,-74.19063,estimated
 TPC-n5308416313,Troncal del Caribe - Parque del Agua,11.222391,-74.17366,estimated
-TPC-n540210584,Calle 11 con Carrera 16A1,11.245738,-74.19786,estimated
+TPC-n540210961,Calle 11 con Carrera 17,11.245834,-74.19552,estimated
 TPC-n540211071,Calle 7 con Carrera 16C,11.249405,-74.197007,estimated
+TPC-n540211393,Calle 6 con Calle 7,11.249873,-74.194646,estimated
 TPC-n540211490,Calle 7 con Carrera 21,11.249635,-74.191871,estimated
 TPC-n540212049,Calle 11 con Carrera 20D,11.244504,-74.190688,estimated
 TPC-n5495054528,Carrera 66A - Ciudad Equidad,11.203385,-74.165732,estimated
 TPC-n5531092664,Vía a Gaira,11.213651,-74.216169,estimated
 TPC-n5536748705,Cruce Alcatraces,11.184034,-74.225515,estimated
+TPC-n5559086991,Calle 9F1 con Calle 9F2,11.247759,-74.16612,estimated
 TPC-n5559193620,Calle 22 con Carrera 22,11.235896,-74.188758,estimated
 TPC-n5574554966,Carrera 66A - Institución Educativa IED Pedagogico del Caribe Sede Ciudad Equidad,11.202063,-74.164708,estimated
 TPC-n5574555011,Institución Educativa IED Pedagogico del Caribe Sede Ciudad Equidad,11.200256,-74.16384,moovit
@@ -305,7 +306,6 @@ TPC-n5580982437,Troncal del Caribe - Universidad Sergio Arboleda,11.221404,-74.1
 TPC-n5592740248,Calle 29L5,11.219392,-74.189864,estimated
 TPC-n5613969750,Troncal del Caribe,11.200827,-74.200793,moovit
 TPC-n5617021711,Troncal del Caribe - Motel el Paraiso,11.208948,-74.192292,moovit
-TPC-n5640329138,Avenida del Ferrocarril - Institución Primero de Mayo,11.220611,-74.191646,estimated
 TPC-n5653541108,Carrera 11 - CAI,11.2544,-74.203584,osm
 TPC-n580826053,Calle 11A con Carrera 24,11.243721,-74.186891,estimated
 TPC-n580827542,Calle 22 con Carrera 19D,11.23612,-74.192783,estimated
@@ -315,15 +315,20 @@ TPC-n583472085,Calle 38 con Carrera 13,11.221379,-74.206941,estimated
 TPC-n583472125,Calle 34B con Carrera 16,11.222446,-74.201685,estimated
 TPC-n583532840,Calle 30 con Carrera 13E - Institución Samario del Sur,11.224407,-74.201887,moovit
 TPC-n583532847,Calle 34C con Carrera 13B,11.223372,-74.204809,estimated
+TPC-n583533597,Avenida del Ferrocarril - Jumbo,11.23062,-74.199563,estimated
 TPC-n583533732,Carrera 13C con Carrera 14,11.232283,-74.202384,estimated
+TPC-n583537244,Carrera 18B 15 con Avenida del Ferrocarril,11.227652,-74.197177,estimated
 TPC-n5864275350,Calle 46A,11.208306,-74.187759,estimated
 TPC-n586625954,Carrera 31 con Troncal del Caribe,11.220007,-74.182791,estimated
+TPC-n586626315,Calle 43 con Carrera 31,11.214103,-74.182763,estimated
 TPC-n586626958,Calle 40B con Carrera 33,11.21378,-74.181735,estimated
 TPC-n586629509,Calle 32 con Carrera 31,11.219677,-74.182885,estimated
-TPC-n586635728,Calle 43 con Carrera 27 - IED El Parque,11.21551,-74.184865,estimated
+TPC-n586631336,Calle 43 con Carrera 21F,11.214016,-74.18827,estimated
 TPC-n586639096,Calle 43 con Carrera 21C,11.213784,-74.189283,estimated
 TPC-n586640759,Calle 47 con Carrera 26,11.208684,-74.185955,estimated
+TPC-n586648341,Carrera 23 con Carrera 26B,11.213895,-74.185539,estimated
 TPC-n586648351,Carrera 23 con Carrera 26,11.213492,-74.186226,estimated
+TPC-n586649203,Calle 44 con Carrera 21C,11.211378,-74.188236,estimated
 TPC-n5952444206,Troncal del Caribe,11.160844,-74.224619,estimated
 TPC-n595922507,Calle 7A con Vía a Gaira,11.205415,-74.223917,estimated
 TPC-n5973404157,Calle 16 - Colegio Integral Sistematizado Arco Iris,11.239722,-74.177593,moovit
@@ -349,10 +354,9 @@ TPC-n6457260599,Carrera 17 con Troncal del Caribe,11.189666,-74.214139,moovit
 TPC-n6457260618,Troncal del Caribe,11.194079,-74.205215,moovit
 TPC-n6457260620,Troncal del Caribe,11.194363,-74.205193,moovit
 TPC-n655158719,Carrera 11 - Instituto Laura Vicuña,11.24728,-74.204387,osm
-TPC-n655158732,Calle 11B con Carrera 16,11.244677,-74.198755,estimated
 TPC-n655158772,Calle 9 con Carrera 16,11.24736,-74.198765,estimated
 TPC-n655158852,Calle 10 con Carrera 19,11.245917,-74.19357,estimated
-TPC-n655158972,Calle 11 con Carrera 21,11.244516,-74.189648,estimated
+TPC-n655159394,Calle 9A con Carrera 19A1,11.246761,-74.192954,estimated
 TPC-n6592092647,Troncal del Caribe,11.153878,-74.22248,moovit
 TPC-n659727208,Avenida del Libertador con Manzana A,11.225485,-74.174747,estimated
 TPC-n659728075,Rapimercar,11.220469,-74.180691,osm
@@ -375,6 +379,7 @@ TPC-n7630216794,Carrera 5 con Avenida del Río,11.233805,-74.21004,moovit
 TPC-n7632663666,Calle 29H3 con Carrera 21A1,11.223336,-74.192739,estimated
 TPC-n7632663674,Calle 29H3 con Carrera 21C3,11.224777,-74.19101,estimated
 TPC-n7632968042,Calle 29K3 con Carrera 22,11.222147,-74.187715,estimated
+TPC-n7632968044,Calle 29I1 con Carrera 22 - El piñón 1,11.22543,-74.188338,estimated
 TPC-n7633238028,Avenida del Ferrocarril - Olímpica,11.245664,-74.207759,moovit
 TPC-n7633249706,Calle 19 con Avenida del Ferrocarril,11.241513,-74.206634,moovit
 TPC-n7633395593,Carrera 11 - Colegio Mixta 20 de Julio,11.249544,-74.20386,osm
@@ -390,9 +395,9 @@ TPC-n7647113432,Calle 43 con Carrera 39,11.214699,-74.172496,estimated
 TPC-n7647126912,Calle 30 con Troncal del Caribe,11.221115,-74.179486,estimated
 TPC-n7647126914,Troncal del Caribe,11.221644,-74.176967,estimated
 TPC-n7647168095,Despacho El Líbano,11.213002,-74.174921,estimated
-TPC-n7647168127,Calle 40B,11.213429,-74.175804,estimated
+TPC-n7647168127,Calle 40B - Colegio Bilingue Los Pinos,11.213429,-74.175804,estimated
 TPC-n7647236016,Despacho El Líbano,11.213187,-74.174033,estimated
-TPC-n7647290987,Calle 43 con Carrera 27 - IED El Parque,11.215421,-74.18477,estimated
+TPC-n7647290987,Calle 43 con Carrera 27,11.215421,-74.18477,estimated
 TPC-n7647659194,Troncal del Caribe,11.206391,-74.194867,estimated
 TPC-n7650280978,Troncal del Caribe - Cristianos GNG,11.190966,-74.211579,estimated
 TPC-n7650657875,Troncal del Caribe,11.11383,-74.223786,estimated
@@ -405,22 +410,22 @@ TPC-n8506262263,Carrera 66A - Ciudad Equidad,11.205283,-74.166159,moovit
 TPC-n8509965994,Calle 31 con Rotonda de La Lucha - Institución Nueva Enseñanza,11.21831,-74.189739,estimated
 TPC-n8648713687,Troncal del Caribe,11.192574,-74.208433,estimated
 TPC-n8831564310,Troncal del Caribe - Universidad Cooperativa de Colombia,11.222836,-74.171545,estimated
-TPC-n894510739,Calle 9B con Carrera 19,11.246364,-74.193617,estimated
-TPC-n894511337,Calle 11 con Carrera 18B,11.245504,-74.194141,estimated
+TPC-n894510845,Calle 7 con Carrera 16A,11.24945,-74.19813,estimated
 TPC-n894628987,Carrera 23 con Avenida del Libertador,11.241096,-74.187818,moovit
 TPC-n894630821,Carrera 20 con Avenida del Libertador - My Forest School,11.241226,-74.191873,moovit
 TPC-n894631037,Calle 9 con Carrera 25A,11.244465,-74.184176,estimated
-TPC-n894631910,Calle 11D con Carrera 19,11.242985,-74.194002,estimated
 TPC-n901405951,Calle 22 con Carrera 15 - Alcázares Plaza,11.237763,-74.200664,moovit
 TPC-n901406532,Calle 25 con Carrera 19,11.234705,-74.194906,moovit
 TPC-n901879553,Calle 29 G con Avenida del Ferrocarril,11.223635,-74.19392,estimated
-TPC-n901880262,Carrera 18D con Carrera 19,11.224721,-74.19597,estimated
 TPC-n901881065,Avenida del Río - Colegio El Mundo del Saber,11.228824,-74.189729,moovit
-TPC-n901884965,Carrera 19A 3 con Avenida del Ferrocarril,11.225589,-74.195491,estimated
+TPC-n901883446,Calle 29 E con Avenida del Ferrocarril,11.225336,-74.19529,estimated
 TPC-n901887721,Calle 29I5 con Carrera 22,11.224213,-74.188263,estimated
+TPC-n901889000,Calle 29I2 con Carrera 18,11.22474,-74.198059,estimated
 TPC-n903655036,Calle 45A con Calle 46,11.209719,-74.188648,estimated
+TPC-n903655083,Calle 44B con Carrera 26B,11.210779,-74.185376,estimated
 TPC-n903655096,Calle 44B con Calle 46#2,11.210683,-74.189002,estimated
-TPC-n903655178,Calle 45 con Carrera 21C,11.212464,-74.188319,estimated
+TPC-n903655261,Carrera 21G con Carrera 23,11.211468,-74.18776,estimated
+TPC-n903655494,Calle 46 con Carrera 26B,11.2122,-74.185444,estimated
 TPC-n903655496,Calle 40D con Carrera 27,11.214693,-74.184818,estimated
 TPC-n903656484,Carrera 21E,11.219254,-74.187861,estimated
 TPC-n903656503,Calle 33 con Carrera 31,11.219364,-74.182806,estimated
@@ -429,8 +434,8 @@ TPC-n903656585,Despacho Cootransmag,11.220303,-74.18813,estimated
 TPC-n903656614,Calle 29K3 con Avenida del Ferrocarril,11.221142,-74.191935,estimated
 TPC-n903656624,Calle 38 con Carrera 26B,11.217582,-74.185598,estimated
 TPC-n903656677,Carrera 26,11.219179,-74.18639,estimated
-TPC-n903656704,Calle 29K3 con Carrera 22,11.222112,-74.187868,estimated
 TPC-n903656836,Calle 29M con Carrera 21C,11.219485,-74.188591,estimated
+TPC-n903656850,Calle 29K4 con Carrera 22,11.221821,-74.187798,estimated
 TPC-n905922606,Calle 10 con Carrera 11,11.191446,-74.219524,estimated
 TPC-n910941580,Calle 42 con Carrera 12B,11.219819,-74.208809,estimated
 TPC-n913705673,Calle 30 - Institución Cira Quiroz de Ayala,11.230063,-74.206814,moovit
@@ -439,7 +444,6 @@ TPC-n913706919,Calle 30 con Carrera 12 - Institución Las Americas,11.227689,-74
 TPC-n914552152,Calle 23 con Carrera 5 - Centro Comercial Las Olas,11.23928,-74.211041,osm
 TPC-n915670799,Calle 27 con Carrera 4,11.235737,-74.213077,osm
 TPC-n915670806,Calle 24 con Carrera 4,11.238612,-74.212394,moovit
-TPC-n919590038,Calle 6 con Carrera 7,11.251314,-74.20743,estimated
 TPC-n920397818,Calle 14 con Carrera 10,11.189391,-74.218274,estimated
 TPC-n9207982352,Calle 11B con Carrera 4,11.200354,-74.226043,estimated
 TPC-n9207982365,Calle 6 - Hotel Guara Mar,11.192666,-74.225753,moovit
@@ -466,8 +470,7 @@ TPC-n9258924900,Calle 5,11.233704,-74.112955,moovit
 TPC-n9273681467,Calle 33 con Carrera 70,11.223293,-74.155495,estimated
 TPC-n9273681515,Troncal del Caribe - Iglesia de Dios Ministerial de Jesucristo Internacional,11.224107,-74.162508,estimated
 TPC-n9273702423,Troncal del Caribe - Iglesia Monte de Sanidad,11.123218,-74.225285,moovit
-TPC-n9274051128,Calle 32 con Carrera 33,11.219885,-74.181977,estimated
-TPC-n9274051189,Calle 34 con Carrera 34,11.218472,-74.180599,estimated
+TPC-n9274051153,Calle 33 con Carrera 33,11.219512,-74.181987,estimated
 TPC-n9274292701,Avenida del Río - Iglesia de la Medalla Milagrosa,11.232053,-74.192948,moovit
 TPC-n9274421125,Calle 27E con Calle 27F,11.233378,-74.147395,moovit
 TPC-n9274424452,Avenida del Libertador - Instituto Magdalena,11.241465,-74.195964,moovit
@@ -484,14 +487,12 @@ TPC-n9276822472,Carrera 11 - Institución La Virgen de Fatima,11.246056,-74.2045
 TPC-n9276822473,Miraflores,11.246446,-74.204563,osm
 TPC-n9276822477,Carrera 11 con Avenida del Libertador,11.24376,-74.204847,estimated
 TPC-n9276906714,Avenida del Ferrocarril,11.229617,-74.198748,estimated
-TPC-n9276978266,Carrera 42 - Ciudadela Educativa Cooedumag,11.216506,-74.178394,estimated
 TPC-n9276984732,Calle 40 con Carrera 31,11.21698,-74.182724,estimated
-TPC-n9277036926,Carrera 19F,11.220734,-74.193422,estimated
 TPC-n9277036932,Despacho Cootransmag,11.21978,-74.187845,estimated
+TPC-n9277036935,Despacho Cootransmag,11.220203,-74.187796,terminal
 TPC-n9277441921,Carrera 38,11.216254,-74.173225,estimated
 TPC-n9277564040,Carrera 11 con Carrera 12,11.229909,-74.204889,estimated
 TPC-n9277572142,Avenida del Ferrocarril - Rapimercar,11.244569,-74.207318,osm
-TPC-n9277689776,Calle 29I con Carrera 18,11.225334,-74.198035,estimated
 TPC-n9277689782,Calle 32 con Carrera 26,11.218871,-74.186417,estimated
 TPC-n9279635689,Calle 20 con Avenida del Ferrocarril,11.240801,-74.206564,moovit
 TPC-n9279635691,Avenida del Ferrocarril - Olímpica,11.24548,-74.207757,moovit
@@ -502,15 +503,14 @@ TPC-n9280054699,Carrera 5 con Avenida del Ferrocarril,11.247068,-74.2101,estimat
 TPC-n9280098784,Calle 40B con Carrera 34,11.213232,-74.18027,estimated
 TPC-n9280098786,Centro Educativo Fenix,11.213342,-74.178345,estimated
 TPC-n9280107803,Troncal del Caribe - Sanha Plus,11.155464,-74.2231,estimated
-TPC-n9280146554,Calle 43 con Carrera 21G,11.214322,-74.187832,estimated
 TPC-n9280301402,Rapimercar,11.212923,-74.182626,estimated
 TPC-n9280395633,Avenida del Libertador - Iglesia Cristiana Peniel,11.240969,-74.183782,osm
 TPC-n9282039371,Troncal del Caribe,11.200767,-74.200528,moovit
 TPC-n9282039375,Troncal del Caribe - Motel el Paraiso,11.209155,-74.19248,moovit
 TPC-n9282582800,Carrera 20 con Rotonda Curinca,11.214123,-74.190547,estimated
 TPC-n9293003428,Carrera 19 - Clínica Bahía,11.232301,-74.195037,moovit
-TPC-n9293134266,Calle 29I con Carrera 22,11.225774,-74.18848,estimated
 TPC-n931736726,Troncal del Caribe - Iglesia Monte de Sanidad,11.120976,-74.224877,estimated
+TPC-n9317781746,Calle 29K con Carrera 18B,11.222604,-74.197127,estimated
 TPC-n931828918,Calle 10C,11.242295,-74.173171,estimated
 TPC-n931831788,Chimila,11.247981,-74.168661,estimated
 TPC-n931831870,Carrera 53 - Institución Educativa Ondas del Caribe,11.242693,-74.168915,estimated
@@ -518,8 +518,9 @@ TPC-n931831961,Calle 11F con Calle 16,11.242008,-74.175702,estimated
 TPC-n931832024,Calle 10 con Carrera 35,11.244271,-74.174559,moovit
 TPC-n931832378,Calle 13A con Carrera 33,11.241176,-74.178458,estimated
 TPC-n931833101,Calle 9 con Carrera 51 - Institución Educativa Distrital Nicolás Buenaventura,11.2481,-74.170823,moovit
+TPC-n931834960,Calle 9K con Carrera 58,11.244483,-74.166589,estimated
+TPC-n931835198,Calle 9 con Carrera 30A,11.244618,-74.180542,estimated
 TPC-n931837763,Calle 11B - Centro Educativo Primavera,11.241147,-74.173001,estimated
-TPC-n931838354,Calle 9F con Carrera 54,11.246821,-74.169766,estimated
 TPC-n931840026,Calle 10C con Carrera 53,11.241693,-74.168716,estimated
 TPC-n931841673,Calle 9G con Carrera 53,11.245703,-74.16984,estimated
 TPC-n931842510,Calle 9B con Carrera 37,11.24688,-74.173033,estimated

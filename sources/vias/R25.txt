@@ -13,10 +13,8 @@ x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro
 x Avenida del Libertador | Avenida del Ferrocarril
 node 11.23941,-74.17832
-node 11.24212,-74.17602
 lm chimila
 >>> regreso
-node 11.24212,-74.17602
 node 11.23941,-74.17832
 x Avenida del Libertador | Avenida del Ferrocarril
 x Avenida del Ferrocarril | Carrera 1 @centro

@@ -1,9 +1,14 @@
-# 06 Minuto - Bastidas. Street list of the alcaldia, June 2020
+# 06 Minuto - Bastidas. Street list of the alcaldia, June 2020; details from the map of the STU, 2016
 lm desp_cootransmag
 lm rot_lucha
-lm concepcion            # Bodegas Donado
-lm santa_cruz_parque
-lm curinca
+node 11.22012,-74.18211
+node 11.21456,-74.18189
+node 11.21611,-74.18432
+node 11.21595,-74.18559
+node 11.21028,-74.18530
+node 11.21182,-74.18845
+node 11.21404,-74.18857
+node 11.21467,-74.19054
 lm rot_lucha
 x Calle 30 | Carrera 19 @ciudadela
 on Carrera 8 @san_pablo  # Minuto de Dios
@@ -11,11 +16,11 @@ x Calle 22 | Carrera 8 @centro
 x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro
 x Avenida del Ferrocarril | Avenida del Libertador
-lm bastidas
+node 11.23941,-74.17832
 lm chimila
 >>> regreso
 lm galan
-lm diciembre17
+node 11.24641,-74.17841
 lm juan23
 x Calle 11 | Carrera 19 @centro
 x Carrera 19 | Calle 7 @veinte_julio
@@ -26,9 +31,13 @@ x Calle 22 | Carrera 8 @centro
 on Carrera 8 @san_pablo
 x Calle 30 | Carrera 19 @ciudadela
 lm rot_lucha
-lm curinca
-lm santa_cruz_parque
-lm concepcion
+node 11.21467,-74.19054
+node 11.21404,-74.18857
+node 11.21182,-74.18845
+node 11.21028,-74.18530
+node 11.21595,-74.18559
+node 11.21611,-74.18432
+node 11.21456,-74.18189
+node 11.22012,-74.18211
 lm ucc
-lm terminal_transporte
 lm desp_cootransmag

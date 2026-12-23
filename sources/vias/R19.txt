@@ -1,30 +1,39 @@
-# 19 Libano - La U - Almendros. Street list of the alcaldia, June 2020; SETP 2025: Ruta 19 Troncal y Los Almendros
+# 19 Libano - La U - Almendros. Street list of the alcaldia, June 2020; details from the map of the STU, 2016
 lm desp_libano
 lm el_parque
 lm concepcion
 lm terminal_transporte
 todo Villa del Mar
-lm unimag_troncal
-lm ciudadela
+node 11.22018,-74.18782
+node 11.22612,-74.18827
+node 11.22577,-74.18927
+node 11.22312,-74.19299
+node 11.22233,-74.19803
+node 11.22509,-74.19801
 x Avenida del Ferrocarril | Carrera 19 @ciudadela
 x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro
 x Calle 10 | Carrera 6 @centro
 x Carrera 16 | Calle 10 @centro
 x Carrera 19 | Calle 7 @veinte_julio
-x Calle 11 | Carrera 19 @centro
+node 11.24608,-74.19140
+node 11.24442,-74.19150
 lm juan23
-lm diciembre17
+node 11.24641,-74.17841
 lm chimila
 >>> regreso
-lm bastidas
+node 11.23941,-74.17832
 x Avenida del Libertador | Carrera 24
 x Carrera 24 | Calle 22
 x Calle 22 | Carrera 5 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro
 x Avenida del Ferrocarril | Carrera 19 @ciudadela
-lm ciudadela
-lm unimag_troncal
+node 11.22509,-74.19801
+node 11.22233,-74.19803
+node 11.22312,-74.19299
+node 11.22577,-74.18927
+node 11.22612,-74.18827
+node 11.22018,-74.18782
 lm concepcion
 lm el_parque
 lm desp_libano

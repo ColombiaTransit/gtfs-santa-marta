@@ -12,7 +12,7 @@ lm galicia               # entrada Bastidas, giro a la izquierda: Galicia
 lm bastidas
 lm chimila
 >>> regreso: Chimila – 17 de Dic – Juan 23 – Calle 11 – Cra 19 – Calle 7 – Almendros – Obreros – Cra 16 – Calle 6 – 20 de Julio – Pescaito – Cra 5 – Ferrocarril – Cra 1 (playa) – Calle 22 – Cra 5 – Av. del Río – Libertador – Buenavista – Mamatoco – UCC – Terminal – Cañaveral – Unimag – Cootransmag
-lm diciembre17
+node 11.24641,-74.17841
 lm juan23
 x Calle 11 | Carrera 19 @centro
 x Carrera 19 | Calle 7 @veinte_julio

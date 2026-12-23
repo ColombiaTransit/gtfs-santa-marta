@@ -31,7 +31,7 @@ This writes `build/gtfs-santa-marta.zip` from the tables in `data/`. The calenda
 
 ## Next steps
 
-- Compare the other lines with the satellite maps in the album *Mapa de Rutas STU* of 2016, first 21, 19 and 13.
+- Compare the other lines with the satellite maps in the album *Mapa de Rutas STU* of 2016, first 02, 12 and 18.
 - Find out which fourth route Transportes Bastidas runs.
 - Replace the headways of 2016 and the estimated stops with current ones.
 - Check if the SETP has started the new network.
