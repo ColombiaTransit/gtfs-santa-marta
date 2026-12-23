@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/ColombiaTransit/gtfs-santa-marta"
-LINES = {"alcaldia-2019": "municipality, 2019", "stu-2019": "STU, 2019", "alcaldia-2020": "municipality, 2020", "ziruma-2024": "company, 2024",
+LINES = {"stu-2016": "STU, 2016", "alcaldia-2019": "municipality, 2019", "stu-2019": "STU, 2019", "alcaldia-2020": "municipality, 2020", "ziruma-2024": "company, 2024",
          "fiestas-2024": "SETP, 2024", "moovit": "Moovit, before 2024", "estimated": "partly guessed"}
 
 
@@ -28,7 +28,7 @@ def main(directory):
                       for r in routes for k in [known[r["route_id"]]])
     print(f"""GTFS feed for the city buses (TPC) that run today in Santa Marta. Unofficial: made by ColombiaTransit, not by the SETP or the companies.
 
-**A rough feed: the lines follow published street lists, but most stops, all travel times and most headways are estimates. Seven routes are missing.**
+**A rough feed: the lines follow published street lists, but most stops, all travel times and most headways are estimates. Six routes are missing.**
 
 **Download:** {REPO}/releases/latest/download/gtfs-santa-marta.zip
 
@@ -42,8 +42,9 @@ The SETP plans a new network with the numbers SM101 to SM122. In December 2026 n
 
 ## Assumptions
 
-- **Lines:** street lists from 2019 to 2024, joined over the roads of OpenStreetMap. Small detours inside neighbourhoods can be missing. Changes since then may not be known.
+- **Lines:** street lists from 2016 to 2024, joined over the roads of OpenStreetMap. Small detours inside neighbourhoods can be missing. Changes since then may not be known.
 - **Route 07:** no street list was found. The ends and a few streets are known; the rest is like route 02.
+- **Route 22:** a poster of 2016. In 2025 the SETP called it *Santa Rita - Los Almendros*, so it may have changed.
 - **Routes 14, 15 and 17:** lines of a Moovit export from before 2024.
 - **Stops:** {source['moovit']} positions from Moovit, {source['osm']} from OpenStreetMap, {source['estimated'] + source['terminal']} estimated. Buses also stop on request. One stop is used for both directions.
 - **Headways:** routes 06, 07, 15, 20 and 23 have the headway that the SETP gave in February 2024 for the evening of a football match. The other routes have 8 minutes, the middle of those five. In 2022 the companies spoke of 5 to 7 minutes on most routes.
@@ -55,7 +56,7 @@ The SETP plans a new network with the numbers SM101 to SM122. In December 2026 n
 
 ## Missing
 
-- **Routes 08, 09, 10, 21, 22, 24 and 25:** no street list was found.
+- **Routes 08, 09, 10, 21, 24 and 25:** no street list was found.
 - **Route 17:** the part to Altos de Bahía Concha.
 - **Service to the south:** in May 2026 local councillors reported that buses by Calle 39 and El Pando [no longer came](https://hoydiariodelmagdalena.com.co/1290380/ediles-solicitan-al-setp-retomar-rutas-hacia-el-sur/). Route 13 still enters El Pando in this feed.
 
@@ -69,7 +70,7 @@ Corrections are welcome as an [issue]({REPO}/issues), in Spanish or English. [PR
 
 Contains data © OpenStreetMap contributors, available under the [ODbL](https://www.openstreetmap.org/copyright). No licence for reuse was found for the Moovit data.
 
-> **En español:** feed no oficial de los buses urbanos actuales, no de las rutas nuevas SM101 a SM122, que todavía no operan. Los recorridos son aproximados. La mayoría de los paraderos y frecuencias y todas las horas de paso son estimados. Faltan las rutas 08, 09, 10, 21, 22, 24 y 25.""")
+> **En español:** feed no oficial de los buses urbanos actuales, no de las rutas nuevas SM101 a SM122, que todavía no operan. Los recorridos son aproximados. La mayoría de los paraderos y frecuencias y todas las horas de paso son estimados. Faltan las rutas 08, 09, 10, 21, 24 y 25.""")
 
 
 if __name__ == "__main__":

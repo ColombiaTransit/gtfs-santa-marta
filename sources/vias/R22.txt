@@ -1,0 +1,28 @@
+# 22 San Jorge - Carrera 19 - La U - Ciudad Equidad. Street list and map of the STU, September 2016
+lm desp_san_jorge
+x Calle 3 | Carrera 16 @veinte_julio
+x Calle 7 | Carrera 16 @veinte_julio
+x Calle 7 | Carrera 19 @veinte_julio
+x Carrera 19 | Avenida del Ferrocarril
+pt 11.2247,-74.1976      # Ciudadela 29 de Julio
+pt 11.2225,-74.1973
+pt 11.2225,-74.1937
+pt 11.2260,-74.1882      # Unimagdalena
+lm rot_lucha             # Cootransmag, El Trebol
+lm rot_mamatoco
+lm ciudad_equidad        # by Cisne
+>>> regreso
+lm rot_mamatoco
+lm ucc
+pt 11.2268,-74.1745      # Portal de las Avenidas, turn at IED Normal San Pedro
+lm rot_piragua
+lm desp_cootransmag
+pt 11.2260,-74.1882
+pt 11.2225,-74.1937
+pt 11.2225,-74.1973
+pt 11.2247,-74.1976
+x Carrera 19 | Avenida del Ferrocarril
+x Calle 7 | Carrera 19 @veinte_julio
+x Calle 7 | Carrera 16 @veinte_julio
+x Calle 3 | Carrera 16 @veinte_julio
+lm desp_san_jorge
