@@ -10,17 +10,16 @@ The 24 routes that run today, as far as known. `research/current_routes.csv` lis
 
 | Value | Source |
 |---|---|
-| stu-2016 | [Poster with street list and map](https://www.facebook.com/STUSantaMarta/photos/comienza-a-operar-nueva-ruta-de-transporte-en-santa-marta-a-partir-del-pr%C3%B3ximo-l/538314529699620/), STU, September 2016. A later [notice](https://www.santamarta.gov.co/sala-prensa/noticias/alcaldia-y-stu-colocan-disposicion-de-los-samarios-buses-para-el-acceso-al) gives the same ends |
 | alcaldia-2019 | [Changes to six routes](https://www.santamarta.gov.co/sala-prensa/noticias/alcaldia-de-santa-marta-ordena-modificacion-en-6-rutas-de-buses-urbanos), municipality |
 | stu-2019 | [New route 13](https://santamartaaldia.co/esta-es-la-nueva-ruta-que-tendran-14-buses-del-stu-en-santa-marta/), STU |
 | alcaldia-2020 | [Routes 01, 02, 20](https://www.santamarta.gov.co/sala-prensa/noticias/alcaldesa-exige-empresas-de-transporte-publico-colectivo-que-cumplan-con-sus) and [06, 11, 19, 23](https://www.santamarta.gov.co/sala-prensa/noticias/rehabilitadas-otras-cuatro-rutas-de-transporte-publico-colectivo-en-santa-marta), municipality |
 | ziruma-2024 | [Longer routes 12 and 18](https://santamartaaldia.co/amplian-dos-rutas-buses-de-servicio-publico-en-santa-marta/), Consorcio Ziruma |
 | fiestas-2024 | [Longer hours during the Fiestas del Mar](https://santamartaaldia.co/ampliado-horario-para-5-rutas-de-buses-en-fiestas-del-mar/), SETP |
-| stu-2016-12 | Cards *Conoce nuestras rutas* of the STU with the streets, [December 2016](https://x.com/STU_SantaMarta/status/811256627449970693) (album on Facebook). For 08, 09, 10, 21, 24 and 25 also a satellite map with the line |
+| stu-2016-12 | Cards *Conoce nuestras rutas* of the STU with the streets, [December 2016](https://x.com/STU_SantaMarta/status/811256627449970693) (album on Facebook). For 08, 10, 21, 24 and 25 also a satellite map with the line |
 
-`headway_source` *setp-2024* is a [notice of February 2024](https://www.opinioncaribe.com/2024/02/12/garantizan-movilidad-para-aficionados-al-partido-union-magdalena-vs-llaneros-f-c/) for a football match. *stu-2016* comes from `research/stu_cards_2016.csv`: the headway on the card, or the time of a round trip divided by the number of vehicles in 2019 if that is longer. *estimated* is 8 minutes, the middle of the published values.
+`headway_source` *setp-2024* is a [notice of February 2024](https://www.opinioncaribe.com/2024/02/12/garantizan-movilidad-para-aficionados-al-partido-union-magdalena-vs-llaneros-f-c/) for a football match. *stu-2016* comes from the cards of the STU, in `research/stu_cards_2016.csv`: the headway on the card, or the time of a round trip divided by the number of vehicles in 2019 if that is longer.
 
-`agency_id`: the SETP says that Transportes Bastidas runs four routes. Only 16 and 09 are known by number: 09 leaves from its depot. The other routes are shown under Consorcio Ziruma, so two of them can have the wrong company.
+`agency_id`: the SETP says that Transportes Bastidas runs four routes. The SETP names 16, and on the cards 09 and 13 leave from its depot. The fourth is not known, so one route can be under the wrong company. Route 05 also left from this depot, but it is not in the list of 2022 and not in this feed.
 
 ## shapes.csv, patterns.csv, stops.csv
 
@@ -33,9 +32,9 @@ Repeat with `python scripts/build_shapes.py && python scripts/build_stops.py && 
 
 `source` in `stops.csv`: *osm*, *moovit* (`sources/moovit_stops.csv`, positions only), *terminal* or *estimated*. Stops lie on the middle of the road. The same stop is used in both directions.
 
-Travel time depends on the type of road (15 to 30 km/h) plus 15 seconds per stop. For ten routes it is then scaled to the time of a round trip on the card of the STU, which can include a break at the end. The other routes get the average difference, 5% longer.
+Travel time depends on the type of road (15 to 30 km/h) plus 15 seconds per stop. It is then scaled to the time of a round trip on the card of the STU. That time can include a break at the end.
 
-**Check:** the lines of these ten routes are at most 15% shorter or 3% longer than the length on the card. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
+**Check:** the length of a round trip is within 14% of the card for 23 routes, and within 5% for 13 of them. Route 20 is 19% shorter and route 01 12%: detours inside Cisne and Ciudad Equidad are probably missing. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
 
 ## Rights
 

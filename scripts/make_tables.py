@@ -77,15 +77,13 @@ def main():
             patterns.append(dict(pattern_id=pid, sequence=k + 1, stop_id=sid, run_seconds=round(time[i] + k * DWELL), shape_dist_traveled=round(dist[i], 1)))
     depots = [(r["note"], (float(r["lon"]), float(r["lat"]))) for r in read(ROOT / "sources" / "depots.csv") if r["key"].startswith(("desp_", "end_"))]
     ends = {seq[pid][i][1] for pid in seq for i in (0, -1)}
-    # The cards of the STU give the time of a round trip for some routes. Others get the average difference.
+    # The cards of the STU give the time of a round trip for every route.
     raw = {}
     for p in patterns:
         raw[p["pattern_id"]] = p["run_seconds"]
-    factor = {r: t / (raw[r + "_0"] + raw[r + "_1"]) for r, t in cards.items()}
-    mean = sum(cards.values()) / sum(raw[r + d] for r in cards for d in ("_0", "_1"))
-    print("time factors", {r: round(f, 2) for r, f in factor.items()}, "other routes", round(mean, 2))
+    factor = {r: t / (raw[r + "_0"] + raw[r + "_1"]) for r, t in cards.items() if r + "_0" in raw}
     for p in patterns:
-        p["run_seconds"] = round(p["run_seconds"] * factor.get(p["pattern_id"][:3], mean))
+        p["run_seconds"] = round(p["run_seconds"] * factor[p["pattern_id"][:3]])
     used = {p["stop_id"] for p in patterns}
     out = []
     for sid, s in sorted(stops.items()):

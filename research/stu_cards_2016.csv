@@ -1,11 +1,26 @@
-number,headway_min,round_trip_min,vehicles,round_trip_km
-07,6,170,33,48.1
-08,6,140,28,30.2
-09,10,130,14,32
-10,8,130,25,28.2
-14,7,190,27,64.5
-15,8,200,27,75.1
-17,8,135,26,46.7
-21,5,165,38,43.9
-24,5,130,24,25.7
-25,4,140,37,31.2
+number,headway_min,round_trip_min,vehicles,round_trip_km,depot
+01,6,160,29,41.6,La Rosalía
+02,5,170,75,53.9,Bonda
+03,8,175,28,65.3,Bonda
+04,3,130,45,33.1,Cootransmag
+05,4,130,33,30,Transportes Bastidas
+06,6.5,130,28,35,Cootransmag
+07,6,170,33,48.1,La Rosalía
+08,6,140,28,30.2,San Jorge
+09,10,130,14,32,Transportes Bastidas
+10,8,130,25,28.2,20 de Octubre
+11,8,160,28,60.2,Bonda
+12,7,175,27,65.6,Don Jaca
+13,10,130,17,34.1,Transportes Bastidas
+14,7,190,27,64.5,Don Jaca
+15,8,200,27,75.1,Don Jaca
+16,8,175,26,56.3,La Rosalía
+17,8,135,26,46.7,Cristo Rey
+18,4,135,36,38.9,Cootransmag
+19,4,130,33,30.5,Cootransmag
+20,6,170,26,45.6,La Rosalía
+21,5,165,38,43.9,20 de Octubre
+22,8,130,18,27.4,San Jorge
+23,6,130,22,30.6,Cootransmag
+24,5,130,24,25.7,20 de Octubre
+25,4,140,37,31.2,Cootransmag

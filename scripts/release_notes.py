@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/ColombiaTransit/gtfs-santa-marta"
-LINES = {"stu-2016": "STU, 2016", "alcaldia-2019": "municipality, 2019", "stu-2019": "STU, 2019", "alcaldia-2020": "municipality, 2020", "ziruma-2024": "company, 2024",
+LINES = {"alcaldia-2019": "municipality, 2019", "stu-2019": "STU, 2019", "alcaldia-2020": "municipality, 2020", "ziruma-2024": "company, 2024",
          "fiestas-2024": "SETP, 2024", "stu-2016-12": "STU, 2016"}
 
 
@@ -24,11 +24,11 @@ def main(directory):
     read = lambda name: list(csv.DictReader((ROOT / "data" / name).open(encoding="utf-8", newline="")))
     source, known = Counter(r["source"] for r in read("stops.csv")), {r["route_id"]: r for r in read("routes.csv")}
     day = lambda d: f"{d[:4]}-{d[4:6]}-{d[6:]}"
-    table = "\n".join(f"| {r['route_short_name']} | {r['route_long_name']} | {LINES[k['line_source']]} | {k['headway_min']}{ {'setp-2024': '', 'stu-2016': ' (2016)'}.get(k['headway_source'], ' (estimate)') } |"
+    table = "\n".join(f"| {r['route_short_name']} | {r['route_long_name']} | {LINES[k['line_source']]} | {k['headway_min']}{' (2024)' if k['headway_source'] == 'setp-2024' else ' (2016)'} |"
                       for r in routes for k in [known[r["route_id"]]])
     print(f"""GTFS feed for the city buses (TPC) that run today in Santa Marta. Unofficial: made by ColombiaTransit, not by the SETP or the companies.
 
-**A rough feed: the lines follow published street lists, but some of these are from 2016. Most stops, all travel times and half of the headways are estimates.**
+**A rough feed: the lines follow published street lists, but some of these are from 2016. Most headways and all travel times are from 2016 too. Most stops are estimates.**
 
 **Download:** {REPO}/releases/latest/download/gtfs-santa-marta.zip
 
@@ -42,15 +42,16 @@ The SETP plans a new network with the numbers SM101 to SM122. In December 2026 n
 
 ## Assumptions
 
-- **Lines:** street lists from 2016 to 2024, joined over the roads of OpenStreetMap. Small detours inside neighbourhoods can be missing. Eleven lines come from cards and a poster of 2016 of the STU, the organisation of the bus companies at that time. The numbers are the same today, but streets can have changed.
+- **Lines:** street lists from 2016 to 2024, joined over the roads of OpenStreetMap. Eleven lines come from the cards *Conoce nuestras rutas* that the STU published in December 2016. The STU was the organisation of the bus companies. The route numbers are the same today, but streets can have changed.
+- **Check:** the STU also gave the length of each route. 23 of the 24 lines are within 14% of it. Route 20 is 19% shorter, so detours inside neighbourhoods are probably missing there.
 - **Route 22:** a poster of 2016. In 2025 the SETP called it *Santa Rita - Los Almendros*, so it may have changed.
 - **Stops:** {source['moovit']} positions from Moovit, {source['osm']} from OpenStreetMap, {source['estimated'] + source['terminal']} estimated. Buses also stop on request. One stop is used for both directions.
-- **Headways:** routes 06, 07, 15, 20 and 23 have the headway that the SETP gave in February 2024 for the evening of a football match. Routes 08, 09, 10, 14, 17, 21, 24 and 25 have the headway on the cards of 2016, or a longer one where there were fewer buses in 2019. The other routes have 8 minutes, the middle of the published values. In 2022 the companies spoke of 5 to 7 minutes on most routes.
+- **Headways:** routes 06, 07, 15, 20 and 23 have the headway that the SETP gave in February 2024 for the evening of a football match. The other routes have the headway on the cards of 2016, or a longer one where there were fewer buses in 2019. In 2022 the companies spoke of 5 to 7 minutes on most routes.
 - **Saturdays** have a 25% longer headway. Evenings after 19:30, Sundays and public holidays have a 50% longer one.
 - **Hours:** 05:00-20:30, Sundays and public holidays 06:00-20:00. Route 15 runs until 22:30, as published in 2025.
-- **Travel time:** ten routes have the time of a round trip on the cards of 2016. That time can include a break. For the others it follows from the type of road and the number of stops. This gives 12 to 22 km/h.
+- **Travel time:** the time of a round trip on the cards of 2016, divided over the stops by type of road. That time can include a break. This gives 12 to 23 km/h.
 - **Fare:** COP 2,950 (Decreto Distrital 237 of 2026). Buses with air conditioning cost COP 3,050; that is not in the feed.
-- **Company:** Transportes Bastidas runs four routes. Only 09 and 16 are known by number. The others are shown under Consorcio Ziruma.
+- **Company:** Transportes Bastidas runs four routes. 09, 13 and 16 are known. The others are shown under Consorcio Ziruma.
 
 ## Known limits
 
@@ -67,7 +68,7 @@ Corrections are welcome as an [issue]({REPO}/issues), in Spanish or English. [PR
 
 Contains data © OpenStreetMap contributors, available under the [ODbL](https://www.openstreetmap.org/copyright). No licence for reuse was found for the Moovit data.
 
-> **En español:** feed no oficial de los buses urbanos actuales, no de las rutas nuevas SM101 a SM122, que todavía no operan. Los recorridos son aproximados. La mayoría de los paraderos, muchas frecuencias y todas las horas de paso son estimadas. Varios recorridos vienen de fuentes de 2016 y pueden haber cambiado.""")
+> **En español:** feed no oficial de los buses urbanos actuales, no de las rutas nuevas SM101 a SM122, que todavía no operan. Los recorridos son aproximados. La mayoría de los paraderos son estimados. Varios recorridos, la mayoría de las frecuencias y los tiempos de viaje son del STU de 2016 y pueden haber cambiado.""")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ GTFS feed for the city buses (*transporte público colectivo*) of Santa Marta in
 
 **Download:** https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest/download/gtfs-santa-marta.zip
 
-This feed is unofficial and largely estimated. The operators publish no stops or timetables. Lines follow street lists from the municipality, the SETP and the companies. The [release notes](https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest) list all routes and assumptions.
+This feed is unofficial. The operators publish no stops or timetables, so most stops are estimates and many headways are from 2016. Lines follow street lists from the municipality, the SETP and the companies. The [release notes](https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest) list all routes and assumptions.
 
 ## Planned network
 
@@ -31,7 +31,7 @@ This writes `build/gtfs-santa-marta.zip` from the tables in `data/`. The calenda
 
 ## Next steps
 
-- Add the headways and travel times on the other cards of the STU of 2016 (routes 01 to 06, 11 to 13, 16, 18 to 20, 22 and 23), if they exist.
-- Find out which other two routes Transportes Bastidas runs.
-- Replace the estimated headways and stops with real ones.
+- Compare routes 01 and 20 with the maps of the STU of 2016. They are 12% and 19% shorter here than on the cards.
+- Find out which fourth route Transportes Bastidas runs.
+- Replace the headways of 2016 and the estimated stops with current ones.
 - Check if the SETP has started the new network.
