@@ -34,7 +34,7 @@ Repeat with `python scripts/build_shapes.py && python scripts/build_stops.py && 
 
 Travel time depends on the type of road (15 to 30 km/h) plus 15 seconds per stop. It is then scaled to the time of a round trip on the card of the STU. That time can include a break at the end.
 
-**Check:** the length of a round trip is within 15% of the card for all 24 routes, and within about 5% for 18 of them. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
+**Check:** the length of a round trip is within 15% of the card for all 24 routes, and within 6% for 18 of them. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
 
 ## Rights
 
