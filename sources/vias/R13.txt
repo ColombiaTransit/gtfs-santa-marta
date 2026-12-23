@@ -1,0 +1,32 @@
+# 13 Libano - La 30 - Ondas del Caribe. Street list of the STU, October 2019; details from the map of the STU, 2016
+lm desp_libano
+lm rot_piragua
+lm rot_quinta            # Centro Comercial Buenavista
+lm rot_mamatoco
+lm ucc
+lm terminal_transporte
+lm rot_lucha
+x Calle 30 | Carrera 19 @ciudadela
+x Carrera 5 | Calle 30 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm galicia
+lm ondas_caribe
+>>> regreso
+node 11.24752,-74.16562   # Fundadores
+lm chimila
+node 11.23941,-74.17832
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+x Calle 30 | Carrera 19 @ciudadela
+lm el_pando
+lm bureche
+lm rot_curinca
+lm curinca
+lm el_parque
+lm terminal_transporte   # Troncal del Caribe
+lm sierradentro
+lm desp_libano

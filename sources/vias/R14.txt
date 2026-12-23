@@ -1,0 +1,41 @@
+# 14 Timayui - Avenida del Rio - Don Jaca
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas")
+lm desp_timayui
+lm cantilito
+lm once_troncal
+lm rot_mamatoco
+lm mamatoco
+lm rot_quinta
+x Avenida del Rio | Avenida del Libertador
+x Avenida del Rio | Carrera 19 @centro
+x Calle 22 | Carrera 19 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Avenida del Libertador | Carrera 12 @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+lm bomba_zuca
+lm desp_donjaca
+>>> regreso
+lm la_paz
+lm bomba_zuca
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Libertador | Carrera 12 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Calle 22 | Carrera 19 @centro
+x Avenida del Rio | Carrera 19 @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm mamatoco
+lm rot_mamatoco
+lm once_troncal
+lm cantilito
+lm desp_timayui

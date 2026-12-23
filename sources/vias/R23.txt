@@ -1,0 +1,34 @@
+# 23 La U - Minuto - Almendro. Street list of the alcaldia, June 2020; details from the map of the STU, 2016
+lm desp_cootransmag
+lm rot_lucha
+lm rot_mamatoco
+todo Villa del Mar
+node 11.22018,-74.18782
+node 11.22612,-74.18827
+node 11.22577,-74.18927
+node 11.22312,-74.19299
+node 11.22233,-74.19803
+on Carrera 8 @san_pablo  # Minuto de Dios
+x Calle 22 | Carrera 8 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Calle 10 | Carrera 6 @centro
+x Carrera 16 | Calle 10 @centro
+x Carrera 19 | Calle 7 @veinte_julio
+node 11.24608,-74.19140
+node 11.24442,-74.19150
+lm juan23
+node 11.24641,-74.17841
+lm chimila
+>>> regreso
+node 11.23941,-74.17832
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+node 11.22233,-74.19803
+node 11.22312,-74.19299
+node 11.22577,-74.18927
+node 11.22612,-74.18827
+lm desp_cootransmag

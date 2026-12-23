@@ -1,0 +1,32 @@
+# 18 Av. del Río directo Bastidas. Bron: Consorcio Ziruma feb 2024 (verlenging); details from the map of the STU, 2016
+lm desp_cootransmag
+lm rot_lucha
+lm rot_mamatoco
+node 11.22690,-74.16406
+node 11.22772,-74.16431
+node 11.22731,-74.16812              # recorrido interno barrio Mamatoco
+lm rot_quinta            # CC Buenavista, Av. Libertador
+x Avenida del Libertador | Avenida del Rio
+x Avenida del Rio | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+node 11.23941,-74.17832   # entrada Bastidas, giro a la izquierda: Galicia
+lm chimila
+>>> regreso: Chimila – 17 de Dic – Juan 23 – Calle 11 – Cra 19 – Calle 7 – Almendros – Obreros – Cra 16 – Calle 6 – 20 de Julio – Pescaito – Cra 5 – Ferrocarril – Cra 1 (playa) – Calle 22 – Cra 5 – Av. del Río – Libertador – Buenavista – Mamatoco – UCC – Terminal – Cañaveral – Unimag – Cootransmag
+node 11.24641,-74.17841
+lm juan23
+x Calle 11 | Carrera 19 @centro
+x Carrera 19 | Calle 7 @veinte_julio
+node 11.24972,-74.19809
+node 11.25058,-74.19818
+x Calle 6 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Rio @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm ucc
+lm desp_cootransmag

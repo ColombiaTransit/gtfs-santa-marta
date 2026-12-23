@@ -1,12 +1,10 @@
 """
-The two route networks this repo builds, side by side:
+The two route networks of this repo:
 
-  sm   the SETP's planned network SM101–SM122 (setpsantamarta.gov.co)
-       -> data/, gtfs/, gtfs.zip
-  tpc  the routes that run today (TPC routes 01–25, Consorcio Ziruma and
-       Transportes Bastidas) -> tpc/, tpc/gtfs/, gtfs-tpc.zip
+  tpc  the routes that run today -> build/work/ (default), frozen in data/ by make_tables.py
+  sm   the planned network SM101-SM122 of the SETP -> planned/
 
-Scripts take the network as first argument: `--net tpc` (default sm).
+Scripts take the network as first argument: `--net sm`.
 """
 
 from __future__ import annotations
@@ -16,18 +14,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 NETS = {
-    "sm": {"vias": ROOT / "data" / "vias", "out": ROOT / "data", "stop_prefix": "SM",
-           "landmarks": [ROOT / "data" / "landmarks.csv"], "extra_stops": None},
-    "tpc": {"vias": ROOT / "tpc" / "vias", "out": ROOT / "tpc", "stop_prefix": "TPC",
-            "landmarks": [ROOT / "data" / "landmarks.csv", ROOT / "tpc" / "landmarks.csv"],
-            "extra_stops": ROOT / "tpc" / "moovit_stops.csv"},
+    "tpc": {"vias": ROOT / "sources" / "vias", "out": ROOT / "build" / "work", "stop_prefix": "TPC",
+            "landmarks": [ROOT / "sources" / "landmarks.csv", ROOT / "sources" / "depots.csv"],
+            "extra_stops": ROOT / "sources" / "moovit_stops.csv"},
+    "sm": {"vias": ROOT / "planned" / "vias", "out": ROOT / "planned", "stop_prefix": "SM",
+           "landmarks": [ROOT / "sources" / "landmarks.csv"], "extra_stops": None},
 }
 
 
 def parse_args(argv: list[str]) -> tuple[str, dict, list[str]]:
-    """'--net tpc SM101' -> ('tpc', cfg, ['SM101'])"""
+    """'--net sm SM101' -> ('sm', cfg, ['SM101'])"""
     args = list(argv)
-    net = "sm"
+    net = "tpc"
     if "--net" in args:
         i = args.index("--net")
         net = args[i + 1]

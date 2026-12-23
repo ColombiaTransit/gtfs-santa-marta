@@ -1,0 +1,42 @@
+# 20 Ciudad Equidad - Avenida del Rio - Curinca. Street list of the alcaldia, March 2020; details from the map of the STU, 2016
+lm desp_rosalia
+lm equidad_sur
+lm rot_quinta            # Buenavista
+x Avenida del Libertador | Avenida del Rio
+x Avenida del Rio | Carrera 19 @centro
+x Carrera 19 | Calle 22 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Avenida del Libertador | Carrera 12 @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+lm rot_lucha
+lm bureche               # U-turn (retorno de Banasan), seen on the map of the STU
+node 11.21279,-74.18926
+node 11.20978,-74.18910
+node 11.20822,-74.18722
+node 11.20828,-74.18605
+node 11.21473,-74.18631
+node 11.21321,-74.18264
+node 11.21923,-74.18282
+>>> regreso: Concepción – Santa Cruz – Curinca – Lucha – La 30 – Cra 5 – centro – Ferrocarril – Av. Estudiantes – Calle 22 – Cra 19 – Av. del Río – Libertador – Buenavista – Yucal – Cisne – Ciudad Equidad – La Rosalía
+node 11.21321,-74.18264
+node 11.21473,-74.18631
+node 11.20828,-74.18605
+node 11.20822,-74.18722
+node 11.20978,-74.18910
+node 11.21279,-74.18926
+lm rot_lucha
+x Calle 30 | Carrera 19 @ciudadela
+x Carrera 5 | Calle 30 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Carrera 12 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Calle 22 | Carrera 19 @centro
+x Avenida del Rio | Carrera 19 @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm equidad_sur
+lm desp_rosalia

@@ -1,0 +1,28 @@
+# 25 Cootransmag - La U - Bastidas - Avenida del Rio
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas"); details from the map in the same album
+lm desp_cootransmag
+lm rot_lucha
+lm el_parque
+lm concepcion
+node 11.21973,-74.18416
+node 11.22620,-74.18818
+node 11.22577,-74.18927
+node 11.22312,-74.19299
+x Calle 22 | Avenida del Ferrocarril @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+node 11.23941,-74.17832
+lm chimila
+>>> regreso
+node 11.23941,-74.17832
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Rio @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm ucc
+lm desp_cootransmag

@@ -1,0 +1,26 @@
+# 16 Ciudad Equidad - Yucal - Cristo Rey. Street list of Fiestas del Mar 2024 (depot La Rosalia)
+lm desp_rosalia
+lm ciudad_equidad
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+lm bomba_zuca
+lm rot_aeropuerto
+lm cristo_rey_barrio
+>>> regreso
+lm bomba_zuca
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm equidad_sur
+lm desp_rosalia

@@ -1,0 +1,26 @@
+# 01 La Rosalia - Rodadero - Gaira. Street list of the alcaldia, March 2020; details from the card and map of the STU, 2016
+lm desp_rosalia
+lm equidad_sur
+lm rot_mamatoco
+lm mamatoco              # inner detour
+lm rot_quinta            # Buenavista / Av. Libertador
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+on Calle 13 @gaira       # Gaira
+>>> regreso: Calle 13 – Carrera 10 – Rodadero – Ziruma – Cra 4 – Calle 22 – Cra 5 – Ferrocarril – Libertador – Buenavista – Mamatoco – Yucal – Cisne – Ciudad Equidad – Rosalía
+on Carrera 10 @gaira
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Ferrocarril | Avenida del Libertador
+lm rot_quinta
+lm mamatoco
+lm rot_mamatoco
+lm equidad_sur
+lm desp_rosalia

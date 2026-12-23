@@ -1,40 +1,49 @@
-name: Release
-
-# Pushing a tag v* (or running this by hand with a tag) publishes both feeds
-# as a GitHub release. Tags ending in -pre, and manual runs with prerelease
-# checked, become a prerelease. Release notes: .github/release/notes.md
-
+name: Release GTFS
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths:
+      - data/**
+      - scripts/build_gtfs.py
+      - scripts/release_notes.py
+      - .github/workflows/release.yml
+  schedule:
+    - cron: '25 12 22 * *'  # monthly: the calendar covers three months from the build date
   workflow_dispatch:
-    inputs:
-      tag:
-        description: "Tag, e.g. v2026.12.11"
-        required: true
-      prerelease:
-        type: boolean
-        default: true
-
 permissions:
   contents: write
-
+concurrency:
+  group: santa-marta-release
+  cancel-in-progress: false
 jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/build-gtfs.yml
   release:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
         with:
-          ref: ${{ github.event.inputs.tag || github.ref }}
-
-      - name: Create release
+          name: gtfs-santa-marta
+          path: release
+      - name: Check feed and write release notes
+        run: python scripts/release_notes.py release > notes.md
+      - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.event.inputs.tag || github.ref_name }}
-          PRE_INPUT: ${{ github.event.inputs.prerelease }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          pre=""
-          if [ "$PRE_INPUT" = "true" ] || [[ "$TAG" == *-pre* ]]; then pre="--prerelease"; fi
-          gh release create "$TAG" gtfs-tpc.zip gtfs.zip $pre \
-            --title "Santa Marta GTFS ${TAG#v}" \
-            --notes-file .github/release/notes.md
+          set -euo pipefail
+          day="$(TZ=America/Bogota date +%Y.%m.%d)"
+          (cd release/validation && zip -qr ../validation-report.zip .)
+          # The asset name is fixed: releases/latest/download/gtfs-santa-marta.zip
+          gh release create "v$day-$GITHUB_RUN_NUMBER" \
+            release/gtfs-santa-marta.zip \
+            release/gtfs-santa-marta-planned.zip \
+            release/validation-report.zip \
+            --target "$GITHUB_SHA" --latest \
+            --title "Santa Marta city buses GTFS $day" --notes-file notes.md

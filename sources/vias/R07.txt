@@ -1,0 +1,31 @@
+# 07 La Rosalia - Minuto - Gaira - Rodadero
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas")
+lm desp_rosalia
+lm ciudad_equidad
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 8 @centro
+on Carrera 8 @san_pablo
+x Calle 30 | Carrera 19 @ciudadela
+lm rot_lucha
+on Carrera 10 @gaira
+on Calle 6 @gaira
+on Carrera 4 @rodadero
+lm rodadero_sur
+>>> regreso
+on Calle 6 @gaira
+on Carrera 10 @gaira
+lm rot_lucha
+x Calle 30 | Carrera 19 @ciudadela
+on Carrera 8 @san_pablo
+x Calle 22 | Carrera 8 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+lm rot_quinta
+lm rot_mamatoco
+lm ciudad_equidad
+lm desp_rosalia

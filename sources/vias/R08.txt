@@ -1,0 +1,33 @@
+# 08 San Jorge - Nacho Vives - Rodadero - Gaira
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas"); details from the map in the same album
+lm desp_san_jorge
+node 11.25341,-74.19829
+node 11.24985,-74.19222
+node 11.25351,-74.19328
+node 11.24974,-74.19363
+x Calle 22 | Carrera 19 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Avenida del Libertador | Carrera 12 @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 4 @centro
+lm ziruma
+on Carrera 4 @rodadero
+on Calle 13 @gaira
+>>> regreso
+on Carrera 10 @gaira
+on Carrera 4 @rodadero
+lm ziruma
+x Calle 22 | Carrera 4 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Libertador | Carrera 12 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Calle 22 | Carrera 19 @centro
+node 11.24974,-74.19363
+node 11.25351,-74.19328
+node 11.24985,-74.19222
+node 11.25341,-74.19829
+lm desp_san_jorge
