@@ -82,7 +82,7 @@ class FeedTests(unittest.TestCase):
 
     def test_public_names(self):
         for s in self.t["stops"]:
-            self.assertNotRegex(s["stop_name"], r"(?i)^$|^parada$|geschat|\(\d+\)|\s{2}|[-.,]$")
+            self.assertNotRegex(s["stop_name"], r"(?i)^$|^parada$|geschat|(?-i:[A-ZÑ]{8,})|\(\d+\)|\s{2}|[-.,]$")
 
     def test_calendar_and_bands(self):
         last = {}

@@ -14,7 +14,7 @@ from roadnet import RoadNet, haversine
 WORK = NETS["tpc"]["out"]
 # Shortened or unclear names in OpenStreetMap
 WORDS = [(r"\bDist\b", "Distrital"), (r"\bMix\b", "Mixta"), (r"\bPar Te\b", "Parte"), (r"\bBavariaboston\b", "Bavaria Boston"), (r"\bUrbano Don Jaca\b", "Don Jaca"),
-         (r"\bSas\b", ""), (r"RokaDura Hostel", ""), (r"\bEduc Bas\b|\bBas Primaria\b", "Primaria"), (r"\bInteg\b", "Integral"), (r"\bCrist\b", "Cristiano"),
+         (r"INSTITUCION NUEVA ENSEÑANZA", "Institución Nueva Enseñanza"), (r"\bSas\b", ""), (r"RokaDura Hostel", ""), (r"\bEduc Bas\b|\bBas Primaria\b", "Primaria"), (r"\bInteg\b", "Integral"), (r"\bCrist\b", "Cristiano"),
          (r"\bPedag\b", "Pedagógica"), (r"\bIed\b", "IED"), (r"\bCai\b", "CAI"), (r"Posos", "Pozos"), (r"Miraflorez", "Miraflores"), (r"Sierra mar", "Sierra Mar"),
          (r"(?i)Azul Bus Para Taganga - ", ""), (r"(?i)rapimercar", "Rapimercar"), (r" / Giancarlo.*", ""), (r"Vía Santa Marta - Ciénaga", "Troncal del Caribe"),
          (r"Rodadero ?- ?Cruce Alcatraces", "Cruce Alcatraces"), (r"Avenida Troncal", "Troncal"), (r"( con |^)Paralela Av\. Troncal del Caribe", r"\1Troncal del Caribe"),
