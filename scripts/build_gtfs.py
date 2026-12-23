@@ -102,7 +102,7 @@ def build(start):
                                feed_contact_url="https://github.com/ColombiaTransit/gtfs-santa-marta/issues"))
     t["attributions"] += [
         dict(attribution_id="osm", organization_name="OpenStreetMap contributors (ODbL)", is_producer=1, attribution_url="https://www.openstreetmap.org/copyright"),
-        dict(attribution_id="moovit", organization_name="Moovit (some stop positions and lines)", is_producer=1, attribution_url="https://moovitapp.com")]
+        dict(attribution_id="moovit", organization_name="Moovit (some stop positions)", is_producer=1, attribution_url="https://moovitapp.com")]
     return t
 
 

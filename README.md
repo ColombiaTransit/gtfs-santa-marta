@@ -1,6 +1,6 @@
 # GTFS Santa Marta city buses (TPC)
 
-GTFS feed for the city buses (*transporte público colectivo*) of Santa Marta in Magdalena, Colombia: 18 of about 24 routes of Consorcio Ziruma and Transportes Bastidas.
+GTFS feed for the city buses (*transporte público colectivo*) of Santa Marta in Magdalena, Colombia: the 24 routes of Consorcio Ziruma and Transportes Bastidas.
 
 **Download:** https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest/download/gtfs-santa-marta.zip
 
@@ -26,13 +26,12 @@ This writes `build/gtfs-santa-marta.zip` from the tables in `data/`. The calenda
 ## Research
 
 - [All route numbers, with names and number of vehicles](research/current_routes.csv)
+- [Headway, time, vehicles and length on the cards of the STU of 2016](research/stu_cards_2016.csv)
 - [Research notes](research/onderzoek.md) (in Dutch)
 
 ## Next steps
 
-- Find the streets of routes 08, 09, 10, 21, 24 and 25.
-- Find a street list for routes 07, 14, 15 and 17.
-- The STU published [all its routes](https://x.com/STU_SantaMarta/status/811256627449970693) on Facebook in December 2016. Use that album if it still exists.
-- Find out which other three routes Transportes Bastidas runs.
+- Add the headways and travel times on the other cards of the STU of 2016 (routes 01 to 06, 11 to 13, 16, 18 to 20, 22 and 23), if they exist.
+- Find out which other two routes Transportes Bastidas runs.
 - Replace the estimated headways and stops with real ones.
 - Check if the SETP has started the new network.

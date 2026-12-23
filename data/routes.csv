@@ -4,16 +4,22 @@ R02,02,Bonda – Gaira – Rodadero,ZIRUMA,Rodadero,Bonda,8,estimated,alcaldia-2
 R03,03,Bonda – Rodadero – Aeropuerto,ZIRUMA,Aeropuerto,Bonda,8,estimated,fiestas-2024
 R04,04,Cootransmag – Carrera 24 – Taganga,ZIRUMA,Taganga,Cootransmag,8,estimated,alcaldia-2019
 R06,06,Cootransmag – Minuto – Bastidas,ZIRUMA,Bastidas,Cootransmag,12,setp-2024,alcaldia-2020
-R07,07,Ciudad Equidad – Minuto – Gaira – Rodadero,ZIRUMA,Rodadero,Ciudad Equidad,7,setp-2024,estimated
+R07,07,La Rosalía – Minuto – Gaira – Rodadero,ZIRUMA,Rodadero,La Rosalía,7,setp-2024,stu-2016-12
+R08,08,San Jorge – Nacho Vives – Rodadero – Gaira,ZIRUMA,Gaira,San Jorge,6,stu-2016,stu-2016-12
+R09,09,Líbano – La 30 – Pantano,BASTIDAS,Pantano,Líbano,10,stu-2016,stu-2016-12
+R10,10,20 de Octubre – 11 de Noviembre – La 39,ZIRUMA,La 39,20 de Octubre,8,stu-2016,stu-2016-12
 R11,11,Bonda – La U – La Paz,ZIRUMA,La Paz,Bonda,8,estimated,alcaldia-2020
 R12,12,Líbano – Rodadero – Don Jaca,ZIRUMA,Don Jaca,Líbano,8,estimated,ziruma-2024
 R13,13,Líbano – La 30 – Ondas del Caribe,ZIRUMA,Ondas del Caribe,Líbano,8,estimated,stu-2019
-R14,14,Timayui – Avenida del Río – Don Jaca,ZIRUMA,Don Jaca,Timayui,8,estimated,moovit
-R15,15,Timayui – La 30 – Don Jaca,ZIRUMA,Don Jaca,Timayui,8,setp-2024,moovit
+R14,14,Timayui – Avenida del Río – Don Jaca,ZIRUMA,Don Jaca,Timayui,7,stu-2016,stu-2016-12
+R15,15,Timayui – La 30 – Gaira – Aeropuerto – Don Jaca,ZIRUMA,Don Jaca,Timayui,8,setp-2024,stu-2016-12
 R16,16,Ciudad Equidad – Yucal – Cristo Rey,BASTIDAS,Cristo Rey,Ciudad Equidad,8,estimated,fiestas-2024
-R17,17,Bastidas – Rodadero – Cristo Rey,ZIRUMA,Cristo Rey,Bastidas,8,estimated,moovit
+R17,17,Chimila – Bastidas – Rodadero – Cristo Rey,ZIRUMA,Cristo Rey,Chimila,8,stu-2016,stu-2016-12
 R18,18,Cootransmag – Avenida del Río – Bastidas,ZIRUMA,Bastidas,Cootransmag,8,estimated,ziruma-2024
 R19,19,Líbano – La U – Almendros,ZIRUMA,Almendros,Líbano,8,estimated,alcaldia-2020
 R20,20,Ciudad Equidad – Avenida del Río – Curinca,ZIRUMA,Curinca,Ciudad Equidad,8,setp-2024,alcaldia-2020
+R21,21,Bonda – Avenida del Río – Calle 6 – Chimila,ZIRUMA,Chimila,Bonda,7,stu-2016,stu-2016-12
 R22,22,San Jorge – Carrera 19 – La U – Ciudad Equidad,ZIRUMA,Ciudad Equidad,San Jorge,8,estimated,stu-2016
 R23,23,Cootransmag – La U – Minuto – Almendros,ZIRUMA,Almendros,Cootransmag,12,setp-2024,alcaldia-2020
+R24,24,Bonda – Carrera 24 – Santa Rita – Centro,ZIRUMA,Centro,Bonda,5,stu-2016,stu-2016-12
+R25,25,Cootransmag – La U – Bastidas – Avenida del Río,ZIRUMA,Bastidas,Cootransmag,5,stu-2016,stu-2016-12

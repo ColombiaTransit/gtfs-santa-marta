@@ -1,0 +1,22 @@
+# 24 Bonda - Carrera 24 - Santa Rita - Centro
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas"); details from the map in the same album
+lm bonda
+lm veinte_troncal
+lm once_troncal
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Carrera 24
+x Carrera 24 | Calle 22
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+>>> regreso
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 24 | Calle 22
+x Avenida del Libertador | Carrera 24
+lm rot_quinta
+lm rot_mamatoco
+lm once_troncal
+lm veinte_troncal
+lm bonda

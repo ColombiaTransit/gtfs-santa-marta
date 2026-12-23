@@ -14,6 +14,7 @@ Via file syntax, one point per line (# starts a comment):
     pt <lat>,<lon>                 fixed coordinate
     ptd <lat>,<lon>,<bearing>      fixed coordinate, snapped to a road that may be driven
                                    in that compass direction (map-matching a traced line)
+    node <lat>,<lon>               corner of the road network, used as it is (a line matched beforehand)
     >>> <text>                     start of the return direction: the route gets two
                                    shapes, <route>_0 (ida) and <route>_1 (regreso)
     todo <text>                    not resolved yet (e.g. internal loop in a barrio
@@ -89,6 +90,9 @@ def resolve(R: RoadNet, pts: dict, line: str):
             return None, line, f"unknown street {rest}"
         return R.nearest(near or (-74.2, 11.23), name=rest), rest, None
     if kind == "pt":
+        lat, lon = (float(v) for v in rest.split(","))
+        return R.nearest((lon, lat)), rest, None
+    if kind == "node":
         lat, lon = (float(v) for v in rest.split(","))
         return R.nearest((lon, lat)), rest, None
     if kind == "ptd":

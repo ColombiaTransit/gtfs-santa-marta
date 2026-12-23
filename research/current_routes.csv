@@ -5,10 +5,10 @@ number,name_2019,vehicles_2019,name_2022,in_feed,note
 04,Santa Rita - Taganga,35,Carrera 24 – Taganga – UCC,yes,Auxiliary route 04A of 2019 is not in the lists of 2019 and 2022
 05,La 30-Cruz Roja-Almendro-Bastidas,50,,no,Not in the list of 2022
 06,Minuto - Bastidas,50,Minuto – Bastidas,yes,Every 12 min (SETP February 2024)
-07,Yucal-Rodadero,30,Gaira – Rodadero – Equidad,yes,Every 7 min (SETP February 2024). No street list
-08,Rodadero-Gaira-Nacho Vives,25,Rodadero – Gaira – Calle 2,no,No street list
-09,Pantano,20,Pantano,no,No street list
-10,11 de Noviembre-La 39,30,La 39 – 11 Noviembre,no,No street list. Restarted November 2024; service by Calle 39 reported missing in May 2026
+07,Yucal-Rodadero,30,Gaira – Rodadero – Equidad,yes,Every 7 min (SETP February 2024)
+08,Rodadero-Gaira-Nacho Vives,25,Rodadero – Gaira – Calle 2,yes,
+09,Pantano,20,Pantano,yes,Leaves from the depot of Transportes Bastidas
+10,11 de Noviembre-La 39,30,La 39 – 11 Noviembre,yes,Restarted November 2024; service by Calle 39 reported missing in May 2026
 11,Bonda-La U-La Paz,26,La U – La Paz,yes,
 12,Don Jaca-Libano,30,Líbano – Don Jaca,yes,
 13,Ondas del Caribe,30,,yes,Not in the list of 2022 but in a later notice for a match on 13 February (year not stated)
@@ -19,10 +19,10 @@ number,name_2019,vehicles_2019,name_2022,in_feed,note
 18,Av del Rio-Directo Bastidas,32,Avenida del Río – Directo Bastidas,yes,
 19,Unimag-Almendro-Sta Rita,30,Troncal – Almendros,yes,
 20,Av del Rio-Curinca,24,Avenida del Río – Curinca,yes,Every 8 min (SETP February 2024)
-21,Av del Rio-Calle 6,26,Avenida del Río – Calle 6,no,No street list
-22,Sta Rita-Almendro,25,La U – Equidad,yes,Poster of the STU of September 2016. The SETP called it Santa Rita – Los Almendros in 2025
+21,Av del Rio-Calle 6,26,Avenida del Río – Calle 6,yes,
+22,Sta Rita-Almendro,25,La U – Equidad,yes,Poster of September 2016. The SETP called it Santa Rita – Los Almendros in 2025
 23,La U-Minuto-Almendro,25,Concepción – Minuto – Almendro,yes,Every 12 min (SETP February 2024)
-24,20 de Octubre-Sta Rita-,30,Santa Rita – Circular – Carrera 24,no,No street list
-25,Bastidas-Av del Rio,30,Troncal – Bastidas – Avenida del Río,no,No street list
+24,20 de Octubre-Sta Rita-,30,Santa Rita – Circular – Carrera 24,yes,
+25,Bastidas-Av del Rio,30,Troncal – Bastidas – Avenida del Río,yes,
 26,San Jorge-San Pablo,32,,no,Withdrawn before 2019
 27,Rosalia-Dto Troncal-Don Jaca,25,,no,Withdrawn before 2019

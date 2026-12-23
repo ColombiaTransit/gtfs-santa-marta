@@ -1,0 +1,31 @@
+# 21 Bonda - Avenida del Rio - Calle 6 - Chimila
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas"); details from the map in the same album
+lm bonda
+lm veinte_troncal
+lm once_troncal
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Rio | Avenida del Libertador
+x Carrera 5 | Avenida del Rio @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 6 @veinte_julio
+x Calle 6 | Carrera 16 @veinte_julio
+x Carrera 19 | Calle 7 @veinte_julio
+x Calle 11 | Carrera 19 @centro
+lm juan23
+lm chimila
+>>> regreso
+lm juan23
+x Calle 11 | Carrera 19 @centro
+x Carrera 19 | Calle 7 @veinte_julio
+x Carrera 16 | Calle 10 @centro
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Rio @centro
+x Avenida del Rio | Avenida del Libertador
+lm rot_quinta
+lm rot_mamatoco
+lm once_troncal
+lm veinte_troncal
+lm bonda

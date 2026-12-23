@@ -1,0 +1,34 @@
+# 10 20 de Octubre - 11 de Noviembre - La 39
+# Street list on a card of the STU, December 2016 (album "Conoce nuestras rutas"); details from the map in the same album
+lm veinte_troncal
+node 11.22509,-74.15568
+node 11.22166,-74.15425
+node 11.22133,-74.15523
+node 11.22470,-74.15648
+lm rot_mamatoco
+lm rot_quinta
+x Avenida del Libertador | Avenida del Ferrocarril
+x Avenida del Ferrocarril | Carrera 1 @centro
+x Carrera 1 | Calle 22 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Calle 30 @centro
+node 11.22774,-74.20454
+node 11.22694,-74.20612
+node 11.22029,-74.20960
+node 11.21825,-74.21078
+>>> regreso
+node 11.22029,-74.20960
+node 11.21936,-74.20777
+node 11.22374,-74.20539
+node 11.22209,-74.20163
+x Carrera 5 | Calle 30 @centro
+x Calle 22 | Carrera 5 @centro
+x Carrera 5 | Avenida del Ferrocarril @centro
+x Avenida del Libertador | Avenida del Ferrocarril
+lm rot_quinta
+lm rot_mamatoco
+node 11.22470,-74.15648
+node 11.22133,-74.15523
+node 11.22166,-74.15425
+node 11.22509,-74.15568
+lm veinte_troncal

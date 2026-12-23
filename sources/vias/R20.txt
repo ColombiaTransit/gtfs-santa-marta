@@ -5,7 +5,8 @@ lm rot_quinta            # Buenavista
 x Avenida del Libertador | Avenida del Rio
 x Avenida del Rio | Carrera 19 @centro
 x Carrera 19 | Calle 22 @centro
-todo Av. de los Estudiantes (niet in OSM)
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
+x Avenida del Libertador | Carrera 12 @centro
 x Avenida del Libertador | Avenida del Ferrocarril
 x Avenida del Ferrocarril | Carrera 1 @centro
 x Carrera 1 | Calle 22 @centro
@@ -22,7 +23,8 @@ lm rot_lucha
 x Calle 30 | Carrera 19 @ciudadela
 x Carrera 5 | Calle 30 @centro
 x Carrera 5 | Avenida del Ferrocarril @centro
-todo Av. de los Estudiantes
+x Avenida del Libertador | Carrera 12 @centro
+x Calle 22 | Carrera 12 @centro   # Avenida de los Estudiantes
 x Calle 22 | Carrera 19 @centro
 x Avenida del Rio | Carrera 19 @centro
 x Avenida del Rio | Avenida del Libertador
