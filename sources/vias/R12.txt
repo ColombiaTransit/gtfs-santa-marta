@@ -2,7 +2,12 @@
 lm desp_cootransmag
 lm rot_lucha
 lm concepcion            # Concepción, Camino Real, principal Terranova
-todo Terranova, Reservas de Curinca, Poblado
+# Terranova, Reservas de Curinca, Poblado: streets from the map of the STU, 2016
+node 11.21524,-74.18278
+node 11.21473,-74.17884
+node 11.21229,-74.17838
+node 11.21156,-74.17612
+node 11.21387,-74.17386
 lm libano
 todo Sierra Dentro (Cra 40 con Calle 35)
 lm ucc
@@ -28,5 +33,10 @@ lm rot_mamatoco
 lm ucc
 lm rot_piragua
 lm libano
+node 11.21387,-74.17386
+node 11.21156,-74.17612
+node 11.21229,-74.17838
+node 11.21473,-74.17884
+node 11.21524,-74.18278
 lm concepcion
 lm desp_cootransmag

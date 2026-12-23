@@ -15,7 +15,7 @@ The 24 routes that run today, as far as known. `research/current_routes.csv` lis
 | alcaldia-2020 | [Routes 01, 02, 20](https://www.santamarta.gov.co/sala-prensa/noticias/alcaldesa-exige-empresas-de-transporte-publico-colectivo-que-cumplan-con-sus) and [06, 11, 19, 23](https://www.santamarta.gov.co/sala-prensa/noticias/rehabilitadas-otras-cuatro-rutas-de-transporte-publico-colectivo-en-santa-marta), municipality |
 | ziruma-2024 | [Longer routes 12 and 18](https://santamartaaldia.co/amplian-dos-rutas-buses-de-servicio-publico-en-santa-marta/), Consorcio Ziruma |
 | fiestas-2024 | [Longer hours during the Fiestas del Mar](https://santamartaaldia.co/ampliado-horario-para-5-rutas-de-buses-en-fiestas-del-mar/), SETP |
-| stu-2016-12 | Cards *Conoce nuestras rutas* of the STU with the streets, [December 2016](https://x.com/STU_SantaMarta/status/811256627449970693) (album on Facebook). For 01, 06, 08, 10, 13, 19, 20, 21, 23, 24 and 25 also details from the satellite maps in the album *Mapa de Rutas STU* |
+| stu-2016-12 | Cards *Conoce nuestras rutas* of the STU with the streets, [December 2016](https://x.com/STU_SantaMarta/status/811256627449970693) (album on Facebook). For 01, 02, 06, 08, 10, 12, 13, 18, 19, 20, 21, 23, 24 and 25 also details from the satellite maps in the album *Mapa de Rutas STU* |
 
 `headway_source` *setp-2024* is a [notice of February 2024](https://www.opinioncaribe.com/2024/02/12/garantizan-movilidad-para-aficionados-al-partido-union-magdalena-vs-llaneros-f-c/) for a football match. *stu-2016* comes from the cards of the STU, in `research/stu_cards_2016.csv`: the headway on the card, or the time of a round trip divided by the number of vehicles in 2019 if that is longer.
 
@@ -34,7 +34,7 @@ Repeat with `python scripts/build_shapes.py && python scripts/build_stops.py && 
 
 Travel time depends on the type of road (15 to 30 km/h) plus 15 seconds per stop. It is then scaled to the time of a round trip on the card of the STU. That time can include a break at the end.
 
-**Check:** the length of a round trip is within 15% of the card for all 24 routes, and within 6% for 18 of them. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
+**Check:** the length of a round trip is within 15% of the card for all 24 routes, and within 6% for 20 of them. Routes 21 and 24 start at Bonda in this feed. The buses first drive there from the depot in 20 de Octubre.
 
 ## Rights
 

@@ -1,4 +1,4 @@
-# 02 Bonda – Gaira – Rodadero – Av. Tamacá. Bron: alcaldía 2020 (node/8296), Fiestas del Mar 2024 (despacho El Curval)
+# 02 Bonda – Gaira – Rodadero – Av. Tamacá. Bron: alcaldía 2020 (node/8296), Fiestas del Mar 2024 (despacho El Curval); details from the map of the STU, 2016
 lm desp_curval
 lm bonda
 lm veinte_octubre
@@ -13,11 +13,13 @@ on Carrera 8 @san_pablo  # Minuto de Dios
 x Calle 30 | Carrera 19 @ciudadela
 lm rot_lucha
 on Calle 6 @gaira        # Gaira (entre Cra 1 y Calle 6)
-on Carrera 4 @rodadero   # Rodadero, Calle 12
-lm rodadero_sur          # Av. Tamacá (Carrera 2)
+node 11.20028,-74.22605   # Carrera 4 Rodadero
+node 11.20064,-74.22683   # Av. Tamaca, end on the map of the STU
 >>> regreso: Calle 6 – Cra 10 – Troncal – La Lucha – Calle 30 – Minuto de Dios – Cra 8 – Calle 22 – Cra 5 – Ferrocarril – Libertador – Buenavista – 11 de Nov – Bonda – El Curval
+node 11.20064,-74.22683
 on Calle 6 @gaira
-on Carrera 10 @gaira
+node 11.19003,-74.21832   # Carrera 10
+node 11.19014,-74.21747
 lm rot_lucha
 x Calle 30 | Carrera 19 @ciudadela
 on Carrera 8 @san_pablo
