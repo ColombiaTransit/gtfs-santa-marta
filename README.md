@@ -35,3 +35,7 @@ This writes `build/gtfs-santa-marta.zip` from the tables in `data/`. The calenda
 - Find out which fourth route Transportes Bastidas runs.
 - Replace the headways of 2016 and the estimated stops with current ones.
 - Check if the SETP has started the new network.
+
+## Realtime research
+
+[Santa Marta GTFS-Realtime research (2026-12-28)](research/santa-marta-realtime-2026-12-28.md) documents Muévete SMR / EXTECH, historical fleet installation versus activation, public news RSS, and current/planned release audits. No public live data source has been verified; keep current and planned networks separate.

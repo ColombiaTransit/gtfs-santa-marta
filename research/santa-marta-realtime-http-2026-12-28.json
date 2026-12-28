@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-28",
+  "requests": [
+    {
+      "url": "https://setpsantamarta.gov.co/infraestructura-y-operaciones/operaciones/",
+      "http_status": 200,
+      "bytes": 225492,
+      "sha256": "6214052ac4a94c94e445f0f51bb6e6385f23e6ed6a36a9664cdb8aea976d7a97",
+      "observations": {
+        "route_number_range": "101–122",
+        "unique_route_numbers": 22,
+        "classification": "planned route information",
+        "advertises_rss": true
+      }
+    },
+    {
+      "url": "https://setpsantamarta.gov.co/2026/04/20/comunicado-a-la-opinion-publica-no-0100-de-2026/",
+      "http_status": 200,
+      "bytes": 162807,
+      "sha256": "5d97e25f08b5c7952551ff9098f8ec50df19f1758c4d978e2f8ee7ebcce8aef8",
+      "observations": {
+        "classification": "April 2026 official status notice",
+        "advertises_rss": true
+      }
+    },
+    {
+      "url": "https://rutago.netlify.app/",
+      "http_status": 200,
+      "bytes": 855,
+      "sha256": "f36469126bb5f753cd70ac48e11fa371d78582a6e36320a3737238582ed76e91",
+      "observations": {
+        "classification": "HTML frontend shell only; no authenticated API called"
+      }
+    },
+    {
+      "url": "https://setpsantamarta.gov.co/feed/",
+      "http_status": 200,
+      "bytes": 68407,
+      "sha256": "0e510f349ea664117bbbc740e34f617fa181222f770ea0bf7f38cb4f417c6864",
+      "observations": {
+        "items": 10,
+        "latest_item_utc": "2026-04-27T20:02:15Z",
+        "classification": "general news, not live service alerts"
+      }
+    },
+    {
+      "url": "https://extech.com.co/",
+      "http_status": 503,
+      "observations": "Direct fetch unavailable"
+    },
+    {
+      "url": "https://extech.com.co/politica-privacidad/",
+      "http_status": 503,
+      "observations": "Direct fetch unavailable; privacy policy indexed search result inspected"
+    }
+  ]
+}
